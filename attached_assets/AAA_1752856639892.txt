@@ -1,0 +1,1351 @@
+Treści strony internetowej - Tomasz Kotliński
+SEKCJA HERO (Nagłówek główny)
+Główny nagłówek:
+Tomasz Kotliński
+AI Project Creator & VIBE Coding Specialist
+Hasło przewodnie:
+"Tworzę startupy, portale i MVP  – dzięki AI i VIBE Coding"
+Podtytuł:
+Pomysły? Mam ich setki. Czas je wdrażać. Zróbmy to razem.
+Przyciski CTA:
+-	Poznaj moje projekty (scroll do sekcji projektów)
+-	Nawiążmy współpracę (scroll do sekcji współpracy)
+-	Skontaktuj się (scroll do kontaktu)
+Animowany tekst (typewriter effect):
+Prompt → Kod → MVP → Rynek
+
+2-4 tys. zł | 7-14 dni | Gotowy produkt
+
+________________________________________
+SEKCJA "O MNIE"
+Nagłówek sekcji:
+Kim jestem i co robię
+Treść główna:
+Nazywam się Tomasz Kotliński i jestem twórcą koncepcji projektów, który przełamał bariery tradycyjnego IT. Od lat obserwuję rynek technologiczny i widzę, jak wiele świetnych pomysłów nigdy nie dochodzi do realizacji z powodu astronomicznych kosztów wdrożenia i skomplikowanych procesów rozwoju oprogramowania.
+
+Postanowiłem to zmienić. Wykorzystując potęgę sztucznej inteligencji i rewolucyjnych narzędzi VIBE Coding, tworzę koncepcje innowacyjnych projektów online i wdrażam je w sposób, który jeszcze kilka lat temu wydawał się niemożliwy. Od rekrutacyjnych portali branżowych, przez aplikacje mobilne, aż po zaawansowane platformy e-commerce – wszystko to realizuję szybko, tanio i bez zbędnych barier technologicznych.
+
+Moja filozofia jest prosta: nie musisz być programistą, żeby tworzyć działające aplikacje. Wystarczy dobry pomysł, jasna wizja i umiejętność komunikacji z narzędziami AI. To właśnie nazywam VIBE Coding – tworzeniem przez konwersację, gdzie prompt staje się produktem.
+Cytat przewodni:
+"Nie jestem programistą. Ale jestem twórcą projektów, które działają. AI to mój zespół, a wyobraźnia – jedyne ograniczenie."
+Kluczowe liczby:
+100+ Koncepcji projektów w różnych branżach
+2-4 tys. zł Średni koszt stworzenia MVP
+7-14 dni Czas od pomysłu do działającego produktu
+5 Głównych narzędzi AI w moim arsenale
+8 Kategorii projektów w portfolio
+Moje podejście:
+Każdy projekt zaczynam od głębokiej analizy rynku i potrzeb użytkowników. Nie tworzę aplikacji dla samego tworzenia – każda koncepcja musi mieć realny potencjał biznesowy i rozwiązywać konkretny problem. Następnie wykorzystuję narzędzia AI do szybkiego prototypowania i testowania pomysłów na rynku.
+
+Wierzę w model win-win, gdzie współpraca przynosi korzyści wszystkim stronom. Dlatego otwarcie dzielę się swoją wiedzą i szukam partnerów, którzy chcą razem budować przyszłość technologii dostępnej dla każdego.
+
+________________________________________
+SEKCJA METODOLOGIA "AI + VIBE CODING"
+Nagłówek główny:
+Jak działam: AI + VIBE Coding = Doskonałe MVP 
+Podtytuł:
+Przełamałem barierę IT. Bariery informatyczne zostały przełamane.
+Wprowadzenie:
+Przez lata branża IT budowała mit o tym, że tworzenie aplikacji to skomplikowany, drogi i czasochłonny proces dostępny tylko dla wtajemniczonych. Agencje i software house'y wykorzystywały niewiedzę klientów, nakręcając spiralę kosztów i wydłużając terminy realizacji projektów.
+
+Dziś ta era dobiegła końca. Rewolucja sztucznej inteligencji i narzędzi VIBE Coding sprawiła, że każdy z dobrym pomysłem może stworzyć działającą aplikację w kilka dni, za ułamek tradycyjnych kosztów.
+Moje narzędzia AI:
+🔧 Bolt.new - Kreator aplikacji przez prompty
+Bolt.new to zaawansowana platforma, która pozwala budować pełnoprawne aplikacje front-end i back-end wyłącznie za pomocą promptów słownych. Wystarczy opisać, co chcesz osiągnąć, a narzędzie generuje kompletny kod, interfejs użytkownika i logikę biznesową.
+
+Zastosowanie: Idealne do tworzenia MVP, startupów, stron internetowych, blogów i platform SaaS. Możliwość testowania w czasie rzeczywistym, eksportowania kodu i bezpośredniego deploymentu.
+
+Moja ocena: Narzędzie, które całkowicie zmieniło moje podejście do tworzenia aplikacji webowych. Pozwala na iteracyjne rozwijanie projektów przez konwersację z AI.
+🤖 Lovable.dev - Aplikacje przez konwersację z AI
+Lovable.dev to platforma, która umożliwia tworzenie całych aplikacji mobilnych i webowych poprzez naturalną konwersację z sztuczną inteligencją. UI, logika biznesowa, bazy danych – wszystko generowane automatycznie na podstawie opisów w języku naturalnym.
+
+Zastosowanie: Szczególnie skuteczne przy tworzeniu aplikacji z zaawansowanymi interfejsami użytkownika i złożoną logiką biznesową.
+
+Moja ocena: Rewolucyjne narzędzie, które sprawia, że programowanie staje się dostępne dla każdego, kto potrafi jasno komunikować swoje potrzeby.
+💬 Replit Ghostwriter AI - Rozmowa z AI w kodowaniu
+Replit Ghostwriter to zaawansowany asystent AI zintegrowany z platformą Replit, który pozwala na prowadzenie rozmowy z AI podczas pisania i refaktoryzacji kodu. Wersja przeglądarkowa zapewnia pełną automatyzację procesu rozwoju.
+
+Zastosowanie: Idealne do debugowania, optymalizacji kodu i uczenia się nowych technologii w praktyce.
+
+Moja ocena: Niezastąpione narzędzie dla osób, które chcą rozumieć, jak działa generowany kod i stopniowo rozwijać swoje umiejętności techniczne.
+⚙️ Manus.ai - Projekty w GitHub przez prompty
+Manus.ai to platforma, która tworzy całe projekty bezpośrednio w repozytoriach GitHub na podstawie promptów. Generuje nie tylko kod, ale także kompletną dokumentację i środowisko deweloperskie, wspierając procesy CI/CD i deployment.
+
+Zastosowanie: Doskonałe do tworzenia projektów open source, dokumentacji technicznej i zarządzania cyklem życia aplikacji.
+
+Moja ocena: Narzędzie, które profesjonalizuje proces tworzenia oprogramowania, zapewniając standardy jakości porównywalne z dużymi zespołami deweloperskimi.
+🚀 MGX.dev - Ekspresowe generowanie UI
+MGX.dev to platforma do błyskawicznego generowania aplikacji i interfejsów użytkownika przez prompty. Szczególnie przydatna dla twórców MVP i startupów, którzy potrzebują szybko przetestować swoje pomysły na rynku.
+
+Zastosowanie: Idealne do rapid prototypingu, testowania koncepcji UX/UI i tworzenia prezentacji dla inwestorów.
+
+Moja ocena: Narzędzie, które skraca czas od pomysłu do pierwszego prototypu z miesięcy do godzin.
+Porównanie: Tradycyjne IT vs. AI/VIBE Coding
+Aspekt	Tradycyjne podejście	AI/VIBE Coding
+Koszt MVP	30-70 tys. zł	2-4 tys. zł
+Czas realizacji	3-6 miesięcy	7-14 dni
+Wielkość zespołu	5-10 osób	1 osoba + AI
+Ryzyko przekroczenia budżetu	Wysokie	Minimalne
+Możliwość iteracji	Ograniczona	Nieograniczona
+Bariery wejścia	Wysokie	Praktycznie żadne
+Mój proces pracy:
+1.	Analiza pomysłu - Oceniam potencjał rynkowy i techniczną wykonalność
+2.	Wybór narzędzi - Dopieram odpowiednie narzędzia AI do specyfiki projektu
+3.	Prototypowanie - Tworzę pierwszy działający prototyp w 1-2 dni
+4.	Iteracje - Rozwijam funkcjonalności na podstawie feedbacku
+5.	Testowanie rynkowe - Wypuszczam MVP i analizuję reakcje użytkowników
+6.	Skalowanie - Rozwijam najlepsze projekty do pełnoprawnych produktów
+Filozofia VIBE Coding:
+VIBE Coding to nie tylko zestaw narzędzi – to całkowicie nowe podejście do tworzenia oprogramowania. Opiera się na trzech filarach:
+
+Velocity (Szybkość) - Od pomysłu do działającego produktu w rekordowym czasie
+Intelligence (Inteligencja) - Wykorzystanie AI do automatyzacji złożonych procesów
+Business Focus (Fokus na biznes) - Koncentracja na wartości dla użytkownika, nie na technologii
+
+________________________________________
+SEKCJA PROJEKTY
+Nagłówek główny:
+Moje Projekty
+Podtytuł:
+Setki pomysłów, dziesiątki koncepcji, wybrane do wdrożenia
+Wprowadzenie:
+Portfolio moich projektów to efekt wieloletniej obserwacji rynku i identyfikacji niszy, które czekają na innowacyjne rozwiązania. Każdy projekt powstaje w odpowiedzi na konkretne potrzeby użytkowników i ma jasno określony model biznesowy. Dzięki narzędziom AI mogę szybko testować różne koncepcje i skupiać się na tych o największym potencjale.
+
+Projekty podzieliłem na 8 głównych kategorii, które odzwierciedlają różnorodność moich zainteresowań i umiejętność dostrzegania możliwości w każdej branży.
+
+________________________________________
+🎯 KATEGORIA: REKRUTACJA I PRACA
+Wizja kategorii: Rewolucja w sposobie łączenia pracodawców z kandydatami poprzez specjalizację branżową i wykorzystanie AI do lepszego dopasowania.
+Kluczowe projekty:
+TIRJOB - Branżowy portal dla kierowców zawodowych
+Specjalistyczna platforma dla kierowców kategorii C, CE z podziałem na oferty krajowe, UE i Niemcy. Dodatkowo blog o życiu kierowcy, porady prawne i grupy Facebook jako kanały promocji.
+
+MEDTALENTO - Rekrutacja w ochronie zdrowia
+Portal dla lekarzy, pielęgniarek, fizjoterapeutów i ratowników. Skierowany do klinik, szpitali i placówek medycznych, z ofertami zagranicznymi (DE, NO, UK) i mailingiem do 50 000 podmiotów.
+
+ITJOBSTART - Nowoczesny portal IT
+Platforma z filtrami technologicznymi (React, Python, AWS), promocją startupów i software house'ów, oferująca pracę zdalną i stacjonarną.
+
+HORECAWORK.PL - Portal dla branży gastronomicznej
+Ogłoszenia dla kucharzy, kelnerów, barmanów, pokojówek i recepcjonistów. Podział na oferty stałe i sezonowe z funkcją aplikowania bez CV.
+
+PRACAWHOTELU.PL - Specjalizacja hotelarska
+Portal z ofertami pracy w hotelarstwie (Polska i zagranica), promocją regionów turystycznych i pakietami dla resortów.
+
+BUDJOB.PL - Branża budowlana
+Portal dla firm i fachowców budowlanych z ogłoszeniami lokalnymi i wyjazdowymi (Polska, Niemcy), systemem ocen i segmentacją zawodów.
+
+AGENCJA NAJMU STUDENCKIEGO - Mieszkania dla studentów
+Platforma dla studentów zagranicznych (Erasmus) z weryfikowanymi ogłoszeniami, rezerwacjami online i opłatami pośrednimi.
+
+STAY4STUDY.PL - Wsparcie dla studentów międzynarodowych
+Kompleksowa platforma zakwaterowania i wsparcia z wyszukiwarką mieszkań, płatnościami online i lokalnymi usługami.
+
+REKRUTACJA OPIEKUNEK AI - AI w rekrutacji opiekunek
+Platforma z profilowaniem kandydatów przez chatboty AI, dopasowaniem do lokalizacji i systemem wideoweryfikacji.
+
+________________________________________
+🏥 KATEGORIA: ZDROWIE, MEDYCYNA, WELLNESS
+Wizja kategorii: Demokratyzacja dostępu do informacji medycznych i usług zdrowotnych poprzez technologie cyfrowe.
+Kluczowe projekty:
+FARMA_MED - Portal farmaceutyczny
+Rozbudowany serwis o lekach i suplementach z sekcjami: LIVE MED, INFO MED, TECH MED, LAW MED, EXCLUSIVE MED. Baza produktów z możliwością porównywania i integracją e-commerce.
+
+O!LEK - Aplikacja mobilna porównywania leków
+Wyszukiwarka leków OTC, suplementów i zamienników z inteligentnymi rekomendacjami AI i porównaniem ofert e-aptek.
+
+ZNANE LEKI - Baza leków z opiniami
+Portal z wyszukiwarką według chorób i substancji aktywnych, recenzjami pacjentów i integracją z porównywarką cen.
+
+ZNANE KOSMETYKI - Analiza kosmetyków
+Baza kosmetyków z analizą składników INCI, testami, opiniami i rankingami produktów.
+
+AESTHETIC INSIGHTS - Portale medycyny estetycznej
+Zestaw portali specjalistycznych z testami zabiegów, artykułami sponsorowanymi klinik i rankingami.
+
+LA MASSAGE - Usługi masażu
+Platforma masaży (także mobilnych) z różnymi technikami, rezerwacjami online i pakietami wellness.
+
+FITLIFELAB - Zdrowy styl życia
+Platforma z planami treningowymi, testami diagnostycznymi, suplementacją i aplikacją mobilną.
+
+SENIORCARE24 - Aplikacja mobilna - wsparcie seniorów
+Organizacja usług opiekuńczych, ośrodków dziennego pobytu i edukacji opiekunów.
+
+ZDROWY POZNAŃ - Lokalna inicjatywa prozdrowotna
+Baza gabinetów, kalendarz wydarzeń zdrowotnych i programy profilaktyczne.
+
+VIA NOVA - Aplikacja mobilna wsparcie psychologiczne
+Konsultacje online/offline, edukacja zdrowia psychicznego i grupy wsparcia.
+
+MIND&BODY COMPASS - Równowaga psychofizyczna
+Warsztaty rozwoju osobistego, sesje coachingowe i aplikacja do samorozwoju.
+
+________________________________________
+🤖 KATEGORIA: AI, AUTOMATYZACJA, BIZNES
+Wizja kategorii: Wykorzystanie sztucznej inteligencji do automatyzacji procesów biznesowych i tworzenia nowych modeli działania.
+Kluczowe projekty:
+AUTOBLOGAGENT - Automatyczne blogowanie AI
+System generujący i publikujący artykuły na WordPress z integracją grafiki AI i harmonogramem publikacji.
+
+PORTAL NEURAL HUB - Katalog narzędzi AI
+Agregator aplikacji AI z recenzjami, porównywarkami i sekcją newsów. Monetyzacja przez afiliację i reklamy.
+
+VIRTUALNY ASYSTENT - Zdalny asystent AI
+Portal oferujący asystentów AI i ludzi do zadań biurowych z systemem abonamentowym B2B.
+
+EZOHUB - Marketplace usług ezoterycznych
+Platforma wróżb i bioenergoterapii z integracją płatności, czatem wideo i systemem ocen.
+
+ASYSTENT FREELANCERA - Wsparcie freelancerów
+Cyfrowy asystent do zarządzania projektami, terminami, fakturami i kalendarzem zadań.
+
+EROSFORGE - Wirtualni influencerzy AI 18+
+Platforma z generatywnymi postaciami AI, płatnym dostępem do treści i personalizacją.
+
+ODWOŁANE LOTY - SKAYREFUND - Odszkodowania lotnicze
+Platforma odzyskiwania odszkodowań z formularzem online i modelem "no win - no fee".
+
+PLATFORMA CROWDFUNDINGOWA - Własny crowdfunding
+System Reward-Based dla projektów społecznych, kreatywnych i edukacyjnych.
+
+________________________________________
+💼 KATEGORIA: USŁUGI NISZOWE
+Wizja kategorii: Digitalizacja tradycyjnych branż i tworzenie platform dla specjalistycznych usług.
+Kluczowe projekty:
+POLSKIEPOGRZEBY.PL - Portal branży funeralnej
+Wyszukiwarka usług pogrzebowych, katalog firm, poradniki dla rodzin i transmisje online.
+
+STRAŻNICY PAMIĘCI - Platforma i mobile app opieka nad grobami
+Usługi sprzątania i opieki nad grobami z systemem abonamentowym i zdjęciami po wykonaniu.
+
+BUKIET EXPRESS - Mobile app i web pośrednik kwiatowy
+Platforma zamawiania kwiatów przez lokalne kwiaciarnie z dostawą ekspresową.
+
+________________________________________
+📚 KATEGORIA: EDUKACJA I ROZWÓJ
+Wizja kategorii: Personalizacja procesu uczenia się i tworzenie dostępnych platform edukacyjnych.
+Kluczowe projekty:
+
+TRENUJLEPIEJ.PL - Portal treningowo-edukacyjny
+Baza ćwiczeń, planów treningowych, programów rozwojowych i treści video.
+
+MIEJSCAMARZEN.PL - Turystyka duchowa
+Przewodnik po inspirujących miejscach, relacje z retreatów i promocja "slow travel".
+
+MAGICPAGESAI.COM - Spersonalizowane książki
+Platforma tworzenia książek terapeutycznych z generowaniem treści przez AI.
+
+________________________________________
+💕 KATEGORIA: LIFESTYLE I SPOŁECZNOŚĆ
+Wizja kategorii: Budowanie społeczności wokół wspólnych zainteresowań i stylu życia.
+Kluczowe projekty:
+HOMOSONLY.PL - Portal LGBT+
+Społeczność z aktualnościami, wywiadami, forum i kanałami social media.
+
+ARTNAŚCIANIE - E-commerce obrazów
+Galeria online z obrazami na płótnie, personalizacją zamówień i współpracą z artystami.
+
+AMORX - Projekt lifestyle'owo-erotyczny
+Eksperymentalna platforma randkowa lub dla twórców erotycznych AI.
+
+KULINARNA POLSKA.PL - Portal kulinarny
+Przepisy, testy sprzętów, recenzje restauracji i kampanie promocyjne marek.
+
+________________________________________
+⚖️ KATEGORIA: E-COMMERCE I PRAWNICZE
+Wizja kategorii: Uproszczenie skomplikowanych procesów prawnych i biznesowych poprzez automatyzację.
+Kluczowe projekty:
+ZNANEKLINIKI.PL - Marketplace klinik
+Branżowy marketplace medycyny estetycznej z porównywaniem cen, opiniami i rezerwacjami.
+
+LEGISWEB.PL - E-commerce dokumentów prawnych
+Sprzedaż wzorów umów, regulaminów, polityk RODO z personalizacją przez AI.
+
+LEGALSTART.PL - Generator dokumentów
+Platforma do tworzenia dokumentów prawnych online z pomocą AI dla małych firm.
+
+PAKIET RODO - Dokumentacja RODO
+Komplet dokumentacji RODO dostosowany do rodzaju działalności z aktualizacjami.
+
+ALIMENTOMAT - Generator pozwów o alimenty
+Platforma działająca w oparciu o AI generująca pisma związane ze sprawami alimentacyjnymi
+
+MEDIALIA.PL - Platforma przetargowa
+Agregacja przetargów medycznych i samorządowych z płatnym dostępem do leadów.
+
+________________________________________
+🏙️ KATEGORIA: PORTALE MIEJSKIE I TEMATYCZNE
+Wizja kategorii: Tworzenie lokalnych ekosystemów informacyjnych i społecznościowych.
+Kluczowe projekty:
+FAKTYPOZNAN.PL - Portal miasta Poznania
+Lokalny serwis z wydarzeniami, kulturą, transportem i współpracą z instytucjami miejskimi.
+
+PORTAL R360 - Rodzicelstwo 360
+Portal multidyscyplinarny z agregacją treści blogowych i centrum eksperckim.
+
+PLANER PODRÓŻY - Planowanie wyjazdów
+Serwis do tworzenia planów podróży z bazą inspiracji i monetyzacją przez afiliacje.
+
+RENRadar - Wyszukiwarka mieszkań
+Portal wynajmu z zaawansowanymi filtrami i integracją z mapą.
+
+MECENASIK - Edukacja prawna
+Aplikacja mobilna i portal z interaktywnymi lekcjami prawa dla młodzieży i dorosłych.
+Status projektów:
+-	Koncepcja - Pomysł z podstawową analizą rynku
+-	MVP - Działający prototyp w fazie testów
+-	Wdrożone - Projekt działający na rynku
+-	Skalowanie - Rozwijany komercyjnie
+
+________________________________________
+SEKCJA WSPÓŁPRACA
+Nagłówek główny:
+Szukam Współpracy
+Podtytuł:
+Jestem otwarty na współpracę w modelu win-win
+Wprowadzenie:
+Moja filozofia biznesowa opiera się na przekonaniu, że najlepsze rezultaty osiąga się we współpracy z ludźmi, którzy dzielą podobną wizję i wartości. Nie szukam pracowników – szukam partnerów, którzy chcą razem budować przyszłość technologii dostępnej dla każdego.
+
+Każdy z moich projektów ma potencjał na skalowanie i rozwój, ale żeby to osiągnąć, potrzebuję zespołu ludzi z różnymi kompetencjami. Wierzę w model współpracy, gdzie każdy wnosi swoje unikalne umiejętności i wszyscy korzystają z sukcesu.
+Role, których szukam:
+🤖 AI Prompt Engineers i VIBE Coding Specialists
+Czego szukam: Osób znających narzędzia takie jak Bolt.new, Lovable.dev, Replit, Manus.ai, MGX.dev
+Co oferuję: Dostęp do gotowych koncepcji projektów, wsparcie w analizie rynku, podział zysków
+Idealna współpraca: Wspólne wdrażanie MVP, gdzie ja dostarczam pomysł i analizę biznesową, a partner realizuje techniczną stronę
+💻 Freelancerzy i Developerzy
+Czego szukam: Specjalistów od design, development, automatyzacji, integracji systemów
+Co oferuję: Stałe zlecenia, długoterminową współpracę, możliwość rozwoju w kierunku partnerstwa
+Idealna współpraca: Realizacja projektów na zasadzie revenue share lub stałych zleceń z bonusami od sukcesu
+📈 Marketing i Sprzedaż
+Czego szukam: Zespoły marketingowe, specjalistów od social media, content marketingu, SEO, paid ads
+Co oferuję: Dostęp do unikalnych produktów, budżety reklamowe, prowizje od sprzedaży
+Idealna współpraca: Wspólne budowanie marek projektów, gdzie marketing partner otrzymuje procent od przychodów
+🎯 Customer Success i Obsługa Klienta
+Czego szukam: Osób z doświadczeniem w obsłudze klienta B2B i B2C, wsparciu technicznym, onboardingu
+Co oferuję: Szkolenia produktowe, systemy CRM, atrakcyjne wynagrodzenie + bonusy
+Idealna współpraca: Budowanie długoterminowych relacji z klientami, co przekłada się na stabilne przychody
+💰 Finanse, Księgowość i Operacje
+Czego szukam: Specjalistów od rozliczeń, działań finansowych, compliance, zarządzania operacyjnego
+Co oferuję: Współpracę przy wielu projektach jednocześnie, możliwość specjalizacji w startupach AI
+Idealna współpraca: Outsourcing całej obsługi finansowo-księgowej z możliwością equity w najlepszych projektach
+🚀 Partnerzy Biznesowi i Inwestorzy
+Czego szukam: Osób zainteresowanych gotowymi MVP, aniołów biznesu, partnerów strategicznych
+Co oferuję: Dostęp do portfolio projektów, transparentne modele biznesowe, możliwość współinwestowania
+Idealna współpraca: Wspólne skalowanie najlepszych projektów, gdzie partner wnosi kapitał i doświadczenie biznesowe
+Model współpracy:
+Dla projektów w fazie koncepcji:
+-	Revenue share: 50/50 po pokryciu kosztów
+-	Equity: Możliwość udziałów w spółce przy większych projektach
+-	Hybrid: Kombinacja stałego wynagrodzenia + procent od zysków
+Dla projektów MVP:
+-	Performance-based: Wynagrodzenie zależne od osiągniętych KPI
+-	Retainer + bonus: Stała miesięczna kwota + bonusy od wyników
+-	Partnership: Pełne partnerstwo z podziałem zysków i odpowiedzialności
+Dla projektów skalowanych:
+-	Equity partnership: Udziały w spółce proporcjonalne do wkładu
+-	Management fee: Stałe wynagrodzenie za zarządzanie + procent od zysków
+-	Exit strategy: Jasne zasady wyjścia i podziału wartości przy sprzedaży
+Co gwarantuję partnerom:
+Transparentność: Otwarte księgi, regularne raporty, jasne zasady rozliczeń
+Wsparcie: Dostęp do mojej wiedzy, kontaktów i doświadczenia w AI/VIBE Coding
+Rozwój: Możliwość uczenia się nowych technologii i rozwijania kompetencji
+Stabilność: Współpraca przy wielu projektach jednocześnie zmniejsza ryzyko
+Perspektywy: Udział w budowaniu czegoś większego niż pojedyncze zlecenie
+Czego oczekuję:
+Profesjonalizm: Dotrzymywanie terminów, jakość wykonania, komunikacja
+Proaktywność: Własne pomysły, inicjatywa, myślenie biznesowe
+Elastyczność: Gotowość do adaptacji w dynamicznie zmieniającym się środowisku AI
+Długoterminowe myślenie: Zainteresowanie budowaniem trwałych relacji biznesowych
+Pasja: Entuzjazm dla nowych technologii i chęć zmieniania świata
+
+________________________________________
+SEKCJA MANIFEST "ANTY-AGENCJA"
+Nagłówek główny:
+💡 Czas przestać przepłacać za mit "wielkiego IT"
+Podtytuł:
+Koniec ery, w której niewiedza klienta była biznesowym atutem wykonawcy
+Treść manifestu:
+Od lat słyszymy, że stworzenie aplikacji to skomplikowany proces, który wymaga sztabu ludzi, kilkudziesięciu tysięcy złotych i cierpliwości godnej mnicha. Sam słyszałem to wielokrotnie – i za każdym razem, gdy tylko jako klient dawałem po sobie poznać, że nie jestem inżynierem IT, ceny szybowały, terminy się rozmywały, a zakres „nagle" się rozszerzał.
+
+Aplikacja, która miała być gotowa w cztery tygodnie, finalnie "kodowała się" przez cztery miesiące. A kosztowała jak używane Volvo z rocznika 2020.
+
+Co gorsza – nie był to odosobniony przypadek. Praktyka bazowania na niewiedzy klienta w tej branży to niestety norma. „Nie zna Pan Reacta? Angulara? Nie wie Pan, co to middleware?" – w oczach niektórych wykonawców oznacza to tylko jedno: można spokojnie wycenić tę usługę 5x wyżej. Często bez żadnego uzasadnienia poza bezradnością klienta.
+Ale teraz mamy XXI wiek naprawdę
+Dziś ta era dobiegła końca. Rewolucja sztucznej inteligencji i narzędzi VIBE Coding sprawiła, że mit „wielkiego IT" runął jak domek z kart. Zamiast płacić 30–70 tys. zł agencji lub software house'owi za proste MVP, można stworzyć pełnoprawną aplikację webową lub mobilną samodzielnie – za 2 000 - 4 000 zł.
+Porównanie: Dawniej vs. Dziś
+❌ Dawniej:
+-	40 000 zł za MVP z trzema ekranami i formularzem
+-	3-6 miesięcy "kodowania" z ciągłymi opóźnieniami
+-	Zespół 10 osób (z których połowa nie wie, co robi)
+-	Wieczne sprinty i bugtrackers zamiast działającego produktu
+-	"Nie zna Pan technologii? To będzie drożej" - standardowa odpowiedź
+✅ Dziś:
+-	2-4 tys. zł za pełnoprawną aplikację
+-	7-14 dni od pomysłu do działającego produktu
+-	Ja + AI - zespół, który nie śpi i nie wymaga kawy
+-	Prompt = Produkt - opisujesz, co chcesz, dostajesz kod
+-	"Napisz, co chcesz osiągnąć" - jedyne wymaganie
+Bariery zostały przełamane
+Technologiczne: Narzędzia AI eliminują potrzebę znajomości języków programowania
+Finansowe: Koszt wdrożenia spadł o 90% w porównaniu z tradycyjnymi metodami
+Czasowe: To, co kiedyś trwało miesiące, dziś można zrobić w tygodnie
+Kompetencyjne: Nie musisz być programistą, żeby tworzyć aplikacje
+Komunikacyjne: Konwersacja z AI zastępuje skomplikowane specyfikacje techniczne
+Nowa rzeczywistość:
+Dziś, jeśli masz pomysł i potrafisz go jasno opisać, możesz:
+
+-	Stworzyć działającą aplikację w weekend
+-	Przetestować ją na realnych użytkownikach w następnym tygodniu
+-	Iterować i rozwijać na podstawie feedbacku
+-	Skalować tylko te funkcje, które rzeczywiście są potrzebne
+-	Płacić tylko za to, co faktycznie wykorzystujesz
+Co to oznacza dla rynku:
+Dla przedsiębiorców: Możliwość testowania pomysłów bez gigantycznych inwestycji
+Dla startupów: Szybsze dojście do product-market fit
+Dla korporacji: Możliwość eksperymentowania z nowymi produktami
+Dla agencji: Konieczność przewartościowania modeli biznesowych
+Dla klientów: Koniec z przepłacaniem za podstawowe rozwiązania
+Kiedy nadal potrzebujesz software house'u:
+Nie mówię, że agencje i software house'y są niepotrzebne. Są sytuacje, gdzie ich doświadczenie jest niezbędne:
+
+-	Skalowanie działającego produktu na miliony użytkowników
+-	Bezpieczeństwo aplikacji obsługujących wrażliwe dane
+-	Integracje z legacy systemami korporacyjnymi
+-	Compliance z restrykcyjnymi regulacjami branżowymi
+-	Optymalizacja wydajności dla krytycznych aplikacji
+
+Ale to wszystko przychodzi PÓŹNIEJ. Nie na początku.
+Moja misja:
+Chcę, żeby każdy przedsiębiorca wiedział, że ma wybór. Że nie musi zaczynać od 50-tysięcznej wyceny za MVP, które może nie sprawdzić się na rynku. Że może zacząć mądrze – przetestować pomysł za ułamek kosztów, zwalidować go z użytkownikami, a dopiero potem inwestować w profesjonalne skalowanie.
+Przyszłość należy do tych, którzy działają
+Czasy, w których niewiedza klienta była biznesowym atutem wykonawcy – kończą się. Dziś, jeśli jesteś przedsiębiorczy, zdeterminowany i masz pomysł – możesz go wdrożyć samodzielnie, za ułamek kosztów, które jeszcze 3 lata temu były standardem.
+
+Nie pytaj "czy się da". Zrób to.
+Call to Action:
+Jeśli właśnie planujesz swój startup i szukasz racjonalnej, uczciwej drogi od pomysłu do prototypu – chętnie podzielę się doświadczeniem i narzędziami. Bo uczciwość w IT powinna być standardem, nie wyjątkiem.
+
+[Chcesz zacząć? Zobacz narzędzia AI]
+[Porozmawiajmy o Twoim projekcie]
+[Dołącz do rewolucji VIBE Coding]
+
+________________________________________
+SEKCJA KONTAKT
+Nagłówek główny:
+Nawiążmy kontakt
+Podtytuł:
+Gotowy na rozmowę o Twoim projekcie lub współpracy
+Dane kontaktowe:
+📱 Telefon
+501 42 00 42
+Dostępny w godzinach 9:00-18:00, pon-pt
+Najlepszy kontakt dla pilnych spraw i pierwszych rozmów
+✉️ Email
+kotlinski.tomek@maja.com
+Odpowiadam w ciągu 24h
+Idealny dla szczegółowych propozycji i dokumentów
+📍 Lokalizacja
+Poznań / Kujawy
+Spotkania osobiste możliwe w obu lokalizacjach
+Dostępny również dla spotkań online (Zoom, Teams, Meet)
+Jestem dostępny dla:
+💡 Konsultacji projektowych
+-	Analiza pomysłów na aplikacje i startupy
+-	Ocena potencjału rynkowego projektów
+-	Doradztwo w wyborze narzędzi AI i VIBE Coding
+-	Wycena kosztów i czasów realizacji MVP
+🤝 Współpracy długoterminowej
+-	Partnerstwa w realizacji projektów
+-	Revenue share w perspektywicznych startupach
+-	Współpraca przy portfolio projektów
+-	Budowanie zespołów wokół najlepszych pomysłów
+🌐 Networkingu w branży AI
+-	Wymiana doświadczeń z innymi twórcami AI
+-	Współpraca przy projektach open source
+-	Uczestnictwo w eventach i konferencjach
+-	Budowanie społeczności VIBE Coding w Polsce
+📚 Dzielenia się doświadczeniem
+-	Warsztaty z narzędzi AI dla biznesu
+-	Prezentacje o VIBE Coding na eventach
+-	Mentoring dla początkujących twórców AI
+-	Współpraca z uczelniami i inkubatorami
+Formularz kontaktowy:
+Podstawowe informacje:
+Imię i nazwisko: [pole tekstowe]
+Email: [pole tekstowe]
+Telefon: [pole tekstowe - opcjonalne]
+Typ współpracy:
+[Dropdown z opcjami:]
+
+-	Konsultacja projektowa
+-	Współpraca przy MVP
+-	Partnerstwo długoterminowe
+-	Networking / wymiana doświadczeń
+-	Warsztaty / szkolenia
+-	Inne (opisz w wiadomości)
+Twoja wiadomość:
+[Duże pole tekstowe] Opisz swój pomysł, projekt lub propozycję współpracy. Im więcej szczegółów, tym lepiej będę mógł Ci pomóc.
+Budżet projektu (opcjonalnie):
+[Dropdown z opcjami:]
+-	Do 3 000 zł
+-	Do 5 000 zł
+-	5 000 - 10 000 zł
+-	10 000 - 15 000 zł
+-	Powyżej 15 000 zł
+-	Współpraca bez budżetu (revenue share)
+-	Do omówienia
+Preferowany sposób kontaktu:
+[Checkboxy:]
+
+-	☐ Email
+-	☐ Telefon
+-	☐ Spotkanie online
+-	☐ Spotkanie osobiste (Poznań/Kujawy)
+
+[Wyślij wiadomość]
+Czas odpowiedzi:
+Email: Do 24 godzin w dni robocze
+Telefon: Odbieram lub oddzwaniam tego samego dnia
+Spotkania: Terminy dostępne zwykle w ciągu tygodnia
+Pilne sprawy: Napisz SMS z informacją o pilności
+Social Media i inne kanały:
+LinkedIn
+[Link do profilu LinkedIn]
+Najlepsze miejsce do networkingu biznesowego i śledzenia moich projektów
+GitHub
+[Link do GitHub]
+Repozytoria z przykładami projektów AI i VIBE Coding
+Newsletter
+[Link do zapisu]
+Miesięczne updates o nowych projektach, narzędziach AI i sukcesach
+Blog/Medium
+[Link do bloga]
+Artykuły o VIBE Coding, case studies projektów i poradniki AI
+FAQ - Najczęściej zadawane pytania:
+"Czy robisz projekty na zlecenie?"
+Tak, ale tylko te, które mają potencjał na długoterminową współpracę lub są szczególnie innowacyjne. Preferuję model revenue share lub partnerstwa.
+"Ile kosztuje stworzenie MVP?"
+Zależy od złożoności, ale zazwyczaj 2-4 tys. zł za podstawowe MVP. Dokładną wycenę dam po analizie wymagań.
+"Jak długo trwa realizacja projektu?"
+Proste MVP: 7-14 dni. Bardziej złożone aplikacje: 2-4 tygodnie. Wszystko zależy od zakresu funkcjonalności.
+"Czy uczysz korzystania z narzędzi AI?"
+Tak, prowadzę warsztaty i konsultacje. Mogę nauczyć Cię korzystania z Bolt.new, Lovable.dev i innych narzędzi VIBE Coding.
+"Czy inwestujesz w projekty?"
+Czasami, jeśli projekt ma wyjątkowy potencjał. Częściej oferuję współpracę w modelu revenue share.
+
+________________________________________
+SEKCJE DODATKOWE
+BLOG/AKTUALNOŚCI (opcjonalnie)
+Nagłówek:
+Najnowsze z mojego laboratorium AI
+Przykładowe wpisy:
+"Jak stworzyłem marketplace w 3 dni używając Bolt.new"
+Case study: Od pomysłu do działającej platformy EZOHUB
+
+"5 błędów, których unikam przy wdrażaniu MVP"
+Lekcje z 50+ projektów AI
+
+"VIBE Coding vs tradycyjne programowanie - porównanie kosztów"
+Rzeczywiste liczby z moich projektów
+
+"Narzędzia AI, które zmieniły moją pracę w 2024"
+Przegląd Lovable.dev, Manus.ai i innych
+
+"Dlaczego 90% startupów przepłaca za MVP"
+Manifest o przełamywaniu barier IT
+CTA:
+[Czytaj wszystkie artykuły]
+[Subskrybuj RSS]
+
+________________________________________
+NEWSLETTER
+Nagłówek:
+Dołącz do społeczności VIBE Coding
+Opis:
+Otrzymuj miesięczne updates o:
+
+-	Nowych projektach i ich wynikach rynkowych
+-	Najnowszych narzędziach AI i ich testach
+-	Case studies z wdrożeń MVP
+-	Możliwościach współpracy i partnerstw
+-	Trendach w branży AI i no-code
+Formularz:
+Email: [pole tekstowe]
+Zainteresowania: [checkboxy]
+
+-	☐ Nowe narzędzia AI
+-	☐ Case studies projektów
+-	☐ Możliwości współpracy
+-	☐ Warsztaty i szkolenia
+-	☐ Trendy w startupach
+
+[Zapisz się do newslettera]
+Gwarancje:
+-	Maksymalnie 1 email miesięcznie
+-	Żadnego spamu ani reklam
+-	Możliwość wypisania w każdej chwili
+-	Ekskluzywne treści tylko dla subskrybentów
+
+________________________________________
+SOCIAL PROOF (opcjonalnie)
+Testimoniale:
+"Tomek pomógł mi stworzyć MVP mojej aplikacji w 10 dni za 3000 zł. Tradycyjna agencja wyceniła to samo na 40 000 zł i 3 miesiące."
+- Anna K., założycielka startupu medycznego
+
+"Dzięki narzędziom AI, które pokazał mi Tomek, mogę samodzielnie rozwijać swoje projekty. To rewolucja!"
+- Marcin P., przedsiębiorca
+Liczniki osiągnięć:
+100+ Stworzonych koncepcji projektów
+50+ Przetestowanych MVP
+20+ Projektów w fazie wdrożenia
+95% Redukcja kosztów vs tradycyjne IT
+10x Szybsze wdrożenie vs agencje
+
+________________________________________
+STOPKA (FOOTER)
+Kolumna 1 - O mnie:
+Tomasz Kotliński
+AI Project Creator & VIBE Coding Specialist
+
+"Promptuję. Wdrażam. Sprzedaję."
+
+Przełamywam bariery IT, tworząc aplikacje za grosze dzięki narzędziom AI. Pomagam przedsiębiorcom realizować pomysły bez przepłacania agencjom.
+Kolumna 2 - Szybkie linki:
+Nawigacja:
+
+-	O mnie
+-	Projekty
+-	Metodologia
+-	Współpraca
+-	Kontakt
+
+Dodatkowe:
+
+-	Blog
+-	Newsletter
+-	FAQ
+-	Polityka prywatności
+Kolumna 3 - Narzędzia AI:
+Mój stack technologiczny:
+
+-	Bolt.new - Kreator aplikacji
+-	Lovable.dev - AI development
+-	Replit.com - Code in browser
+-	Manus.ai - GitHub projects
+-	MGX.dev - UI generator
+Kolumna 4 - Kontakt:
+Dane kontaktowe: 📱 501 42 00 42
+✉️ kotlinski.tomek@maja.com
+📍 Poznań / Kujawy
+
+Social Media:
+
+-	LinkedIn
+-	GitHub
+-	Twitter/X
+-	Medium
+Copyright:
+© 2025 Tomasz Kotliński | AI Project Creator
+
+Strona stworzona w Bolt.new - przykład VIBE Coding w praktyce
+
+Polityka prywatności | Regulamin | Cookies
+
+________________________________________
+DODATKOWE ELEMENTY UX
+Animacje i Interakcje:
+-	Smooth scrolling między sekcjami
+-	Parallax effects w sekcji hero
+-	Hover animations na kartach projektów
+-	Typewriter effect dla głównych haseł
+-	Loading animations dla formularzy
+-	Micro-interactions na przyciskach CTA
+Responsywność:
+-	Mobile-first approach
+-	Touch-friendly buttons i nawigacja
+-	Hamburger menu na urządzeniach mobilnych
+-	Optimized images dla różnych rozdzielczości
+-	Fast loading - optymalizacja Core Web Vitals
+SEO i Performance:
+-	Meta tags dla każdej sekcji
+-	Open Graph dla social media
+-	Structured data (JSON-LD)
+-	Sitemap.xml i robots.txt
+-	Google Analytics i Search Console
+Accessibility:
+-	Alt texts dla wszystkich obrazów
+-	ARIA labels dla interaktywnych elementów
+-	Keyboard navigation support
+-	High contrast mode
+-	Screen reader compatibility
+
+________________________________________
+PODSUMOWANIE TREŚCI
+Strona zawiera kompletne treści dla wszystkich zaplanowanych sekcji:
+
+1.	✅ Sekcja Hero - Główny przekaz i CTA
+2.	✅ O mnie - Prezentacja osoby i filozofii
+3.	✅ Metodologia - Szczegółowy opis narzędzi AI
+4.	✅ Projekty - Pełne portfolio w 8 kategoriach
+5.	✅ Współpraca - Szczegółowe propozycje partnerstwa
+6.	✅ Manifest - Przekaz anty-agencja
+7.	✅ Kontakt - Kompletne dane i formularz
+8.	✅ Sekcje dodatkowe - Blog, newsletter, stopka
+
+Treści są napisane w sposób profesjonalny, angażujący i zgodny z filozofią VIBE Coding. Każda sekcja ma jasny cel biznesowy i zachęca do działania.
+
+Struktura strony internetowej - Tomasz Kotliński
+Koncepcja ogólna
+Typ strony: One-page z możliwością scrollowania + dodatkowe podstrony dla projektów Styl: Nowoczesny, minimalistyczny, tech-oriented Kolory: Ciemny motyw z akcentami AI (niebieski, fioletowy, zielony neon) Responsywność: Mobile-first approach
+
+________________________________________
+1. SEKCJA HERO (Nagłówek)
+Layout:
+-	Pełna wysokość ekranu (100vh)
+-	Tło: Animowane tło z elementami AI (sieć neuronowa, kod, cząsteczki)
+-	Pozycja: Centrowane treści
+Elementy:
+[LOGO/AVATAR] Tomasz Kotliński
+
+              AI Project Creator
+
+    "Tworzę startupy, portale i MVP 
+
+     za przysłowiowe grosze – 
+
+     dzięki AI i VIBE Coding"
+
+    Pomysły? Mam ich setki. 
+
+    Czas je wdrażać. Zróbmy to razem.
+
+[CTA: Poznaj projekty] [CTA: Współpraca] [CTA: Kontakt]
+Interakcje:
+-	Animacja pisania tekstu (typewriter effect)
+-	Hover effects na przyciskach CTA
+-	Smooth scroll do sekcji po kliknięciu
+
+________________________________________
+2. NAWIGACJA
+Typ: Sticky header
+Elementy:
+-	Logo/Imię (po lewej)
+-	Menu: O mnie | Projekty | Metodologia | Współpraca | Kontakt
+-	Hamburger menu na mobile
+
+________________________________________
+3. SEKCJA "O MNIE"
+Layout: Dwukolumnowy (desktop) / Jednokolumnowy (mobile)
+Lewa kolumna:
+-	Zdjęcie profilowe (profesjonalne)
+-	Kluczowe liczby w boxach:
+
+[100+] Koncepcji projektów
+
+[2-4k zł] Koszt MVP
+
+[7-14 dni] Czas wdrożenia
+
+[5] Głównych narzędzi AI
+Prawa kolumna:
+Kim jestem i co robię
+
+Nazywam się Tomasz Kotliński. Od lat tworzę koncepcje 
+
+innowacyjnych projektów online – od rekrutacyjnych 
+
+portali branżowych po aplikacje mobilne i platformy 
+
+e-commerce. 
+
+Wykorzystuję potęgę sztucznej inteligencji i narzędzi 
+
+VIBE Codingu, by wdrażać MVP szybko, tanio i bez 
+
+zbędnych barier.
+
+"Nie jestem programistą. 
+
+Ale jestem twórcą projektów, które działają. 
+
+AI to mój zespół."
+
+________________________________________
+4. SEKCJA METODOLOGIA "AI + VIBE CODING"
+Layout: Centrowany z kartami narzędzi
+Nagłówek:
+Jak działam: AI + VIBE Coding = MVP za grosze
+
+Przełamałem barierę IT. Bariery informatyczne zostały przełamane.
+Karty narzędzi (5 kart w grid):
+[IKONA] Bolt.new
+
+Kreator aplikacji przez prompty
+
+"Budujesz front/back-end tylko słowami"
+
+[IKONA] Lovable.dev  
+
+Aplikacje przez konwersację z AI
+
+"UI, logika, bazy danych – wszystko AI"
+
+[IKONA] Replit Ghostwriter
+
+Rozmowa z AI w kodowaniu
+
+"AI pisze i refaktoryzuje kod za Ciebie"
+
+[IKONA] Manus.ai
+
+Projekty w GitHub przez prompty
+
+"Kod + dokumentacja + środowisko dev"
+
+[IKONA] MGX.dev
+
+Ekspresowe generowanie UI
+
+"Idealne dla MVP i startupów"
+Porównanie kosztów:
+TRADYCYJNIE          →    Z AI/VIBE CODING
+
+30-70 tys. zł        →    2-4 tys. zł
+
+3-6 miesięcy         →    7-14 dni
+
+Zespół 10 osób       →    Ja + AI
+
+Ryzyko przekroczenia →    Przewidywalny koszt
+
+________________________________________
+5. SEKCJA PROJEKTY
+Layout: Filtrowalne portfolio z kategoriami
+Nagłówek:
+Moje Projekty
+
+Setki pomysłów, dziesiątki koncepcji, wybrane do wdrożenia
+Filtry/Kategorie (8 przycisków):
+1.	🎯 Rekrutacja i Praca
+2.	🏥 Zdrowie i Medycyna
+3.	🤖 AI i Automatyzacja
+4.	💼 Usługi Niszowe
+5.	📚 Edukacja i Rozwój
+6.	💕 Lifestyle i Społeczność
+7.	⚖️ E-Commerce i Prawnicze
+8.	🏙️ Portale Miejskie
+Karty projektów:
+[MINIATURA/IKONA]
+
+Nazwa Projektu
+
+Krótki opis (2-3 zdania)
+
+[Status: Koncepcja/MVP/Wdrożone]
+
+[Zobacz więcej]
+Interakcje:
+-	Hover effects z animacją
+-	Modal z szczegółami projektu
+-	Filtrowanie animowane
+-	Lazy loading
+
+________________________________________
+6. SEKCJA WSPÓŁPRACA
+Layout: Centrowany z ikonami ról
+Nagłówek:
+Szukam Współpracy
+
+Jestem otwarty na współpracę w modelu win-win
+Role w grid (2x3):
+[IKONA] AI Prompt Engineers
+
+Osoby znające VIBE Coding i narzędzia AI
+
+[IKONA] Freelancerzy  
+
+Design, development, automatyzacja
+
+[IKONA] Marketing & Sprzedaż
+
+Zespoły marketingowe i sprzedażowe
+
+[IKONA] Customer Success
+
+Obsługa klienta, wsparcie techniczne
+
+[IKONA] Finanse & Księgowość
+
+Rozliczenia, działania finansowe
+
+[IKONA] Partnerzy & Inwestorzy
+
+Zainteresowani gotowymi MVP
+
+________________________________________
+7. SEKCJA MANIFEST "ANTY-AGENCJA"
+Layout: Pełna szerokość z kontrastowym tłem
+Treść:
+💡 Czas przestać przepłacać za mit "wielkiego IT"
+
+Koniec ery, w której niewiedza klienta była biznesowym atutem wykonawcy.
+
+❌ Dawniej: 40k zł za MVP z trzema ekranami
+
+✅ Dziś: 2-4k zł za pełnoprawną aplikację
+
+❌ Dawniej: 3-6 miesięcy "kodowania"  
+
+✅ Dziś: 7-14 dni od pomysłu do produktu
+
+❌ Dawniej: "Nie zna Pan Reacta? To będzie drożej"
+
+✅ Dziś: "Napisz prompt. Resztę zrobi AI"
+
+Bariery technologiczne zostały przełamane.
+
+Dziś prompt = produkt.
+CTA:
+[Chcesz zacząć? Zobacz narzędzia AI]
+
+________________________________________
+8. SEKCJA KONTAKT
+Layout: Dwukolumnowy
+Lewa kolumna - Dane kontaktowe:
+Nawiążmy kontakt
+
+📱 Telefon: 501 42 00 42
+
+✉️ Email: kotlinski.tomek@maja.com  
+
+📍 Lokalizacja: Poznań / Kujawy
+
+Dostępny dla:
+
+• Konsultacji projektowych
+
+• Współpracy długoterminowej  
+
+• Networkingu w branży AI
+
+• Dzielenia się doświadczeniem
+Prawa kolumna - Formularz:
+[Formularz kontaktowy]
+
+- Imię i nazwisko
+
+- Email  
+
+- Typ współpracy (dropdown)
+
+- Wiadomość
+
+- [Wyślij wiadomość]
+
+________________________________________
+9. STOPKA (FOOTER)
+Layout: Trzy kolumny
+Kolumna 1:
+Tomasz Kotliński
+
+AI Project Creator & VIBE Coding Specialist
+
+"Promptuję. Wdrażam. Sprzedaję."
+Kolumna 2:
+Szybkie linki
+
+• Projekty
+
+• Współpraca  
+
+• Metodologia
+
+• Kontakt
+
+• Blog (opcjonalnie)
+Kolumna 3:
+Narzędzia AI
+
+• Bolt.new
+
+• Lovable.dev
+
+• Replit.com
+
+• Manus.ai
+
+• MGX.dev
+Copyright:
+© 2025 Tomasz Kotliński | Strona stworzona w Bolt.new
+
+________________________________________
+DODATKOWE FUNKCJONALNOŚCI
+1. Blog/Aktualności (opcjonalnie)
+-	Sekcja z najnowszymi wpisami
+-	Testy MVP, case studies
+-	Linki do pełnych artykułów
+2. Newsletter
+-	Popup lub sekcja zapisu
+-	"Nowe projekty co miesiąc"
+3. Social Proof
+-	Testimoniale (jeśli są)
+-	Liczniki projektów
+-	Osiągnięcia
+4. Animacje i Interakcje
+-	Smooth scrolling
+-	Parallax effects (subtelne)
+-	Loading animations
+-	Hover states
+-	Micro-interactions
+5. SEO i Performance
+-	Meta tags
+-	Open Graph
+-	Structured data
+-	Lazy loading obrazów
+-	Optymalizacja Core Web Vitals
+
+________________________________________
+RESPONSYWNOŚĆ
+Desktop (1200px+):
+-	Pełne layouty wielokolumnowe
+-	Hover effects
+-	Większe animacje
+Tablet (768px - 1199px):
+-	Dwukolumnowe layouty
+-	Zredukowane animacje
+-	Touch-friendly buttons
+Mobile (320px - 767px):
+-	Jednokolumnowe layouty
+-	Hamburger menu
+-	Większe przyciski CTA
+-	Zoptymalizowane formularze
+
+________________________________________
+TECHNOLOGIE SUGEROWANE
+-	Framework: React/Next.js lub czysty HTML/CSS/JS
+-	Styling: Tailwind CSS lub CSS Modules
+-	Animacje: Framer Motion lub CSS animations
+-	Ikony: Lucide React lub Heroicons
+-	Hosting: Vercel, Netlify lub GitHub Pages
+
+Kompletna dokumentacja strony internetowej - Tomasz Kotliński
+Spis treści
+1.	Podsumowanie wykonawcze
+2.	Analiza wymagań
+3.	Struktura techniczna
+4.	Treści strony
+5.	Wytyczne implementacji
+6.	Plan wdrożenia
+7.	Załączniki
+
+________________________________________
+Podsumowanie wykonawcze
+Cel projektu
+Stworzenie profesjonalnej strony internetowej prezentującej Tomasza Kotlińskiego jako eksperta w dziedzinie AI i VIBE Coding, jego portfolio projektów racjonalizatorskich oraz zaproszenie do współpracy.
+Kluczowe założenia
+-	Grupa docelowa: AI Prompt Engineers, freelancerzy, zespoły marketingowe, potencjalni partnerzy biznesowi
+-	Główny przekaz: Przełamywanie barier IT przez narzędzia AI - MVP za grosze zamiast dziesiątek tysięcy
+-	Model biznesowy: Współpraca win-win, revenue share, partnerstwa
+-	Ton komunikacji: Profesjonalny, anty-establishment, inspirujący
+Kluczowe liczby
+-	8 kategorii projektów w portfolio
+-	50+ projektów w różnych fazach rozwoju
+-	2-4 tys. zł koszt typowego MVP
+-	7-14 dni czas realizacji
+-	95% redukcja kosztów vs tradycyjne IT
+
+________________________________________
+Analiza wymagań
+Informacje o kliencie
+-	Imię i nazwisko: Tomasz Kotliński
+-	Telefon: 501 42 00 42
+-	Email: kotlinski.tomek@maja.com
+-	Lokalizacja: Poznań / Kujawy
+-	Specjalizacja: AI Project Creator & VIBE Coding Specialist
+Cele biznesowe strony
+1.	Prezentacja kompetencji w AI i VIBE Coding
+2.	Showcase portfolio projektów w 8 kategoriach
+3.	Pozyskanie partnerów do współpracy
+4.	Budowanie wizerunku eksperta w tanich wdrożeniach MVP
+5.	Edukacja rynku o możliwościach narzędzi AI
+Kluczowe narzędzia do przedstawienia
+-	Bolt.new - kreator aplikacji przez prompty
+-	Lovable.dev - środowisko do interfejsów
+-	Replit Ghostwriter AI - konwersacja z AI w kodowaniu
+-	Manus.ai - tworzenie projektów w GitHub
+-	MGX.dev - ekspresowe generowanie aplikacji
+
+________________________________________
+Struktura techniczna
+Architektura strony
+-	Typ: One-page z możliwością scrollowania + podstrony dla projektów
+-	Layout: Responsywny, mobile-first
+-	Styl: Nowoczesny, minimalistyczny, tech-oriented
+-	Kolory: Ciemny motyw z akcentami AI (niebieski, fioletowy, zielony neon)
+Mapa sekcji
+1. SEKCJA HERO (100vh)
+-	Logo/Avatar + Imię
+-	Główne hasło przewodnie
+-	3 przyciski CTA
+-	Animowane tło AI
+2. NAWIGACJA (Sticky)
+-	Logo (po lewej)
+-	Menu: O mnie | Projekty | Metodologia | Współpraca | Kontakt
+-	Hamburger menu (mobile)
+3. SEKCJA "O MNIE"
+-	Layout dwukolumnowy (desktop)
+-	Zdjęcie + kluczowe liczby (lewa)
+-	Tekst prezentacyjny (prawa)
+-	Cytat przewodni
+4. SEKCJA METODOLOGIA
+-	Nagłówek centralny
+-	5 kart narzędzi AI (grid)
+-	Tabela porównawcza (tradycyjne vs AI)
+-	Proces pracy (5 kroków)
+5. SEKCJA PROJEKTY
+-	Filtry/kategorie (8 przycisków)
+-	Karty projektów (grid responsywny)
+-	Modal z szczegółami
+-	Status projektów
+6. SEKCJA WSPÓŁPRACA
+-	6 ról w grid (2x3)
+-	Modele współpracy
+-	Gwarancje i oczekiwania
+7. SEKCJA MANIFEST
+-	Pełna szerokość
+-	Kontrastowe tło
+-	Porównanie dawniej/dziś
+-	CTA do działania
+8. SEKCJA KONTAKT
+-	Dwukolumnowy layout
+-	Dane kontaktowe (lewa)
+-	Formularz (prawa)
+-	FAQ
+9. STOPKA
+-	4 kolumny informacyjne
+-	Linki społecznościowe
+-	Copyright
+Funkcjonalności interaktywne
+Animacje
+-	Typewriter effect w hero
+-	Smooth scrolling między sekcjami
+-	Hover effects na kartach
+-	Loading animations
+-	Parallax effects (subtelne)
+Formularze
+-	Formularz kontaktowy z walidacją
+-	Newsletter signup
+-	Dropdown z opcjami współpracy
+-	Auto-response po wysłaniu
+Nawigacja
+-	Sticky header z aktywną sekcją
+-	Smooth scroll do sekcji
+-	Breadcrumbs w projektach
+-	Back to top button
+Responsywność
+-	Breakpoints: 320px, 768px, 1024px, 1200px+
+-	Touch-friendly buttons
+-	Optimized images
+-	Fast loading
+
+________________________________________
+Wytyczne implementacji
+Technologie rekomendowane
+Frontend Framework
+-	React/Next.js - dla zaawansowanych funkcjonalności i SEO
+-	Alternatywnie: Czysty HTML/CSS/JS dla prostszej implementacji
+-	Styling: Tailwind CSS lub CSS Modules
+-	Animacje: Framer Motion lub CSS animations
+Narzędzia AI do implementacji
+-	Bolt.new - główne narzędzie do stworzenia strony
+-	Lovable.dev - alternatywa dla bardziej złożonych funkcji
+-	MGX.dev - do szybkiego prototypowania UI
+Hosting i deployment
+-	Vercel - rekomendowane dla Next.js
+-	Netlify - alternatywa dla statycznych stron
+-	GitHub Pages - opcja budżetowa
+Wymagania techniczne
+Performance
+-	Core Web Vitals: LCP < 2.5s, FID < 100ms, CLS < 0.1
+-	PageSpeed Score: 90+ na mobile i desktop
+-	Image optimization: WebP format, lazy loading
+-	Code splitting: Dla lepszej wydajności
+SEO
+-	Meta tags: Title, description, keywords dla każdej sekcji
+-	Open Graph: Dla social media sharing
+-	Structured data: JSON-LD dla lepszej indeksacji
+-	Sitemap.xml i robots.txt
+Accessibility
+-	WCAG 2.1 AA compliance
+-	Alt texts dla wszystkich obrazów
+-	ARIA labels dla interaktywnych elementów
+-	Keyboard navigation support
+-	Screen reader compatibility
+Security
+-	HTTPS obowiązkowe
+-	Form validation po stronie klienta i serwera
+-	CSRF protection dla formularzy
+-	Content Security Policy headers
+Integracje zewnętrzne
+Analytics
+-	Google Analytics 4 - tracking użytkowników
+-	Google Search Console - monitoring SEO
+-	Hotjar - heatmapy i nagrania sesji (opcjonalnie)
+Email i komunikacja
+-	EmailJS - obsługa formularza kontaktowego
+-	Mailchimp/ConvertKit - newsletter
+-	Calendly - rezerwacja spotkań (opcjonalnie)
+Social Media
+-	LinkedIn API - integracja z profilem
+-	GitHub API - pokazywanie repozytoriów
+-	Social sharing buttons - dla artykułów
+
+________________________________________
+Plan wdrożenia
+Faza 1: Przygotowanie (1-2 dni)
+	Przygotowanie assets (logo, zdjęcia, ikony)
+	Konfiguracja środowiska deweloperskiego
+	Wybór i konfiguracja narzędzi AI
+	Przygotowanie treści w formacie markdown
+Faza 2: Implementacja core (3-5 dni)
+	Stworzenie struktury strony w wybranym narzędziu AI
+	Implementacja sekcji Hero i nawigacji
+	Dodanie sekcji "O mnie" i "Metodologia"
+	Podstawowe stylowanie i responsywność
+Faza 3: Portfolio i funkcjonalności (2-3 dni)
+	Implementacja sekcji projektów z filtrami
+	Dodanie sekcji współpracy i manifestu
+	Implementacja formularza kontaktowego
+	Dodanie animacji i interakcji
+Faza 4: Optymalizacja (1-2 dni)
+	Optymalizacja wydajności i SEO
+	Testy responsywności na różnych urządzeniach
+	Walidacja accessibility
+	Konfiguracja analytics
+Faza 5: Deploy i testy (1 dzień)
+	Deploy na produkcję
+	Testy funkcjonalności
+	Konfiguracja domeny i SSL
+	Ostateczne sprawdzenie wszystkich funkcji
+Całkowity czas realizacji: 7-13 dni
+Budżet szacunkowy (przy użyciu AI tools)
+-	Narzędzia AI: 200-500 zł/miesiąc
+-	Hosting: 0-100 zł/miesiąc
+-	Domena: 50-100 zł/rok
+-	Dodatkowe integracje: 0-200 zł/miesiąc
+-	Całkowity koszt startowy: 300-800 zł
+
+________________________________________
+Metryki sukcesu
+KPI do monitorowania
+-	Czas na stronie: > 2 minuty
+-	Bounce rate: < 60%
+-	Conversion rate: > 2% (kontakt/newsletter)
+-	Page load time: < 3 sekundy
+-	Mobile traffic: > 50%
+Cele biznesowe (3 miesiące)
+-	Zapytania o współpracę: 10+ miesięcznie
+-	Newsletter subscribers: 100+ osób
+-	Social media followers: 500+ na LinkedIn
+-	Organic traffic: 1000+ miesięcznie
+-	Backlinks: 20+ z branżowych stron
+Optymalizacja i rozwój
+-	A/B testing różnych wersji CTA
+-	Heatmap analysis zachowań użytkowników
+-	Regularne updates portfolio projektów
+-	Blog content dla SEO i thought leadership
+-	Case studies z realizowanych projektów
+
+________________________________________
+Załączniki
+Lista plików dostarczonych
+1.	struktura_strony.md - Szczegółowa struktura techniczna
+2.	tresci_strony.md - Kompletne treści dla wszystkich sekcji
+3.	analiza_wymagan.md - Analiza potrzeb i grupy docelowej
+4.	projekty_lista.txt - Pełna lista projektów z oryginalnego dokumentu
+5.	dokumentacja_kompletna.md - Niniejsza dokumentacja
+Rekomendacje narzędzi AI do implementacji
+Główne narzędzie: Bolt.new
+Prompt startowy:
+
+Stwórz profesjonalną stronę internetową one-page dla Tomasza Kotlińskiego - AI Project Creator. 
+
+Wymagania:
+
+- Nowoczesny design z ciemnym motywem i akcentami AI
+
+- Responsywna strona z smooth scrolling
+
+- Sekcje: Hero, O mnie, Metodologia, Projekty, Współpraca, Manifest, Kontakt
+
+- Animacje i hover effects
+
+- Formularz kontaktowy
+
+- Portfolio projektów z filtrami (8 kategorii)
+
+Styl: Tech-oriented, minimalistyczny, profesjonalny
+
+Kolory: Ciemny + niebieski/fioletowy/zielony neon
+Alternatywne narzędzie: Lovable.dev
+Prompt startowy:
+
+Zbuduj stronę prezentacyjną dla eksperta AI i VIBE Coding. Strona ma pokazywać portfolio 50+ projektów w 8 kategoriach, metodologię pracy z AI tools, i zapraszać do współpracy. Design: nowoczesny, tech, ciemny motyw z akcentami neonowymi.
+Checklist przed publikacją
+Treść i funkcjonalność
+	Wszystkie sekcje zawierają kompletne treści
+	Dane kontaktowe są poprawne (tel: 501 42 00 42, email: kotlinski.tomek@maja.com)
+	Formularze działają poprawnie
+	Linki do narzędzi AI są aktywne
+	Portfolio projektów jest kompletne (8 kategorii)
+Technicznie
+	Strona jest responsywna (mobile, tablet, desktop)
+	Wszystkie animacje działają płynnie
+	Czas ładowania < 3 sekundy
+	Brak błędów w konsoli przeglądarki
+	SEO meta tags są skonfigurowane
+Biznesowo
+	CTA są jasne i zachęcające do działania
+	Przekaz anty-agencja jest wyraźny
+	Narzędzia AI są dobrze zaprezentowane
+	Możliwości współpracy są szczegółowo opisane
+	Dane kontaktowe są widoczne i dostępne
+
+________________________________________
+Podsumowanie
+Co zostało dostarczone
+Kompletna dokumentacja strony internetowej dla Tomasza Kotlińskiego zawierająca:
+
+1.	Szczegółową analizę wymagań na podstawie przesłanych materiałów
+2.	Profesjonalną strukturę strony z 9 głównymi sekcjami
+3.	Kompletne treści dla wszystkich sekcji, napisane w angażującym stylu
+4.	Wytyczne techniczne do implementacji z użyciem narzędzi AI
+5.	Plan wdrożenia z harmonogramem i budżetem
+6.	Metryki sukcesu i KPI do monitorowania
+Kluczowe zalety rozwiązania
+-	Zgodność z filozofią VIBE Coding - strona sama jest przykładem taniego, szybkiego wdrożenia
+-	Kompletne portfolio - wszystkie 50+ projektów z 8 kategorii uwzględnione
+-	Jasny przekaz biznesowy - anty-agencja, AI tools, współpraca win-win
+-	Gotowość do implementacji - szczegółowe prompty dla narzędzi AI
+-	Skalowalność - możliwość łatwego dodawania nowych projektów i treści
+Następne kroki
+1.	Wybór narzędzia AI (rekomendacja: Bolt.new)
+2.	Przygotowanie assets (logo, zdjęcia, ikony)
+3.	Implementacja według dostarczonego planu (7-13 dni)
+4.	Testy i optymalizacja przed publikacją
+5.	Launch i promocja w social media
+Szacunkowy ROI
+-	Koszt implementacji: 300-800 zł (vs 15-30k zł tradycyjnie)
+-	Czas realizacji: 7-13 dni (vs 2-3 miesiące tradycyjnie)
+-	Potencjał biznesowy: Pozyskanie 10+ zapytań miesięcznie o współpracę
+-	Oszczędności: 95% vs tradycyjne agencje
+
+Strona będzie żywym przykładem filozofii Tomasza - pokazując, że można stworzyć profesjonalną, funkcjonalną stronę za grosze, używając narzędzi AI zamiast drogich agencji.
+
+________________________________________
+
+Dokumentacja przygotowana przez: Manus AI
+Data: 18 stycznia 2025
+Wersja: 1.0
+Status: Gotowa do implementacji
+
