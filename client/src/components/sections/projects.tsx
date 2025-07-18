@@ -1,183 +1,206 @@
+import { useState } from "react";
+
 export default function Projects() {
-  const projectCategories = [
+  const [activeCategory, setActiveCategory] = useState("wszystko");
+
+  const categories = [
+    { id: "wszystko", name: "Wszystko", icon: "fas fa-th" },
+    { id: "rekrutacja", name: "Rekrutacja", icon: "fas fa-users" },
+    { id: "zdrowie", name: "Zdrowie", icon: "fas fa-heartbeat" },
+    { id: "ai", name: "AI & Automatyzacja", icon: "fas fa-robot" },
+    { id: "niszowe", name: "Usługi Niszowe", icon: "fas fa-briefcase" },
+    { id: "edukacja", name: "Edukacja", icon: "fas fa-graduation-cap" },
+    { id: "lifestyle", name: "Lifestyle", icon: "fas fa-heart" },
+    { id: "ecommerce", name: "E-commerce", icon: "fas fa-balance-scale" },
+    { id: "portale", name: "Portale", icon: "fas fa-city" }
+  ];
+
+  const projects = [
     {
-      icon: "fas fa-users",
-      title: "Rekrutacja & Praca",
-      color: "text-electric-cyan",
-      description: "Rewolucja w sposobie łączenia pracodawców z kandydatami poprzez specjalizację branżową i wykorzystanie AI do lepszego dopasowania.",
-      projects: [
-        "TIRJOB - Branżowy portal dla kierowców zawodowych",
-        "MEDTALENTO - Rekrutacja w ochronie zdrowia", 
-        "ITJOBSTART - Nowoczesny portal IT",
-        "HORECAWORK.PL - Portal dla branży gastronomicznej",
-        "PRACAWHOTELU.PL - Specjalizacja hotelarska",
-        "BUDJOB.PL - Branża budowlana"
-      ],
-      additionalCount: 3
+      id: 1,
+      name: "TIRJOB",
+      description: "Branżowy portal dla kierowców zawodowych",
+      category: "rekrutacja",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Portal rekrutacyjny", "Kategorizacja C, CE"],
+      progress: 85
     },
     {
-      icon: "fas fa-heartbeat",
-      title: "Zdrowie, Medycyna, Wellness",
-      color: "text-neural-purple",
-      description: "Demokratyzacja dostępu do informacji medycznych i usług zdrowotnych poprzez technologie cyfrowe.",
-      projects: [
-        "FARMA_MED - Portal farmaceutyczny",
-        "O!LEK - Aplikacja mobilna porównywania leków",
-        "ZNANE LEKI - Baza leków z opiniami",
-        "ZNANE KOSMETYKI - Analiza kosmetyków",
-        "LA MASSAGE - Usługi masażu",
-        "FITLIFELAB - Zdrowy styl życia"
-      ],
-      additionalCount: 5
+      id: 2,
+      name: "MEDTALENTO", 
+      description: "Rekrutacja w ochronie zdrowia",
+      category: "rekrutacja",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["Lekarze", "Pielęgniarki"],
+      progress: 100
     },
     {
-      icon: "fas fa-robot",
-      title: "AI, Automatyzacja, Biznes",
-      color: "text-matrix-green",
-      description: "Wykorzystanie sztucznej inteligencji do automatyzacji procesów biznesowych i tworzenia nowych modeli działania.",
-      projects: [
-        "AUTOBLOGAGENT - Automatyczne blogowanie AI",
-        "PORTAL NEURAL HUB - Katalog narzędzi AI",
-        "VIRTUALNY ASYSTENT - Zdalny asystent AI",
-        "ASYSTENT FREELANCERA - Wsparcie freelancerów",
-        "PLATFORMA CROWDFUNDINGOWA - Własny crowdfunding"
-      ],
-      additionalCount: 3
+      id: 3,
+      name: "ITJOBSTART",
+      description: "Nowoczesny portal IT",
+      category: "rekrutacja", 
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["React", "Python"],
+      progress: 75
     },
     {
-      icon: "fas fa-briefcase",
-      title: "Usługi Niszowe",
-      color: "text-energy-orange",
-      description: "Digitalizacja tradycyjnych branż i tworzenie platform dla specjalistycznych usług.",
-      projects: [
-        "POLSKIEPOGRZEBY.PL - Portal branży funeralnej",
-        "STRAŻNICY PAMIĘCI - Opieka nad grobami",
-        "BUKIET EXPRESS - Pośrednik kwiatowy"
-      ],
-      additionalCount: 0
+      id: 4,
+      name: "FARMA_MED",
+      description: "Portal farmaceutyczny",
+      category: "zdrowie",
+      status: "KONCEPCJA",
+      statusColor: "bg-energy-orange",
+      technologies: ["Leki", "Suplementy"],
+      progress: 45
     },
     {
-      icon: "fas fa-graduation-cap",
-      title: "Edukacja i Rozwój",
-      color: "text-electric-cyan",
-      description: "Personalizacja procesu uczenia się i tworzenie dostępnych platform edukacyjnych.",
-      projects: [
-        "TRENUJLEPIEJ.PL - Portal treningowo-edukacyjny",
-        "MIEJSCAMARZEN.PL - Turystyka duchowa",
-        "MAGICPAGESAI.COM - Spersonalizowane książki"
-      ],
-      additionalCount: 0
+      id: 5,
+      name: "O!LEK",
+      description: "Aplikacja mobilna porównywania leków",
+      category: "zdrowie",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Mobile App", "AI Recommendations"],
+      progress: 80
     },
     {
-      icon: "fas fa-heart",
-      title: "Lifestyle i Społeczność",
-      color: "text-neural-purple",
-      description: "Budowanie społeczności wokół wspólnych zainteresowań i stylu życia.",
-      projects: [
-        "HOMOSONLY.PL - Portal LGBT+",
-        "ARTNAŚCIANIE - E-commerce obrazów",
-        "AMORX - Projekt lifestyle'owo-erotyczny",
-        "KULINARNA POLSKA.PL - Portal kulinarny"
-      ],
-      additionalCount: 0
+      id: 6,
+      name: "AUTOBLOGAGENT",
+      description: "Automatyczne blogowanie AI",
+      category: "ai",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["WordPress", "AI Content"],
+      progress: 95
     },
     {
-      icon: "fas fa-balance-scale",
-      title: "E-commerce i Prawnicze",
-      color: "text-matrix-green",
-      description: "Uproszczenie skomplikowanych procesów prawnych i biznesowych poprzez automatyzację.",
-      projects: [
-        "ZNANEKLINIKI.PL - Marketplace klinik",
-        "LEGISWEB.PL - E-commerce dokumentów prawnych",
-        "LEGALSTART.PL - Generator dokumentów",
-        "ALIMENTOMAT - Generator pozwów o alimenty",
-        "MEDIALIA.PL - Platforma przetargowa"
-      ],
-      additionalCount: 1
+      id: 7,
+      name: "PORTAL NEURAL HUB",
+      description: "Katalog narzędzi AI",
+      category: "ai",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["AI Tools", "Reviews"],
+      progress: 60
     },
     {
-      icon: "fas fa-city",
-      title: "Portale Miejskie i Tematyczne",
-      color: "text-energy-orange",
-      description: "Tworzenie lokalnych ekosystemów informacyjnych i społecznościowych.",
-      projects: [
-        "FAKTYPOZNAN.PL - Portal miasta Poznania",
-        "PORTAL R360 - Rodzicelstwo 360",
-        "PLANER PODRÓŻY - Planowanie wyjazdów",
-        "RENRadar - Wyszukiwarka mieszkań",
-        "MECENASIK - Edukacja prawna"
-      ],
-      additionalCount: 0
+      id: 8,
+      name: "POLSKIEPOGRZEBY",
+      description: "Portal branży funeralnej",
+      category: "niszowe",
+      status: "KONCEPCJA",
+      statusColor: "bg-energy-orange",
+      technologies: ["Wyszukiwarka", "Poradniki"],
+      progress: 40
+    },
+    {
+      id: 9,
+      name: "STRAŻNICY PAMIĘCI",
+      description: "Opieka nad grobami",
+      category: "niszowe",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Mobile App", "Abonament"],
+      progress: 70
     }
   ];
 
-  const featuredProjects = [
-    {
-      title: "TIRJOB",
-      description: "Branżowy portal dla kierowców zawodowych",
-      details: "Specjalistyczna platforma dla kierowców kategorii C, CE z podziałem na oferty krajowe, UE i Niemcy.",
-      color: "border-electric-cyan/20 text-electric-cyan"
-    },
-    {
-      title: "FARMA_MED",
-      description: "Portal farmaceutyczny",
-      details: "Rozbudowany serwis o lekach i suplementach z sekcjami INFO MED, TECH MED, LAW MED.",
-      color: "border-neural-purple/20 text-neural-purple"
-    },
-    {
-      title: "AUTOBLOGAGENT",
-      description: "Automatyczne blogowanie AI",
-      details: "System generujący i publikujący artykuły na WordPress z integracją grafiki AI.",
-      color: "border-matrix-green/20 text-matrix-green"
-    }
-  ];
+  const filteredProjects = activeCategory === "wszystko" 
+    ? projects 
+    : projects.filter(project => project.category === activeCategory);
 
   return (
     <section id="projects" className="py-20">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-responsive-5xl font-space font-bold mb-6 text-holo">
-            Moje Projekty
+          <h2 className="text-responsive-5xl font-space font-bold mb-6 text-gradient">
+            Projekty
           </h2>
-          <p className="text-xl text-silver-gray">Setki pomysłów, dziesiątki koncepcji, wybrane do wdrożenia</p>
+          <p className="text-xl text-silver-gray">40+ projektów stworzonych z wykorzystaniem AI i VIBE Coding</p>
         </div>
         
-        {/* Project Categories */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
-          {projectCategories.map((category, index) => (
-            <div key={index} className="card-holo rounded-xl p-6 hover:transform hover:scale-105 transition-all duration-300">
-              <div className="flex items-center mb-4">
-                <i className={`${category.icon} text-2xl ${category.color} mr-3`}></i>
-                <h3 className="text-lg font-space font-semibold">{category.title}</h3>
+        {/* Category Filters */}
+        <div className="flex flex-wrap justify-center gap-3 mb-12">
+          {categories.map((category) => (
+            <button
+              key={category.id}
+              onClick={() => setActiveCategory(category.id)}
+              className={`px-4 py-2 rounded-full border text-sm transition-all duration-300 flex items-center space-x-2 ${
+                activeCategory === category.id
+                  ? 'bg-electric-cyan text-neural-black border-electric-cyan'
+                  : 'bg-transparent text-silver-gray border-gray-600 hover:border-electric-cyan hover:text-electric-cyan'
+              }`}
+            >
+              <i className={`${category.icon} text-xs`}></i>
+              <span>{category.name}</span>
+            </button>
+          ))}
+        </div>
+
+        {/* Projects Grid */}
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {filteredProjects.map((project) => (
+            <div key={project.id} className="card-holo rounded-xl p-6 hover:transform hover:scale-105 transition-all duration-300">
+              {/* Project Header */}
+              <div className="flex justify-between items-start mb-4">
+                <h3 className="text-xl font-space font-bold text-ghost-white">{project.name}</h3>
+                <span className={`px-3 py-1 rounded-full text-xs font-semibold text-neural-black ${project.statusColor}`}>
+                  {project.status}
+                </span>
               </div>
-              <p className="text-xs text-silver-gray mb-4 leading-relaxed">{category.description}</p>
-              <div className="space-y-2 text-sm">
-                {category.projects.map((project, projectIndex) => (
-                  <div key={projectIndex} className="text-ghost-white">• {project}</div>
+
+              {/* Project Description */}
+              <p className="text-sm text-silver-gray mb-4 leading-relaxed">{project.description}</p>
+
+              {/* Technologies */}
+              <div className="flex flex-wrap gap-2 mb-4">
+                {project.technologies.map((tech, index) => (
+                  <span
+                    key={index}
+                    className="px-3 py-1 bg-neural-black bg-opacity-50 rounded-full text-xs text-electric-cyan border border-electric-cyan border-opacity-30"
+                  >
+                    {tech}
+                  </span>
                 ))}
-                {category.additionalCount > 0 && (
-                  <div className="text-silver-gray text-xs mt-2">+{category.additionalCount} projektów więcej</div>
-                )}
+              </div>
+
+              {/* Progress Bar */}
+              <div className="mb-4">
+                <div className="flex justify-between items-center mb-2">
+                  <span className="text-xs text-silver-gray">Postęp</span>
+                  <span className="text-xs text-electric-cyan">{project.progress}%</span>
+                </div>
+                <div className="w-full bg-neural-black bg-opacity-50 rounded-full h-2">
+                  <div
+                    className="bg-gradient-to-r from-electric-cyan to-matrix-green h-2 rounded-full transition-all duration-500"
+                    style={{ width: `${project.progress}%` }}
+                  ></div>
+                </div>
               </div>
             </div>
           ))}
         </div>
 
-        {/* Featured Projects Showcase */}
-        <div className="card-holo rounded-2xl p-8">
-          <h3 className="text-2xl font-space font-bold mb-8 text-center text-gradient">Wybrane Projekty - Szczegóły</h3>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {featuredProjects.map((project, index) => (
-              <div key={index} className={`bg-dark-matrix/50 rounded-xl p-6 border ${project.color}`}>
-                <h4 className={`text-lg font-space font-semibold mb-2 ${project.color.split(' ')[1]}`}>
-                  {project.title}
-                </h4>
-                <p className="text-sm text-silver-gray mb-3">{project.description}</p>
-                <p className="text-xs text-ghost-white leading-relaxed">
-                  {project.details}
-                </p>
-              </div>
-            ))}
+        {/* Stats */}
+        <div className="grid md:grid-cols-4 gap-8 mt-16">
+          <div className="text-center">
+            <div className="text-3xl font-space font-bold text-electric-cyan mb-2">40+</div>
+            <div className="text-sm text-silver-gray">Projektów</div>
+          </div>
+          <div className="text-center">
+            <div className="text-3xl font-space font-bold text-neural-purple mb-2">8</div>
+            <div className="text-sm text-silver-gray">Kategorii</div>
+          </div>
+          <div className="text-center">
+            <div className="text-3xl font-space font-bold text-matrix-green mb-2">25+</div>
+            <div className="text-sm text-silver-gray">Live Projects</div>
+          </div>
+          <div className="text-center">
+            <div className="text-3xl font-space font-bold text-energy-orange mb-2">3</div>
+            <div className="text-sm text-silver-gray">Lata VIBE Coding</div>
           </div>
         </div>
       </div>
