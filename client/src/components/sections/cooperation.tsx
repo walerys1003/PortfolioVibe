@@ -183,7 +183,7 @@ export default function Cooperation() {
 
         {/* Cooperation Roles */}
         <div className="mb-16">
-          <h3 className="text-responsive-3xl font-space font-bold mb-12 text-center text-holo">Role, których szukam</h3>
+          <h3 className="text-5xl md:text-6xl font-space font-black mb-12 text-center text-holo">Role, których szukam</h3>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {cooperationRoles.map((role, index) => (
               <div key={index} className="card-holo rounded-xl p-6 hover:transform hover:scale-105 transition-all duration-300">
