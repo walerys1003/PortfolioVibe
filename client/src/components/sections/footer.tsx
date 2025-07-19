@@ -142,9 +142,7 @@ export default function Footer() {
             <p className="text-sm text-silver-gray">
               © 2025 Tomasz Kotliński | AI Project Creator
             </p>
-            <p className="text-xs text-neural-purple mt-2">
-              Strona stworzona w Bolt.new - przykład VIBE Coding w praktyce
-            </p>
+
             <div className="mt-3 space-x-4">
               <a href="#" className="text-xs text-silver-gray hover:text-electric-cyan transition-colors duration-300">Polityka prywatności</a>
               <span className="text-xs text-gray-600">|</span>
