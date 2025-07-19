@@ -65,7 +65,8 @@ export default function AntiAgency() {
     "Przetestować ją na realnych użytkownikach w następnym tygodniu", 
     "Iterować i rozwijać na podstawie feedbacku",
     "Skalować tylko te funkcje, które rzeczywiście są potrzebne",
-    "Płacić tylko za to, co faktycznie wykorzystujesz"
+    "Płacić tylko za to, co faktycznie wykorzystujesz",
+    "Konkurować z dużymi graczami, nie mając własnego zespołu IT"
   ];
 
   const marketImpact = [
