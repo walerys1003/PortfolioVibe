@@ -100,7 +100,8 @@ export default function AntiAgency() {
     "Bezpieczeństwo aplikacji obsługujących wrażliwe dane",
     "Integracje z legacy systemami korporacyjnymi", 
     "Compliance z restrykcyjnymi regulacjami branżowymi",
-    "Optymalizacja wydajności dla krytycznych aplikacji"
+    "Optymalizacja wydajności dla krytycznych aplikacji",
+    "Architektura rozproszonego systemu z wieloma usługami i mikroserwisami"
   ];
 
   return (
