@@ -121,9 +121,9 @@ export default function AntiAgency() {
               <div className="inline-block relative">
                 <div className="absolute -inset-8 bg-gradient-to-r from-energy-orange/40 via-red-500/40 to-energy-orange/40 rounded-3xl blur-2xl opacity-70 animate-pulse"></div>
                 <div className="relative bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-3xl p-12 border-2 border-energy-orange/60">
-                  <h3 className="text-4xl md:text-6xl font-space font-black text-center mb-8">
+                  <h3 className="text-3xl md:text-4xl font-space font-bold text-center mb-8">
                     <span className="block text-energy-orange mb-4">WIELKI MIT IT</span>
-                    <span className="block text-red-400">RUNĄŁ</span>
+                    <span className="block text-electric-cyan">RUNĄŁ</span>
                   </h3>
                   
                   <div className="flex justify-center items-center gap-4 mb-8">
