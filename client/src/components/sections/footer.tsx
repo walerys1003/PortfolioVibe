@@ -95,6 +95,10 @@ export default function Footer() {
                 <i className="fas fa-palette text-electric-cyan mr-2"></i>
                 MGX.dev - UI generator
               </li>
+              <li className="flex items-center">
+                <i className="fas fa-magic text-energy-orange mr-2"></i>
+                Same.new - tworzy pełne aplikacje za pomocą prostych poleceń (promptów). Wykorzystuje AI‑asystenta (tzw. Agenticmax), oferuje edytor, backend, integrację z bazami danych.
+              </li>
             </ul>
           </div>
           
