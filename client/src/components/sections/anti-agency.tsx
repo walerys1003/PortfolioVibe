@@ -52,6 +52,11 @@ export default function AntiAgency() {
       icon: "fas fa-comments",
       title: "Komunikacyjne",
       description: "Konwersacja z AI zastępuje skomplikowane specyfikacje techniczne"
+    },
+    {
+      icon: "fas fa-brain",
+      title: "Mentalne",
+      description: "Tworzenie aplikacji przestaje być zarezerwowane dla grona ekspertów – teraz każdy jest twórcą"
     }
   ];
 
