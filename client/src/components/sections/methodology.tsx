@@ -61,7 +61,7 @@ export default function Methodology() {
             <div className="absolute inset-0 flex items-center justify-center opacity-20">
               <div className="w-96 h-96 bg-gradient-to-r from-electric-cyan to-neural-purple rounded-full blur-3xl animate-pulse"></div>
             </div>
-            <h3 className="text-5xl md:text-6xl font-space font-black text-transparent bg-clip-text bg-gradient-to-r from-electric-cyan via-neural-purple to-matrix-green mb-4 animate-gradient-text relative z-10">
+            <h3 className="text-5xl md:text-6xl font-space font-black text-holo mb-4 relative z-10">
               Moje narzędzia AI
             </h3>
             <div className="h-1 w-32 mx-auto bg-gradient-to-r from-electric-cyan to-neural-purple rounded-full mb-4"></div>
