@@ -373,102 +373,250 @@ export default function AntiAgency() {
           </div>
         </div>
 
-        {/* Comparison: Old vs New */}
-        <div className="mb-16">
-          <h3 className="text-responsive-3xl font-space font-bold mb-12 text-center text-holo">Porównanie: Dawniej vs. Dziś</h3>
-          <div className="grid lg:grid-cols-2 gap-8">
-            <div className="card-holo rounded-xl p-6">
-              <h4 className="text-xl font-space font-semibold mb-6 text-energy-orange flex items-center">
-                <i className="fas fa-times-circle mr-3"></i>
-                Dawniej
-              </h4>
-              <div className="space-y-4">
-                {oldVsNew.map((item, index) => (
-                  <div key={index}>
-                    <span className="text-sm font-semibold text-energy-orange">{item.aspect}:</span>
-                    <p className="text-sm text-silver-gray">{item.old}</p>
-                  </div>
-                ))}
+        {/* AI-POWERED COMPARISON SECTION */}
+        <div className="relative mb-20 overflow-hidden">
+          {/* Background Effects */}
+          <div className="absolute inset-0 -z-10">
+            <div className="absolute top-1/2 left-1/4 w-80 h-80 bg-gradient-to-br from-neural-purple/20 via-electric-cyan/20 to-transparent rounded-full blur-3xl animate-pulse"></div>
+            <div className="absolute bottom-1/4 right-1/4 w-72 h-72 bg-gradient-to-tl from-matrix-green/20 via-neural-purple/20 to-transparent rounded-full blur-3xl animate-pulse delay-1000"></div>
+          </div>
+
+          <div className="relative z-10 max-w-7xl mx-auto">
+            <div className="text-center mb-16">
+              <h3 className="text-3xl md:text-4xl font-space font-bold mb-8 text-holo">
+                EWOLUCJA IT
+              </h3>
+              <div className="flex justify-center items-center gap-6">
+                <div className="w-12 h-12 bg-gradient-to-br from-energy-orange to-neural-purple rounded-full flex items-center justify-center animate-pulse">
+                  <i className="fas fa-history text-xl text-white"></i>
+                </div>
+                <div className="h-1 w-24 bg-gradient-to-r from-energy-orange to-matrix-green rounded-full"></div>
+                <div className="w-16 h-16 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-2xl">
+                  <i className="fas fa-robot text-2xl text-white"></i>
+                </div>
+                <div className="h-1 w-24 bg-gradient-to-r from-matrix-green to-electric-cyan rounded-full"></div>
+                <div className="w-12 h-12 bg-gradient-to-br from-matrix-green to-electric-cyan rounded-full flex items-center justify-center animate-pulse delay-500">
+                  <i className="fas fa-microchip text-xl text-white"></i>
+                </div>
               </div>
             </div>
-            <div className="card-holo rounded-xl p-6">
-              <h4 className="text-xl font-space font-semibold mb-6 text-matrix-green flex items-center">
-                <i className="fas fa-check-circle mr-3"></i>
-                Dziś
-              </h4>
-              <div className="space-y-4">
-                {oldVsNew.map((item, index) => (
-                  <div key={index}>
-                    <span className="text-sm font-semibold text-matrix-green">{item.aspect}:</span>
-                    <p className="text-sm text-silver-gray">{item.new}</p>
+
+            <div className="grid lg:grid-cols-2 gap-12">
+              {/* Legacy IT Block */}
+              <div className="group relative">
+                <div className="absolute -inset-4 bg-gradient-to-r from-energy-orange/30 to-neural-purple/30 rounded-3xl blur-xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
+                <div className="relative bg-gradient-to-br from-gray-900/95 to-energy-orange/10 rounded-3xl p-8 border-2 border-energy-orange/50 hover:border-energy-orange/80 transition-all duration-500">
+                  
+                  <div className="flex items-center gap-4 mb-8">
+                    <div className="w-16 h-16 bg-gradient-to-br from-energy-orange to-neural-purple rounded-full flex items-center justify-center shadow-2xl">
+                      <i className="fas fa-building text-2xl text-white"></i>
+                    </div>
+                    <h4 className="text-3xl font-space font-bold text-energy-orange">LEGACY IT</h4>
                   </div>
-                ))}
+                  
+                  <div className="space-y-6">
+                    {oldVsNew.map((item, index) => (
+                      <div key={index} className="bg-neural-black/50 rounded-xl p-4 border border-energy-orange/30">
+                        <div className="flex items-center gap-3 mb-2">
+                          <div className="w-6 h-6 bg-energy-orange rounded-full flex items-center justify-center">
+                            <i className="fas fa-times text-xs text-white"></i>
+                          </div>
+                          <span className="text-lg font-semibold text-energy-orange">{item.aspect}</span>
+                        </div>
+                        <p className="text-silver-gray ml-9">{item.old}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              {/* AI-Powered Block */}
+              <div className="group relative">
+                <div className="absolute -inset-4 bg-gradient-to-r from-electric-cyan/30 to-matrix-green/30 rounded-3xl blur-xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
+                <div className="relative bg-gradient-to-br from-gray-900/95 to-matrix-green/10 rounded-3xl p-8 border-2 border-matrix-green/50 hover:border-matrix-green/80 transition-all duration-500">
+                  
+                  <div className="flex items-center gap-4 mb-8">
+                    <div className="w-16 h-16 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-2xl shadow-electric-cyan/50 animate-pulse">
+                      <i className="fas fa-brain text-2xl text-white"></i>
+                    </div>
+                    <h4 className="text-3xl font-space font-bold text-matrix-green">AI CODING</h4>
+                  </div>
+                  
+                  <div className="space-y-6">
+                    {oldVsNew.map((item, index) => (
+                      <div key={index} className="bg-neural-black/50 rounded-xl p-4 border border-matrix-green/30">
+                        <div className="flex items-center gap-3 mb-2">
+                          <div className="w-6 h-6 bg-matrix-green rounded-full flex items-center justify-center">
+                            <i className="fas fa-check text-xs text-white"></i>
+                          </div>
+                          <span className="text-lg font-semibold text-matrix-green">{item.aspect}</span>
+                        </div>
+                        <p className="text-silver-gray ml-9">{item.new}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Barriers Breached */}
-        <div className="mb-16">
-          <h3 className="text-responsive-3xl font-space font-bold mb-12 text-center text-gradient">Bariery zostały przełamane</h3>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {barriersBreached.map((barrier, index) => (
-              <div key={index} className="card-holo rounded-xl p-6 text-center">
-                <i className={`${barrier.icon} text-3xl text-electric-cyan mb-4`}></i>
-                <h4 className="text-lg font-space font-semibold mb-3 text-electric-cyan">{barrier.title}</h4>
-                <p className="text-sm text-silver-gray leading-relaxed">{barrier.description}</p>
-              </div>
-            ))}
+        {/* AI BARRIERS ELIMINATED */}
+        <div className="relative mb-20 overflow-hidden">
+          <div className="absolute inset-0 -z-10">
+            <div className="absolute top-1/3 left-1/3 w-64 h-64 bg-gradient-to-br from-electric-cyan/20 via-matrix-green/20 to-transparent rounded-full blur-2xl animate-pulse"></div>
+            <div className="absolute bottom-1/3 right-1/3 w-64 h-64 bg-gradient-to-tl from-neural-purple/20 via-electric-cyan/20 to-transparent rounded-full blur-2xl animate-pulse delay-700"></div>
           </div>
-        </div>
 
-        {/* New Reality */}
-        <div className="mb-16">
-          <h3 className="text-responsive-3xl font-space font-bold mb-12 text-center text-neural-purple">Nowa rzeczywistość</h3>
-          <div className="card-holo rounded-xl p-8">
-            <p className="text-center text-silver-gray mb-6">Dziś, jeśli masz pomysł i potrafisz go jasno opisać, możesz:</p>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-              {newReality.map((reality, index) => (
-                <div key={index} className="flex items-center">
-                  <i className="fas fa-arrow-right text-neural-purple mr-3"></i>
-                  <span className="text-sm text-ghost-white">{reality}</span>
+          <div className="relative z-10 max-w-7xl mx-auto text-center">
+            <h3 className="text-3xl md:text-4xl font-space font-bold mb-12 text-electric-cyan">
+              BARIERY PRZEŁAMANE
+            </h3>
+            
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {barriersBreached.map((barrier, index) => (
+                <div key={index} className="group relative">
+                  <div className="absolute -inset-2 bg-gradient-to-r from-electric-cyan/30 to-matrix-green/30 rounded-2xl blur-lg opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
+                  <div className="relative bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-2xl p-8 border border-electric-cyan/30 hover:border-electric-cyan/60 transition-all duration-300">
+                    <div className="w-16 h-16 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg">
+                      <i className={`${barrier.icon} text-2xl text-white`}></i>
+                    </div>
+                    <h4 className="text-xl font-space font-semibold mb-4 text-electric-cyan">{barrier.title}</h4>
+                    <p className="text-silver-gray leading-relaxed">{barrier.description}</p>
+                  </div>
                 </div>
               ))}
             </div>
           </div>
         </div>
 
-        {/* Market Impact */}
-        <div className="mb-16">
-          <h3 className="text-responsive-3xl font-space font-bold mb-12 text-center text-matrix-green">Co to oznacza dla rynku</h3>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {marketImpact.map((impact, index) => (
-              <div key={index} className="card-holo rounded-xl p-6">
-                <h4 className="text-lg font-space font-semibold mb-3 text-matrix-green">Dla {impact.group.toLowerCase()}:</h4>
-                <p className="text-sm text-silver-gray">{impact.impact}</p>
+        {/* AI-POWERED REALITY */}
+        <div className="relative mb-20 overflow-hidden">
+          <div className="absolute inset-0 -z-10">
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-gradient-to-r from-neural-purple/20 via-electric-cyan/20 to-matrix-green/20 rounded-full blur-3xl animate-pulse"></div>
+          </div>
+
+          <div className="relative z-10 max-w-6xl mx-auto">
+            <div className="text-center mb-12">
+              <h3 className="text-3xl md:text-4xl font-space font-bold mb-8 text-neural-purple">
+                NOWA RZECZYWISTOŚĆ AI
+              </h3>
+              <p className="text-xl text-silver-gray mb-8">
+                Dziś, jeśli masz <span className="text-electric-cyan font-semibold">pomysł</span> i potrafisz go 
+                <span className="text-matrix-green font-semibold"> jasno opisać</span>, możesz:
+              </p>
+            </div>
+            
+            <div className="bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-3xl p-12 border-2 border-neural-purple/50">
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {newReality.map((reality, index) => (
+                  <div key={index} className="group flex items-center bg-neural-black/50 rounded-xl p-4 border border-neural-purple/30 hover:border-neural-purple/60 transition-all duration-300">
+                    <div className="w-8 h-8 bg-gradient-to-br from-neural-purple to-electric-cyan rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                      <i className="fas fa-check text-sm text-white"></i>
+                    </div>
+                    <span className="text-ghost-white group-hover:text-electric-cyan transition-colors duration-300">{reality}</span>
+                  </div>
+                ))}
               </div>
-            ))}
+            </div>
           </div>
         </div>
 
-        {/* When you still need software house */}
-        <div className="mb-16">
-          <h3 className="text-responsive-3xl font-space font-bold mb-8 text-center text-energy-orange">Kiedy nadal potrzebujesz software house'u</h3>
-          <div className="card-holo rounded-xl p-8">
-            <p className="text-silver-gray mb-6">
-              Nie mówię, że agencje i software house'y są niepotrzebne. Są sytuacje, gdzie ich doświadczenie jest niezbędne:
-            </p>
-            <div className="grid md:grid-cols-2 gap-4">
-              {whenSoftwareHouseNeeded.map((need, index) => (
-                <div key={index} className="flex items-start">
-                  <i className="fas fa-cog text-energy-orange mr-3 mt-1"></i>
-                  <span className="text-sm text-ghost-white">{need}</span>
+        {/* MARKET TRANSFORMATION */}
+        <div className="relative mb-20 overflow-hidden">
+          <div className="absolute inset-0 -z-10">
+            <div className="absolute top-1/4 left-1/4 w-72 h-72 bg-gradient-to-br from-matrix-green/20 via-electric-cyan/20 to-transparent rounded-full blur-2xl animate-pulse"></div>
+            <div className="absolute bottom-1/4 right-1/4 w-72 h-72 bg-gradient-to-tl from-neural-purple/20 via-matrix-green/20 to-transparent rounded-full blur-2xl animate-pulse delay-1000"></div>
+          </div>
+
+          <div className="relative z-10 max-w-7xl mx-auto">
+            <div className="text-center mb-16">
+              <h3 className="text-3xl md:text-4xl font-space font-bold mb-8 text-matrix-green">
+                WPŁYW NA RYNEK
+              </h3>
+              <div className="flex justify-center items-center gap-4">
+                <div className="w-12 h-12 bg-gradient-to-br from-matrix-green to-electric-cyan rounded-full flex items-center justify-center">
+                  <i className="fas fa-chart-line text-xl text-white"></i>
+                </div>
+                <div className="h-1 w-20 bg-gradient-to-r from-matrix-green to-electric-cyan rounded-full"></div>
+                <div className="w-8 h-8 bg-electric-cyan rounded-full animate-pulse"></div>
+                <div className="h-1 w-20 bg-gradient-to-r from-electric-cyan to-matrix-green rounded-full"></div>
+                <div className="w-12 h-12 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center">
+                  <i className="fas fa-rocket text-xl text-white"></i>
+                </div>
+              </div>
+            </div>
+            
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {marketImpact.map((impact, index) => (
+                <div key={index} className="group relative">
+                  <div className="absolute -inset-2 bg-gradient-to-r from-matrix-green/30 to-electric-cyan/30 rounded-2xl blur-lg opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
+                  <div className="relative bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-2xl p-8 border border-matrix-green/30 hover:border-matrix-green/60 transition-all duration-300 h-full">
+                    <div className="flex items-center gap-3 mb-6">
+                      <div className="w-10 h-10 bg-gradient-to-br from-matrix-green to-electric-cyan rounded-full flex items-center justify-center">
+                        <i className="fas fa-users text-lg text-white"></i>
+                      </div>
+                      <h4 className="text-xl font-space font-semibold text-matrix-green">Dla {impact.group}</h4>
+                    </div>
+                    <p className="text-silver-gray leading-relaxed">{impact.impact}</p>
+                  </div>
                 </div>
               ))}
             </div>
-            <p className="text-xl font-bold text-gradient text-center mt-8">
-              Ale to wszystko przychodzi PÓŹNIEJ. Nie na początku.
-            </p>
+          </div>
+        </div>
+
+        {/* ENTERPRISE SCENARIOS */}
+        <div className="relative mb-20 overflow-hidden">
+          <div className="absolute inset-0 -z-10">
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-gradient-to-r from-energy-orange/20 via-neural-purple/20 to-electric-cyan/20 rounded-full blur-3xl animate-pulse"></div>
+          </div>
+
+          <div className="relative z-10 max-w-6xl mx-auto">
+            <div className="text-center mb-12">
+              <h3 className="text-3xl md:text-4xl font-space font-bold mb-8 text-energy-orange">
+                KIEDY POTRZEBUJESZ EKSPERTÓW
+              </h3>
+              <div className="flex justify-center items-center gap-4 mb-8">
+                <div className="w-12 h-12 bg-gradient-to-br from-energy-orange to-neural-purple rounded-full flex items-center justify-center">
+                  <i className="fas fa-building text-xl text-white"></i>
+                </div>
+                <div className="h-1 w-16 bg-gradient-to-r from-energy-orange to-neural-purple rounded-full"></div>
+                <div className="w-8 h-8 bg-neural-purple rounded-full animate-pulse"></div>
+                <div className="h-1 w-16 bg-gradient-to-r from-neural-purple to-energy-orange rounded-full"></div>
+                <div className="w-12 h-12 bg-gradient-to-br from-neural-purple to-energy-orange rounded-full flex items-center justify-center">
+                  <i className="fas fa-shield-alt text-xl text-white"></i>
+                </div>
+              </div>
+            </div>
+            
+            <div className="bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-3xl p-12 border-2 border-energy-orange/50">
+              <p className="text-xl text-silver-gray mb-12 text-center leading-relaxed">
+                Nie mówię, że agencje i software house'y są niepotrzebne. Są sytuacje, 
+                gdzie ich <span className="text-energy-orange font-semibold">doświadczenie jest niezbędne</span>:
+              </p>
+              
+              <div className="grid md:grid-cols-2 gap-6 mb-12">
+                {whenSoftwareHouseNeeded.map((need, index) => (
+                  <div key={index} className="flex items-start bg-neural-black/50 rounded-xl p-6 border border-energy-orange/30">
+                    <div className="w-8 h-8 bg-gradient-to-br from-energy-orange to-neural-purple rounded-full flex items-center justify-center mr-4 flex-shrink-0 mt-1">
+                      <i className="fas fa-cog text-sm text-white"></i>
+                    </div>
+                    <span className="text-ghost-white leading-relaxed">{need}</span>
+                  </div>
+                ))}
+              </div>
+              
+              <div className="text-center">
+                <div className="bg-gradient-to-r from-energy-orange via-neural-purple to-electric-cyan p-1 rounded-2xl inline-block">
+                  <div className="bg-neural-black rounded-2xl px-8 py-4">
+                    <p className="text-2xl font-space font-bold text-holo">
+                      ALE TO PRZYCHODZI PÓŹNIEJ. NIE NA POCZĄTKU.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
