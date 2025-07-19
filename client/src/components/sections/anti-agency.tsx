@@ -116,25 +116,47 @@ export default function AntiAgency() {
           {/* Cinematic Content Layout */}
           <div className="relative z-10 space-y-16">
             
-            {/* FIRST MASSIVE STATEMENT */}
-            <div className="text-center">
-              <div className="inline-block relative">
-                <div className="absolute -inset-8 bg-gradient-to-r from-energy-orange/40 via-red-500/40 to-energy-orange/40 rounded-3xl blur-2xl opacity-70 animate-pulse"></div>
-                <div className="relative bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-3xl p-12 border-2 border-energy-orange/60">
-                  <h3 className="text-3xl md:text-4xl font-space font-bold text-center mb-8">
+            {/* FUTURISTIC TITLE SECTION */}
+            <div className="text-center mb-16">
+              <div className="relative">
+                {/* Floating Background Elements */}
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-32 bg-gradient-to-r from-energy-orange/20 via-electric-cyan/20 to-neural-purple/20 rounded-full blur-3xl animate-pulse"></div>
+                
+                {/* Main Title */}
+                <div className="relative z-10 space-y-8">
+                  <h3 className="text-4xl md:text-5xl font-space font-bold">
                     <span className="block text-energy-orange mb-4">WIELKI MIT IT</span>
                     <span className="block text-electric-cyan">RUNĄŁ</span>
                   </h3>
                   
-                  <div className="flex justify-center items-center gap-4 mb-8">
-                    <div className="w-12 h-12 bg-gradient-to-br from-energy-orange to-red-500 rounded-full flex items-center justify-center shadow-2xl shadow-energy-orange/50 animate-bounce">
-                      <i className="fas fa-exclamation text-2xl text-white"></i>
+                  {/* AI-Tech Decorative Elements */}
+                  <div className="flex justify-center items-center gap-6">
+                    <div className="w-10 h-10 bg-gradient-to-br from-energy-orange to-neural-purple rounded-full flex items-center justify-center shadow-lg animate-pulse">
+                      <i className="fas fa-microchip text-lg text-white"></i>
                     </div>
-                    <div className="h-1 w-24 bg-gradient-to-r from-energy-orange to-red-500 rounded-full animate-pulse"></div>
-                    <div className="w-8 h-8 bg-red-500 rounded-full animate-pulse delay-300"></div>
-                    <div className="h-1 w-24 bg-gradient-to-r from-red-500 to-energy-orange rounded-full animate-pulse delay-500"></div>
-                    <div className="w-12 h-12 bg-gradient-to-br from-red-500 to-energy-orange rounded-full flex items-center justify-center shadow-2xl shadow-red-500/50 animate-bounce delay-700">
-                      <i className="fas fa-times text-2xl text-white"></i>
+                    
+                    <div className="flex items-center gap-2">
+                      <div className="h-0.5 w-16 bg-gradient-to-r from-energy-orange to-electric-cyan rounded-full"></div>
+                      <div className="w-3 h-3 bg-electric-cyan rounded-full animate-pulse"></div>
+                      <div className="h-0.5 w-8 bg-gradient-to-r from-electric-cyan to-neural-purple rounded-full"></div>
+                      <div className="w-2 h-2 bg-neural-purple rounded-full animate-pulse delay-300"></div>
+                      <div className="h-0.5 w-16 bg-gradient-to-r from-neural-purple to-matrix-green rounded-full"></div>
+                    </div>
+                    
+                    <div className="w-10 h-10 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-lg animate-pulse delay-500">
+                      <i className="fas fa-robot text-lg text-white"></i>
+                    </div>
+                  </div>
+                  
+                  {/* Tech Pattern */}
+                  <div className="flex justify-center">
+                    <div className="grid grid-cols-7 gap-1 opacity-40">
+                      {[...Array(7)].map((_, i) => (
+                        <div key={i} className={`w-2 h-2 rounded-full animate-pulse ${
+                          i % 3 === 0 ? 'bg-electric-cyan' : 
+                          i % 3 === 1 ? 'bg-neural-purple' : 'bg-matrix-green'
+                        }`} style={{animationDelay: `${i * 200}ms`}}></div>
+                      ))}
                     </div>
                   </div>
                 </div>
