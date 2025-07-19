@@ -95,9 +95,9 @@ export default function Footer() {
                 <i className="fas fa-palette text-electric-cyan mr-2"></i>
                 MGX.dev - UI generator
               </li>
-              <li className="flex items-start">
-                <i className="fas fa-magic text-energy-orange mr-2 mt-0.5"></i>
-                <span>Same.new - tworzy pełne aplikacje za pomocą AI‑asystenta (Agenticmax)</span>
+              <li className="flex items-center">
+                <i className="fas fa-magic text-energy-orange mr-2"></i>
+                Same.new - AI app builder
               </li>
             </ul>
           </div>
