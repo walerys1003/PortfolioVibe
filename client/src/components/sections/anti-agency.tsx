@@ -228,20 +228,151 @@ export default function AntiAgency() {
           </div>
         </div>
 
-        {/* Mission */}
-        <div className="card-holo rounded-2xl p-8 text-center">
-          <h3 className="text-2xl font-space font-bold mb-6 text-gradient">Moja misja</h3>
-          <div className="text-silver-gray leading-relaxed space-y-4 max-w-4xl mx-auto">
-            <p>
-              Chcę, żeby każdy przedsiębiorca wiedział, że ma wybór. Że nie musi zaczynać od 50-tysięcznej wyceny za MVP, które może nie sprawdzić się na rynku. Że może zacząć mądrze – przetestować pomysł za ułamek kosztów, zwalidować go z użytkownikami, a dopiero potem inwestować w profesjonalne skalowanie.
-            </p>
-            <h4 className="text-xl font-space font-semibold text-electric-cyan">Przyszłość należy do tych, którzy działają</h4>
-            <p>
-              Czasy, w których niewiedza klienta była biznesowym atutem wykonawcy – kończą się. Dziś, jeśli jesteś przedsiębiorczy, zdeterminowany i masz pomysł – możesz go wdrożyć samodzielnie, za ułamek kosztów, które jeszcze 3 lata temu były standardem.
-            </p>
-            <p className="text-2xl font-bold text-gradient">
-              Nie pytaj "czy się da". Zrób to.
-            </p>
+        {/* Epic Final Mission Section */}
+        <div className="relative">
+          {/* Spectacular Background Effects */}
+          <div className="absolute inset-0 -z-10 overflow-hidden">
+            <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gradient-to-br from-electric-cyan/40 via-neural-purple/30 to-matrix-green/40 rounded-full blur-3xl animate-pulse"></div>
+            <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-gradient-to-tl from-energy-orange/40 via-electric-cyan/30 to-neural-purple/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1000px] h-[500px] bg-gradient-to-r from-electric-cyan/20 via-neural-purple/20 to-matrix-green/20 rounded-full blur-3xl"></div>
+          </div>
+
+          {/* Main Content */}
+          <div className="relative z-10 text-center">
+            {/* Gigantic Mission Title */}
+            <div className="mb-16">
+              <div className="flex justify-center items-center gap-6 mb-8">
+                <div className="w-24 h-24 bg-gradient-to-br from-electric-cyan to-electric-cyan/70 rounded-full flex items-center justify-center shadow-2xl shadow-electric-cyan/50 animate-bounce">
+                  <i className="fas fa-bullseye text-4xl text-white"></i>
+                </div>
+                <div className="w-32 h-32 bg-gradient-to-br from-neural-purple to-neural-purple/70 rounded-3xl flex items-center justify-center shadow-2xl shadow-neural-purple/50">
+                  <i className="fas fa-rocket text-5xl text-white"></i>
+                </div>
+                <div className="w-24 h-24 bg-gradient-to-br from-matrix-green to-matrix-green/70 rounded-full flex items-center justify-center shadow-2xl shadow-matrix-green/50 animate-bounce delay-500">
+                  <i className="fas fa-star text-4xl text-white"></i>
+                </div>
+              </div>
+              
+              <h3 className="text-6xl md:text-7xl font-space font-black mb-8">
+                <span className="block text-electric-cyan mb-4">MOJA</span>
+                <span className="block text-holo">MISJA</span>
+              </h3>
+              
+              <div className="flex justify-center items-center gap-6 mb-12">
+                <div className="h-2 w-32 bg-gradient-to-r from-transparent via-electric-cyan to-neural-purple rounded-full"></div>
+                <div className="w-6 h-6 bg-neural-purple rounded-full animate-pulse"></div>
+                <div className="h-2 w-48 bg-gradient-to-r from-neural-purple via-matrix-green to-energy-orange rounded-full"></div>
+                <div className="w-6 h-6 bg-matrix-green rounded-full animate-pulse"></div>
+                <div className="h-2 w-32 bg-gradient-to-r from-energy-orange via-electric-cyan to-transparent rounded-full"></div>
+              </div>
+            </div>
+
+            {/* Mission Content Cards */}
+            <div className="grid lg:grid-cols-2 gap-12 mb-16 max-w-7xl mx-auto">
+              {/* Empowerment Card */}
+              <div className="group relative">
+                <div className="absolute -inset-4 bg-gradient-to-r from-electric-cyan/30 to-neural-purple/30 rounded-3xl blur-2xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
+                <div className="relative bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-3xl p-10 border-2 border-electric-cyan/50 hover:border-electric-cyan/80 transition-all duration-500 h-full">
+                  <div className="flex items-center justify-center mb-8">
+                    <div className="w-20 h-20 bg-gradient-to-br from-electric-cyan to-neural-purple rounded-full flex items-center justify-center shadow-2xl shadow-electric-cyan/40">
+                      <i className="fas fa-hand-holding-heart text-3xl text-white"></i>
+                    </div>
+                  </div>
+                  
+                  <h4 className="text-2xl font-space font-bold text-electric-cyan mb-6 text-center">
+                    Wybór dla Każdego
+                  </h4>
+                  
+                  <div className="text-lg text-silver-gray leading-relaxed space-y-4">
+                    <p>
+                      Chcę, żeby każdy przedsiębiorca <span className="text-electric-cyan font-semibold">wiedział, że ma wybór</span>. 
+                      Że nie musi zaczynać od <span className="text-energy-orange font-bold">50-tysięcznej wyceny</span> 
+                      za MVP, które może nie sprawdzić się na rynku.
+                    </p>
+                    <p>
+                      Może zacząć <span className="text-matrix-green font-semibold">mądrze</span> – przetestować pomysł 
+                      za ułamek kosztów, zwalidować go z użytkownikami, a dopiero potem inwestować 
+                      w profesjonalne skalowanie.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Future Vision Card */}
+              <div className="group relative">
+                <div className="absolute -inset-4 bg-gradient-to-r from-matrix-green/30 to-energy-orange/30 rounded-3xl blur-2xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
+                <div className="relative bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-3xl p-10 border-2 border-matrix-green/50 hover:border-matrix-green/80 transition-all duration-500 h-full">
+                  <div className="flex items-center justify-center mb-8">
+                    <div className="w-20 h-20 bg-gradient-to-br from-matrix-green to-energy-orange rounded-full flex items-center justify-center shadow-2xl shadow-matrix-green/40">
+                      <i className="fas fa-globe text-3xl text-white"></i>
+                    </div>
+                  </div>
+                  
+                  <h4 className="text-2xl font-space font-bold text-matrix-green mb-6 text-center">
+                    Przyszłość Należy do Działających
+                  </h4>
+                  
+                  <div className="text-lg text-silver-gray leading-relaxed space-y-4">
+                    <p>
+                      Czasy, w których <span className="text-energy-orange font-semibold">niewiedza klienta była biznesowym atutem</span> 
+                      wykonawcy – <span className="text-red-400 font-bold">kończą się</span>.
+                    </p>
+                    <p>
+                      Dziś, jeśli jesteś <span className="text-matrix-green font-semibold">przedsiębiorczy, zdeterminowany i masz pomysł</span> 
+                      – możesz go wdrożyć samodzielnie, za <span className="text-electric-cyan font-bold">ułamek kosztów</span>, 
+                      które jeszcze 3 lata temu były standardem.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Epic Final Call to Action */}
+            <div className="relative">
+              <div className="absolute inset-0 bg-gradient-to-r from-electric-cyan/20 via-neural-purple/20 to-matrix-green/20 rounded-3xl blur-3xl animate-pulse"></div>
+              <div className="relative bg-gradient-to-br from-gray-900/90 to-neural-black/90 rounded-3xl p-16 border-2 border-gradient">
+                <div className="text-center space-y-8">
+                  <div className="flex justify-center items-center gap-4 mb-8">
+                    <div className="w-16 h-16 bg-gradient-to-br from-energy-orange to-red-500 rounded-full flex items-center justify-center shadow-2xl shadow-energy-orange/50 animate-pulse">
+                      <i className="fas fa-fire text-2xl text-white"></i>
+                    </div>
+                    <div className="w-20 h-20 bg-gradient-to-br from-electric-cyan to-neural-purple rounded-full flex items-center justify-center shadow-2xl shadow-electric-cyan/50">
+                      <i className="fas fa-bolt text-3xl text-white"></i>
+                    </div>
+                    <div className="w-16 h-16 bg-gradient-to-br from-matrix-green to-energy-orange rounded-full flex items-center justify-center shadow-2xl shadow-matrix-green/50 animate-pulse delay-300">
+                      <i className="fas fa-rocket text-2xl text-white"></i>
+                    </div>
+                  </div>
+                  
+                  <h4 className="text-4xl md:text-6xl font-space font-black text-holo mb-8">
+                    NIE PYTAJ "CZY SIĘ DA"
+                  </h4>
+                  
+                  <div className="bg-gradient-to-r from-electric-cyan via-neural-purple to-matrix-green p-1 rounded-2xl inline-block">
+                    <div className="bg-neural-black rounded-2xl px-12 py-6">
+                      <p className="text-5xl md:text-6xl font-space font-black text-transparent bg-clip-text bg-gradient-to-r from-electric-cyan via-neural-purple to-matrix-green">
+                        ZRÓB TO.
+                      </p>
+                    </div>
+                  </div>
+                  
+                  <div className="grid md:grid-cols-3 gap-6 mt-12 max-w-4xl mx-auto">
+                    <div className="bg-electric-cyan/10 border border-electric-cyan/30 rounded-xl p-6">
+                      <div className="text-3xl font-bold text-electric-cyan mb-2">DZIŚ</div>
+                      <div className="text-sm text-silver-gray">Zacznij swój projekt</div>
+                    </div>
+                    <div className="bg-neural-purple/10 border border-neural-purple/30 rounded-xl p-6">
+                      <div className="text-3xl font-bold text-neural-purple mb-2">JUTRO</div>
+                      <div className="text-sm text-silver-gray">Testuj z użytkownikami</div>
+                    </div>
+                    <div className="bg-matrix-green/10 border border-matrix-green/30 rounded-xl p-6">
+                      <div className="text-3xl font-bold text-matrix-green mb-2">PRZYSZŁOŚĆ</div>
+                      <div className="text-sm text-silver-gray">Skaluj sukcesy</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
