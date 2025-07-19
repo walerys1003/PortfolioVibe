@@ -12,8 +12,19 @@ export default function Hero() {
     <section id="home" className="min-h-screen flex items-center justify-center relative pt-20">
       <div className="container mx-auto px-6 relative z-10">
         <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
+          {/* Profile Image */}
+          <div className="flex-shrink-0 animate-fade-in order-2 lg:order-1">
+            <div className="w-96 h-96 lg:w-[500px] lg:h-[500px] overflow-hidden rounded-full border-2 border-gray-600/50 shadow-lg">
+              <img 
+                src="https://res.cloudinary.com/dreqn3t7e/image/upload/v1750956043/ChatGPT_Image_26_cze_2025_18_39_02_hednaq.png"
+                alt="Tomasz Kotliński - AI Project Creator"
+                className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+          </div>
+
           {/* Text Content */}
-          <div className="flex-1 text-center lg:text-left">
+          <div className="flex-1 text-center lg:text-left order-1 lg:order-2">
             <div className="animate-slide-up">
               <h1 className="text-responsive-7xl font-space font-bold mb-6 text-gradient">
                 Tomasz Kotliński
@@ -27,17 +38,6 @@ export default function Hero() {
               <p className="text-responsive-lg mb-12 text-ghost-white max-w-2xl lg:max-w-none">
                 Pomysły? Mam ich setki. Czas je wdrażać. Zróbmy to razem.
               </p>
-            </div>
-          </div>
-          
-          {/* Profile Image */}
-          <div className="flex-shrink-0 animate-fade-in">
-            <div className="w-96 h-96 lg:w-[500px] lg:h-[500px] overflow-hidden rounded-full border-2 border-gray-600/50 shadow-lg">
-              <img 
-                src="https://res.cloudinary.com/dreqn3t7e/image/upload/v1750956043/ChatGPT_Image_26_cze_2025_18_39_02_hednaq.png"
-                alt="Tomasz Kotliński - AI Project Creator"
-                className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-              />
             </div>
           </div>
         </div>
