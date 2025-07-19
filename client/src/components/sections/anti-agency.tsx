@@ -95,37 +95,163 @@ export default function AntiAgency() {
   ];
 
   return (
-    <section id="anti-agency" className="py-20">
+    <section id="anti-agency" className="py-20 overflow-hidden">
       <div className="container mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-responsive-5xl font-space font-bold mb-6 text-gradient">
-            💡 Czas przestać przepłacać za mit "wielkiego IT"
-          </h2>
-          <p className="text-xl text-energy-orange mb-8">Koniec ery, w której niewiedza klienta była biznesowym atutem wykonawcy</p>
-        </div>
+        {/* GIGANTYCZNY SPEKTAKULARNY NAGŁÓWEK */}
+        <div className="relative mb-32">
+          {/* Mega Background Effects */}
+          <div className="absolute inset-0 -z-10">
+            <div className="absolute top-1/4 left-1/6 w-[500px] h-[300px] bg-gradient-to-br from-energy-orange/40 via-electric-cyan/30 to-neural-purple/40 rounded-full blur-3xl animate-pulse"></div>
+            <div className="absolute bottom-1/4 right-1/6 w-[600px] h-[400px] bg-gradient-to-tl from-matrix-green/40 via-electric-cyan/30 to-energy-orange/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1400px] h-[800px] bg-gradient-to-r from-electric-cyan/15 via-neural-purple/15 to-matrix-green/15 rounded-full blur-3xl"></div>
+          </div>
 
-        {/* Manifest Content */}
-        <div className="card-holo rounded-2xl p-8 mb-16">
-          <div className="text-silver-gray leading-relaxed space-y-6">
-            <p>
-              Od lat słyszymy, że stworzenie aplikacji to skomplikowany proces, który wymaga sztabu ludzi, kilkudziesięciu tysięcy złotych i cierpliwości godnej mnicha. Sam słyszałem to wielokrotnie – i za każdym razem, gdy tylko jako klient dawałem po sobie poznać, że nie jestem inżynierem IT, ceny szybowały, terminy się rozmywały, a zakres „nagle" się rozszerzał.
-            </p>
-            <p>
-              Aplikacja, która miała być gotowa w cztery tygodnie, finalnie "kodowała się" przez cztery miesiące. A kosztowała jak używane Volvo z rocznika 2020.
-            </p>
-            <p>
-              Co gorsza – nie był to odosobniony przypadek. Praktyka bazowania na niewiedzy klienta w tej branży to niestety norma. „Nie zna Pan Reacta? Angulara? Nie wie Pan, co to middleware?" – w oczach niektórych wykonawców oznacza to tylko jedno: można spokojnie wycenić tę usługę 5x wyżej.
+          {/* MEGA Icons Array */}
+          <div className="flex justify-center items-center gap-12 mb-16">
+            <div className="w-40 h-40 bg-gradient-to-br from-energy-orange to-red-500 rounded-3xl flex items-center justify-center shadow-2xl shadow-energy-orange/50 animate-bounce transform hover:scale-110 transition-all duration-500">
+              <i className="fas fa-lightbulb text-8xl text-white drop-shadow-2xl"></i>
+            </div>
+            <div className="w-48 h-48 bg-gradient-to-br from-electric-cyan to-blue-500 rounded-full flex items-center justify-center shadow-2xl shadow-electric-cyan/50 animate-pulse">
+              <i className="fas fa-ban text-9xl text-white drop-shadow-2xl"></i>
+            </div>
+            <div className="w-40 h-40 bg-gradient-to-br from-matrix-green to-green-500 rounded-3xl flex items-center justify-center shadow-2xl shadow-matrix-green/50 animate-bounce delay-500 transform hover:scale-110 transition-all duration-500">
+              <i className="fas fa-fist-raised text-8xl text-white drop-shadow-2xl"></i>
+            </div>
+          </div>
+
+          {/* GIGANTYCZNY TYTUŁ */}
+          <div className="text-center">
+            <h2 className="text-responsive-5xl font-space font-bold mb-8 text-gradient">
+              💡 Czas przestać przepłacać za mit "wielkiego IT"
+            </h2>
+
+            {/* Dekoracyjna linia */}
+            <div className="flex justify-center items-center gap-8 mb-12">
+              <div className="h-2 w-60 bg-gradient-to-r from-transparent via-energy-orange to-electric-cyan rounded-full animate-pulse"></div>
+              <div className="w-12 h-12 bg-electric-cyan rounded-full animate-ping shadow-2xl shadow-electric-cyan/50"></div>
+              <div className="h-2 w-80 bg-gradient-to-r from-electric-cyan via-neural-purple to-matrix-green rounded-full"></div>
+              <div className="w-12 h-12 bg-matrix-green rounded-full animate-ping shadow-2xl shadow-matrix-green/50 delay-500"></div>
+              <div className="h-2 w-60 bg-gradient-to-r from-matrix-green via-energy-orange to-transparent rounded-full animate-pulse"></div>
+            </div>
+
+            <p className="text-3xl md:text-4xl font-space font-bold text-neural-purple max-w-7xl mx-auto leading-tight drop-shadow-xl">
+              Koniec ery, w której niewiedza klienta była 
+              <span className="text-energy-orange"> biznesowym atutem</span> wykonawcy
             </p>
           </div>
         </div>
 
-        {/* But now we have 21st century */}
-        <div className="text-center mb-16">
-          <h3 className="text-responsive-3xl font-space font-bold mb-6 text-electric-cyan">Ale teraz mamy XXI wiek naprawdę</h3>
-          <div className="card-holo rounded-xl p-6 text-silver-gray leading-relaxed">
-            <p>
-              Dziś ta era dobiegła końca. Rewolucja sztucznej inteligencji i narzędzi VIBE Coding sprawiła, że mit „wielkiego IT" runął jak domek z kart. Zamiast płacić 30–70 tys. zł agencji lub software house'owi za proste MVP, można stworzyć pełnoprawną aplikację webową lub mobilną samodzielnie – za 2 000 - 4 000 zł.
-            </p>
+        {/* SPEKTAKULARNE MEGA MODUŁY PROBLEMÓW */}
+        <div className="grid xl:grid-cols-3 gap-16 mb-32">
+          {/* Problem 1 - Mega Card */}
+          <div className="group relative">
+            <div className="absolute -inset-8 bg-gradient-to-r from-energy-orange/30 to-red-500/30 rounded-3xl blur-3xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
+            <div className="relative bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-3xl p-12 border-2 border-energy-orange/40 hover:border-energy-orange/80 transition-all duration-500 transform hover:scale-105">
+              <div className="flex items-center justify-center mb-12">
+                <div className="w-36 h-36 bg-gradient-to-br from-energy-orange to-red-500 rounded-full flex items-center justify-center shadow-2xl shadow-energy-orange/50">
+                  <i className="fas fa-exclamation-triangle text-7xl text-white"></i>
+                </div>
+              </div>
+              
+              <h3 className="text-4xl font-space font-black text-energy-orange mb-8 text-center">
+                STARY ŚWIAT
+              </h3>
+              
+              <div className="space-y-8 text-xl text-silver-gray leading-relaxed">
+                <div className="bg-red-900/20 border border-red-500/30 rounded-2xl p-8">
+                  <h4 className="text-red-300 font-bold text-2xl mb-6">Typowy scenariusz:</h4>
+                  <div className="space-y-4">
+                    <div className="flex items-center">
+                      <i className="fas fa-clock text-red-400 text-2xl mr-4"></i>
+                      <span>4 tygodnie → <span className="font-bold text-red-400">4 miesiące</span></span>
+                    </div>
+                    <div className="flex items-center">
+                      <i className="fas fa-money-bill text-red-400 text-2xl mr-4"></i>
+                      <span>Cena jak <span className="font-bold text-red-400">Volvo z 2020</span></span>
+                    </div>
+                    <div className="flex items-center">
+                      <i className="fas fa-chart-line text-red-400 text-2xl mr-4"></i>
+                      <span>Zakres <span className="font-bold text-red-400">"nagle" się rozszerzał</span></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="text-center p-6 bg-energy-orange/10 rounded-xl border border-energy-orange/30">
+                  <p className="text-2xl font-bold text-energy-orange">
+                    "Nie zna Pan Reacta?"
+                  </p>
+                  <p className="text-lg text-red-300 mt-2">
+                    = można wycenić <span className="font-bold">5x wyżej</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Revolution Arrow */}
+          <div className="flex items-center justify-center xl:col-span-1 hidden xl:block">
+            <div className="text-center">
+              <div className="w-32 h-32 bg-gradient-to-r from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-2xl shadow-electric-cyan/50 animate-pulse mb-8">
+                <i className="fas fa-arrow-right text-6xl text-white"></i>
+              </div>
+              <p className="text-3xl font-space font-bold text-holo animate-pulse">
+                REWOLUCJA
+              </p>
+              <p className="text-xl text-electric-cyan font-semibold">
+                AI & VIBE
+              </p>
+            </div>
+          </div>
+
+          {/* Solution - Mega Card */}
+          <div className="group relative">
+            <div className="absolute -inset-8 bg-gradient-to-r from-electric-cyan/30 to-matrix-green/30 rounded-3xl blur-3xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
+            <div className="relative bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-3xl p-12 border-2 border-matrix-green/40 hover:border-matrix-green/80 transition-all duration-500 transform hover:scale-105">
+              <div className="flex items-center justify-center mb-12">
+                <div className="w-36 h-36 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-2xl shadow-matrix-green/50">
+                  <i className="fas fa-rocket text-7xl text-white"></i>
+                </div>
+              </div>
+              
+              <h3 className="text-4xl font-space font-black text-matrix-green mb-8 text-center">
+                NOWA ERA
+              </h3>
+              
+              <div className="space-y-8 text-xl text-silver-gray leading-relaxed">
+                <div className="bg-matrix-green/10 border border-matrix-green/30 rounded-2xl p-8">
+                  <h4 className="text-matrix-green font-bold text-2xl mb-8 text-center">Nowa rzeczywistość:</h4>
+                  
+                  <div className="grid grid-cols-2 gap-8">
+                    <div className="text-center">
+                      <div className="w-24 h-24 bg-gradient-to-br from-red-400 to-red-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-xl">
+                        <i className="fas fa-times text-3xl text-white"></i>
+                      </div>
+                      <div className="text-4xl font-bold text-red-400 mb-2">30-70k zł</div>
+                      <div className="text-sm text-red-300">Stary model</div>
+                      <div className="text-xs text-red-200">Software House</div>
+                    </div>
+                    
+                    <div className="text-center">
+                      <div className="w-24 h-24 bg-gradient-to-br from-matrix-green to-green-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-xl">
+                        <i className="fas fa-check text-3xl text-white"></i>
+                      </div>
+                      <div className="text-4xl font-bold text-matrix-green mb-2">2-4k zł</div>
+                      <div className="text-sm text-matrix-green">VIBE Coding</div>
+                      <div className="text-xs text-silver-gray">Pełnoprawne MVP</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="text-center p-6 bg-matrix-green/10 rounded-xl border border-matrix-green/30">
+                  <p className="text-3xl font-bold text-holo mb-4">
+                    🚀 XXI WIEK NAPRAWDĘ NADSZEDŁ!
+                  </p>
+                  <p className="text-lg text-matrix-green">
+                    Mit "wielkiego IT" <span className="font-bold">runął jak domek z kart</span>
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
