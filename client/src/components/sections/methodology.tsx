@@ -66,7 +66,7 @@ export default function Methodology() {
             </h3>
             <div className="h-1 w-32 mx-auto bg-gradient-to-r from-electric-cyan to-neural-purple rounded-full mb-4"></div>
             <p className="text-lg text-silver-gray font-space max-w-2xl mx-auto">
-              Arsenał najnowocześniejszych narzędzi AI, które revolutionize sposób tworzenia aplikacji
+              Arsenał najnowocześniejszych narzędzi AI, które rewolucjonizują sposób tworzenia aplikacji:
             </p>
           </div>
 
