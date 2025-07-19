@@ -54,7 +54,7 @@ export default function Hero() {
         </div>
         
         {/* CTA Buttons */}
-        <div className="flex flex-col md:flex-row gap-4 justify-center lg:justify-start items-center animate-slide-up">
+        <div className="flex flex-col md:flex-row gap-4 justify-center items-center animate-slide-up">
           <button 
             onClick={() => scrollToSection('projects')}
             className="btn-neural px-8 py-4 rounded-xl text-white font-space font-semibold hover:transform hover:scale-105 transition-all duration-300"
