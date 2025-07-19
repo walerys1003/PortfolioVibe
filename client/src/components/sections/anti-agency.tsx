@@ -238,24 +238,55 @@ export default function AntiAgency() {
                 </div>
               </div>
 
-              {/* Block 2: The Shocking Reality */}
-              <div className="group relative">
-                <div className="absolute -inset-6 bg-gradient-to-r from-neural-purple/30 via-electric-cyan/30 to-neural-purple/30 rounded-3xl blur-xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
-                <div className="relative bg-gradient-to-br from-neural-purple/20 to-electric-cyan/10 rounded-3xl p-12 border border-neural-purple/50 hover:border-neural-purple/80 transition-all duration-500">
+              {/* Block 2: The Shocking Reality - Open Design */}
+              <div className="relative text-center mb-16">
+                <div className="relative">
+                  {/* Floating Background Elements */}
+                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-32 bg-gradient-to-r from-neural-purple/15 via-electric-cyan/15 to-matrix-green/15 rounded-full blur-3xl animate-pulse"></div>
                   
-                  <div className="flex items-center gap-6 mb-8">
-                    <div className="w-20 h-20 bg-gradient-to-br from-neural-purple to-electric-cyan rounded-full flex items-center justify-center shadow-2xl shadow-neural-purple/50 animate-pulse">
-                      <i className="fas fa-bug text-3xl text-white"></i>
+                  {/* Main Title */}
+                  <div className="relative z-10 space-y-8 mb-12">
+                    <h4 className="text-3xl md:text-4xl font-space font-bold text-neural-purple">SZOKUJĄCA PRAWDA</h4>
+                    
+                    {/* AI-Tech Decorative Elements */}
+                    <div className="flex justify-center items-center gap-6">
+                      <div className="w-10 h-10 bg-gradient-to-br from-neural-purple to-electric-cyan rounded-full flex items-center justify-center shadow-lg animate-pulse">
+                        <i className="fas fa-exclamation-triangle text-lg text-white"></i>
+                      </div>
+                      
+                      <div className="flex items-center gap-2">
+                        <div className="h-0.5 w-16 bg-gradient-to-r from-neural-purple to-electric-cyan rounded-full"></div>
+                        <div className="w-3 h-3 bg-electric-cyan rounded-full animate-pulse"></div>
+                        <div className="h-0.5 w-8 bg-gradient-to-r from-electric-cyan to-matrix-green rounded-full"></div>
+                        <div className="w-2 h-2 bg-matrix-green rounded-full animate-pulse delay-300"></div>
+                        <div className="h-0.5 w-16 bg-gradient-to-r from-matrix-green to-energy-orange rounded-full"></div>
+                      </div>
+                      
+                      <div className="w-10 h-10 bg-gradient-to-br from-matrix-green to-energy-orange rounded-full flex items-center justify-center shadow-lg animate-pulse delay-500">
+                        <i className="fas fa-bug text-lg text-white"></i>
+                      </div>
                     </div>
-                    <h4 className="text-4xl font-space font-black text-neural-purple">SZOKUJĄCA PRAWDA</h4>
+                    
+                    {/* Tech Pattern */}
+                    <div className="flex justify-center">
+                      <div className="grid grid-cols-7 gap-1 opacity-30">
+                        {[...Array(7)].map((_, i) => (
+                          <div key={i} className={`w-1.5 h-1.5 rounded-full animate-pulse ${
+                            i % 3 === 0 ? 'bg-neural-purple' : 
+                            i % 3 === 1 ? 'bg-electric-cyan' : 'bg-matrix-green'
+                          }`} style={{animationDelay: `${i * 150}ms`}}></div>
+                        ))}
+                      </div>
+                    </div>
                   </div>
                   
-                  <div className="text-center space-y-8">
-                    <div className="bg-neural-black/80 rounded-2xl p-8 border border-neural-purple/30">
+                  {/* Content */}
+                  <div className="relative z-10 max-w-5xl mx-auto space-y-8">
+                    <div className="bg-gradient-to-br from-gray-900/50 to-neural-black/50 rounded-2xl p-8 border border-neural-purple/30 backdrop-blur-sm">
                       <p className="text-3xl font-space font-bold text-electric-cyan mb-4">
                         4 TYGODNIE → 4 MIESIĄCE
                       </p>
-                      <p className="text-xl text-silver-gray">
+                      <p className="text-xl text-silver-gray leading-relaxed">
                         Aplikacja, która miała być gotowa w cztery tygodnie, finalnie <span className="text-neural-purple font-semibold">"kodowała się" przez cztery miesiące</span>. 
                       </p>
                       <div className="mt-6 p-4 bg-gradient-to-r from-neural-purple/20 to-electric-cyan/20 rounded-xl">
@@ -268,46 +299,74 @@ export default function AntiAgency() {
                 </div>
               </div>
 
-              {/* Block 3: The Corrupt Practice */}
-              <div className="group relative">
-                <div className="absolute -inset-6 bg-gradient-to-r from-energy-orange/30 via-neural-purple/30 to-energy-orange/30 rounded-3xl blur-xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
-                <div className="relative bg-gradient-to-br from-neural-black/95 to-energy-orange/10 rounded-3xl p-12 border-2 border-energy-orange/50 hover:border-energy-orange/80 transition-all duration-500">
+              {/* Block 3: The Corrupt Practice - Open Design */}
+              <div className="relative text-center mb-16">
+                <div className="relative">
+                  {/* Floating Background Elements */}
+                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-32 bg-gradient-to-r from-energy-orange/15 via-neural-purple/15 to-electric-cyan/15 rounded-full blur-3xl animate-pulse"></div>
                   
-                  <div className="text-center mb-12">
-                    <div className="flex justify-center items-center gap-4 mb-6">
-                      <div className="w-16 h-16 bg-gradient-to-br from-energy-orange to-neural-purple rounded-full flex items-center justify-center shadow-2xl shadow-energy-orange/50 animate-pulse">
-                        <i className="fas fa-server text-2xl text-white"></i>
+                  {/* Main Title */}
+                  <div className="relative z-10 space-y-8 mb-12">
+                    <h4 className="text-3xl md:text-4xl font-space font-bold text-energy-orange">NORMA BRANŻY</h4>
+                    
+                    {/* AI-Tech Decorative Elements */}
+                    <div className="flex justify-center items-center gap-6">
+                      <div className="w-10 h-10 bg-gradient-to-br from-energy-orange to-neural-purple rounded-full flex items-center justify-center shadow-lg animate-pulse">
+                        <i className="fas fa-server text-lg text-white"></i>
                       </div>
-                      <h4 className="text-4xl font-space font-black text-energy-orange">NORMA BRANŻY</h4>
-                      <div className="w-16 h-16 bg-gradient-to-br from-neural-purple to-energy-orange rounded-full flex items-center justify-center shadow-2xl shadow-neural-purple/50 animate-pulse delay-500">
-                        <i className="fas fa-code text-2xl text-white"></i>
+                      
+                      <div className="flex items-center gap-2">
+                        <div className="h-0.5 w-16 bg-gradient-to-r from-energy-orange to-neural-purple rounded-full"></div>
+                        <div className="w-3 h-3 bg-neural-purple rounded-full animate-pulse"></div>
+                        <div className="h-0.5 w-8 bg-gradient-to-r from-neural-purple to-electric-cyan rounded-full"></div>
+                        <div className="w-2 h-2 bg-electric-cyan rounded-full animate-pulse delay-300"></div>
+                        <div className="h-0.5 w-16 bg-gradient-to-r from-electric-cyan to-matrix-green rounded-full"></div>
+                      </div>
+                      
+                      <div className="w-10 h-10 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-lg animate-pulse delay-500">
+                        <i className="fas fa-code text-lg text-white"></i>
+                      </div>
+                    </div>
+                    
+                    {/* Tech Pattern */}
+                    <div className="flex justify-center">
+                      <div className="grid grid-cols-7 gap-1 opacity-30">
+                        {[...Array(7)].map((_, i) => (
+                          <div key={i} className={`w-1.5 h-1.5 rounded-full animate-pulse ${
+                            i % 3 === 0 ? 'bg-energy-orange' : 
+                            i % 3 === 1 ? 'bg-neural-purple' : 'bg-electric-cyan'
+                          }`} style={{animationDelay: `${i * 150}ms`}}></div>
+                        ))}
                       </div>
                     </div>
                   </div>
                   
-                  <div className="bg-gradient-to-br from-gray-900/90 to-neural-black/90 rounded-2xl p-8 border border-energy-orange/30">
-                    <div className="text-center space-y-6">
-                      <div className="text-2xl font-bold text-silver-gray mb-6">
-                        Praktyka bazowania na <span className="text-energy-orange font-black">NIEWIEDZY KLIENTA</span> to niestety norma:
-                      </div>
-                      
-                      <div className="grid md:grid-cols-3 gap-4">
-                        <div className="bg-neural-purple/10 border border-neural-purple/30 rounded-xl p-4">
-                          <p className="text-neural-purple font-bold">"Nie zna Pan Reacta?"</p>
+                  {/* Content */}
+                  <div className="relative z-10 max-w-5xl mx-auto">
+                    <div className="bg-gradient-to-br from-gray-900/50 to-neural-black/50 rounded-2xl p-8 border border-energy-orange/30 backdrop-blur-sm">
+                      <div className="text-center space-y-6">
+                        <div className="text-2xl font-bold text-silver-gray mb-6">
+                          Praktyka bazowania na <span className="text-energy-orange font-black">NIEWIEDZY KLIENTA</span> to niestety norma:
                         </div>
-                        <div className="bg-electric-cyan/10 border border-electric-cyan/30 rounded-xl p-4">
-                          <p className="text-electric-cyan font-bold">"Angulara?"</p>
+                        
+                        <div className="grid md:grid-cols-3 gap-4">
+                          <div className="bg-neural-purple/10 border border-neural-purple/30 rounded-xl p-4">
+                            <p className="text-neural-purple font-bold">"Nie zna Pan Reacta?"</p>
+                          </div>
+                          <div className="bg-electric-cyan/10 border border-electric-cyan/30 rounded-xl p-4">
+                            <p className="text-electric-cyan font-bold">"Angulara?"</p>
+                          </div>
+                          <div className="bg-energy-orange/10 border border-energy-orange/30 rounded-xl p-4">
+                            <p className="text-energy-orange font-bold">"Co to middleware?"</p>
+                          </div>
                         </div>
-                        <div className="bg-energy-orange/10 border border-energy-orange/30 rounded-xl p-4">
-                          <p className="text-energy-orange font-bold">"Co to middleware?"</p>
-                        </div>
-                      </div>
-                      
-                      <div className="bg-gradient-to-r from-energy-orange via-neural-purple to-electric-cyan p-1 rounded-2xl">
-                        <div className="bg-neural-black rounded-2xl px-8 py-6">
-                          <p className="text-3xl font-space font-black text-holo">
-                            = WYCENA 5x WYŻSZA
-                          </p>
+                        
+                        <div className="bg-gradient-to-r from-energy-orange via-neural-purple to-electric-cyan p-1 rounded-2xl">
+                          <div className="bg-neural-black rounded-2xl px-8 py-6">
+                            <p className="text-3xl font-space font-black text-holo">
+                              = WYCENA 5x WYŻSZA
+                            </p>
+                          </div>
                         </div>
                       </div>
                     </div>
