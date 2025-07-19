@@ -287,7 +287,7 @@ export default function AntiAgency() {
                     <p>
                       Chcę, żeby każdy przedsiębiorca <span className="text-electric-cyan font-semibold">wiedział, że ma wybór</span>. 
                       Że nie musi zaczynać od <span className="text-energy-orange font-bold">50-tysięcznej wyceny za</span> 
-                      MVP, które może nie sprawdzić się na rynku.
+                      <span className="text-energy-orange font-bold">MVP</span>, które może nie sprawdzić się na rynku.
                     </p>
                     <p>
                       Może zacząć <span className="text-matrix-green font-semibold">mądrze</span> – przetestować pomysł 
@@ -315,11 +315,11 @@ export default function AntiAgency() {
                   <div className="text-lg text-silver-gray leading-relaxed space-y-4">
                     <p>
                       Czasy, w których <span className="text-energy-orange font-semibold">niewiedza klienta była biznesowym atutem</span> 
-                      <span className="text-red-400 font-bold">wykonawcy – kończą się</span>.
+                      <span className="text-energy-orange font-semibold">wykonawcy</span> – <span className="text-red-400 font-bold">kończą się</span>.
                     </p>
                     <p>
                       Dziś, jeśli jesteś <span className="text-matrix-green font-semibold">przedsiębiorczy, zdeterminowany i masz pomysł</span> 
-                      – możesz go wdrożyć samodzielnie, za <span className="text-electric-cyan font-bold">ułamek kosztów</span>, 
+                      – <span className="text-matrix-green font-semibold">możesz go wdrożyć samodzielnie</span>, za <span className="text-electric-cyan font-bold">ułamek kosztów</span>, 
                       które jeszcze 3 lata temu były standardem.
                     </p>
                   </div>
