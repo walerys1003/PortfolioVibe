@@ -32,15 +32,11 @@ export default function Hero() {
           
           {/* Profile Image */}
           <div className="flex-shrink-0 animate-fade-in">
-            <div className="relative">
-              <div className="absolute inset-0 bg-gradient-to-r from-electric-cyan via-neural-purple to-matrix-green rounded-full opacity-20 animate-pulse"></div>
-              <img 
-                src="https://res.cloudinary.com/dreqn3t7e/image/upload/v1750956043/ChatGPT_Image_26_cze_2025_18_39_02_hednaq.png"
-                alt="Tomasz Kotliński - AI Project Creator"
-                className="relative w-64 h-64 lg:w-80 lg:h-80 object-cover rounded-full border-4 border-electric-cyan shadow-2xl hover:scale-105 transition-transform duration-500"
-              />
-              <div className="absolute -inset-4 bg-gradient-to-r from-electric-cyan/20 via-neural-purple/20 to-matrix-green/20 rounded-full blur-xl"></div>
-            </div>
+            <img 
+              src="https://res.cloudinary.com/dreqn3t7e/image/upload/v1750956043/ChatGPT_Image_26_cze_2025_18_39_02_hednaq.png"
+              alt="Tomasz Kotliński - AI Project Creator"
+              className="w-full max-w-lg lg:max-w-xl object-contain hover:scale-105 transition-transform duration-500"
+            />
           </div>
         </div>
         
