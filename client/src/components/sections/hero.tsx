@@ -24,18 +24,18 @@ export default function Hero() {
           </div>
 
           {/* Text Content */}
-          <div className="flex-1 text-center lg:text-left order-1 lg:order-2">
+          <div className="flex-1 text-center order-1 lg:order-2">
             <div className="animate-slide-up">
-              <h1 className="text-responsive-7xl font-space font-bold mb-6 text-gradient">
+              <h1 className="text-6xl lg:text-8xl font-space font-bold mb-6 text-gradient">
                 Tomasz Kotliński
               </h1>
-              <p className="text-responsive-2xl mb-4 text-neural-purple font-medium">
+              <p className="text-3xl lg:text-4xl mb-6 text-neural-purple font-medium">
                 AI Project Creator & VIBE Coding Specialist
               </p>
-              <p className="text-responsive-xl mb-8 text-silver-gray max-w-3xl lg:max-w-none">
+              <p className="text-2xl lg:text-3xl mb-8 text-silver-gray max-w-4xl mx-auto">
                 "Tworzę startupy, portale i MVP – dzięki AI i VIBE Coding"
               </p>
-              <p className="text-responsive-lg mb-12 text-ghost-white max-w-2xl lg:max-w-none">
+              <p className="text-xl lg:text-2xl mb-12 text-ghost-white max-w-3xl mx-auto">
                 Pomysły? Mam ich setki. Czas je wdrażać. Zróbmy to razem.
               </p>
             </div>
@@ -43,12 +43,12 @@ export default function Hero() {
         </div>
         
         {/* Animated Typewriter Effect */}
-        <div className="mb-12 animate-fade-in text-center lg:text-left">
+        <div className="mb-12 animate-fade-in text-center">
           <Typewriter 
             text="Prompt → Kod → MVP → Rynek" 
-            className="text-responsive-xl text-electric-cyan font-mono mb-4"
+            className="text-2xl lg:text-3xl text-electric-cyan font-mono mb-4"
           />
-          <div className="text-responsive-lg text-matrix-green font-bold">
+          <div className="text-xl lg:text-2xl text-matrix-green font-bold">
             2-4 tys. zł | 7-14 dni | Gotowy produkt
           </div>
         </div>
