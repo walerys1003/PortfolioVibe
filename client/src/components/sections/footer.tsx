@@ -59,15 +59,7 @@ export default function Footer() {
               </ul>
             </div>
 
-            <div>
-              <h5 className="text-sm font-semibold mb-3 text-neural-purple">Dodatkowe:</h5>
-              <ul className="space-y-2">
-                <li><a href="#" className="text-sm text-silver-gray hover:text-electric-cyan transition-colors duration-300">Blog</a></li>
-                <li><a href="#" className="text-sm text-silver-gray hover:text-electric-cyan transition-colors duration-300">Newsletter</a></li>
-                <li><a href="#" className="text-sm text-silver-gray hover:text-electric-cyan transition-colors duration-300">FAQ</a></li>
-                <li><a href="#" className="text-sm text-silver-gray hover:text-electric-cyan transition-colors duration-300">Polityka prywatności</a></li>
-              </ul>
-            </div>
+
           </div>
           
           {/* Kolumna 3 - Narzędzia AI */}
