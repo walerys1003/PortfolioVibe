@@ -286,8 +286,8 @@ export default function AntiAgency() {
                   <div className="text-lg text-silver-gray leading-relaxed space-y-4">
                     <p>
                       Chcę, żeby każdy przedsiębiorca <span className="text-electric-cyan font-semibold">wiedział, że ma wybór</span>. 
-                      Że nie musi zaczynać od <span className="text-energy-orange font-bold">50-tysięcznej wyceny</span> 
-                      za MVP, które może nie sprawdzić się na rynku.
+                      Że nie musi zaczynać od <span className="text-energy-orange font-bold">50-tysięcznej wyceny za</span> 
+                      MVP, które może nie sprawdzić się na rynku.
                     </p>
                     <p>
                       Może zacząć <span className="text-matrix-green font-semibold">mądrze</span> – przetestować pomysł 
@@ -315,7 +315,7 @@ export default function AntiAgency() {
                   <div className="text-lg text-silver-gray leading-relaxed space-y-4">
                     <p>
                       Czasy, w których <span className="text-energy-orange font-semibold">niewiedza klienta była biznesowym atutem</span> 
-                      wykonawcy – <span className="text-red-400 font-bold">kończą się</span>.
+                      <span className="text-red-400 font-bold">wykonawcy – kończą się</span>.
                     </p>
                     <p>
                       Dziś, jeśli jesteś <span className="text-matrix-green font-semibold">przedsiębiorczy, zdeterminowany i masz pomysł</span> 
@@ -350,7 +350,7 @@ export default function AntiAgency() {
                   
                   <div className="bg-gradient-to-r from-electric-cyan via-neural-purple to-matrix-green p-1 rounded-2xl inline-block">
                     <div className="bg-neural-black rounded-2xl px-12 py-6">
-                      <p className="text-5xl md:text-6xl font-space font-black text-transparent bg-clip-text bg-gradient-to-r from-electric-cyan via-neural-purple to-matrix-green">
+                      <p className="text-5xl md:text-6xl font-space font-black text-holo">
                         ZRÓB TO.
                       </p>
                     </div>
