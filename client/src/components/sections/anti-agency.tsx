@@ -285,25 +285,48 @@ export default function AntiAgency() {
             <div className="absolute top-1/4 right-1/4 w-64 h-64 bg-gradient-to-br from-matrix-green/30 via-electric-cyan/30 to-transparent rounded-full blur-2xl animate-pulse delay-700"></div>
           </div>
 
-          {/* Main Revolutionary Statement */}
+          {/* OPEN REVOLUTIONARY STATEMENT */}
           <div className="relative z-10 text-center mb-16">
-            <div className="inline-block relative">
-              <div className="absolute -inset-12 bg-gradient-to-r from-electric-cyan/40 via-matrix-green/40 to-neural-purple/40 rounded-3xl blur-3xl opacity-80 animate-pulse"></div>
-              <div className="relative bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-3xl p-16 border-2 border-electric-cyan/60">
-                <h3 className="text-5xl md:text-7xl font-space font-black mb-8">
+            <div className="relative">
+              {/* Floating Background Elements */}
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-40 bg-gradient-to-r from-electric-cyan/15 via-matrix-green/15 to-neural-purple/15 rounded-full blur-3xl animate-pulse"></div>
+              
+              {/* Main Title */}
+              <div className="relative z-10 space-y-8">
+                <h3 className="text-4xl md:text-5xl font-space font-bold">
                   <span className="block text-electric-cyan mb-4">XXI WIEK</span>
                   <span className="block text-matrix-green">NAPRAWDĘ</span>
                 </h3>
                 
-                <div className="flex justify-center items-center gap-6 mb-8">
-                  <div className="w-16 h-16 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-2xl shadow-electric-cyan/50 animate-bounce">
-                    <i className="fas fa-rocket text-2xl text-white"></i>
+                {/* AI Revolution Decorative Elements */}
+                <div className="flex justify-center items-center gap-8">
+                  <div className="w-12 h-12 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-lg animate-pulse">
+                    <i className="fas fa-rocket text-xl text-white"></i>
                   </div>
-                  <div className="h-2 w-32 bg-gradient-to-r from-electric-cyan via-matrix-green to-neural-purple rounded-full animate-pulse"></div>
-                  <div className="w-12 h-12 bg-neural-purple rounded-full animate-pulse delay-300"></div>
-                  <div className="h-2 w-32 bg-gradient-to-r from-neural-purple via-electric-cyan to-matrix-green rounded-full animate-pulse delay-500"></div>
-                  <div className="w-16 h-16 bg-gradient-to-br from-matrix-green to-electric-cyan rounded-full flex items-center justify-center shadow-2xl shadow-matrix-green/50 animate-bounce delay-700">
-                    <i className="fas fa-bolt text-2xl text-white"></i>
+                  
+                  <div className="flex items-center gap-3">
+                    <div className="h-0.5 w-20 bg-gradient-to-r from-electric-cyan to-matrix-green rounded-full"></div>
+                    <div className="w-4 h-4 bg-matrix-green rounded-full animate-pulse"></div>
+                    <div className="h-0.5 w-12 bg-gradient-to-r from-matrix-green to-neural-purple rounded-full"></div>
+                    <div className="w-3 h-3 bg-neural-purple rounded-full animate-pulse delay-300"></div>
+                    <div className="h-0.5 w-20 bg-gradient-to-r from-neural-purple to-electric-cyan rounded-full"></div>
+                  </div>
+                  
+                  <div className="w-12 h-12 bg-gradient-to-br from-matrix-green to-neural-purple rounded-full flex items-center justify-center shadow-lg animate-pulse delay-500">
+                    <i className="fas fa-bolt text-xl text-white"></i>
+                  </div>
+                </div>
+                
+                {/* Tech Circuit Pattern */}
+                <div className="flex justify-center">
+                  <div className="grid grid-cols-9 gap-1 opacity-30">
+                    {[...Array(9)].map((_, i) => (
+                      <div key={i} className={`w-1.5 h-1.5 rounded-full animate-pulse ${
+                        i % 4 === 0 ? 'bg-electric-cyan' : 
+                        i % 4 === 1 ? 'bg-matrix-green' : 
+                        i % 4 === 2 ? 'bg-neural-purple' : 'bg-energy-orange'
+                      }`} style={{animationDelay: `${i * 150}ms`}}></div>
+                    ))}
                   </div>
                 </div>
               </div>
