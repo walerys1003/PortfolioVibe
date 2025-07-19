@@ -28,7 +28,7 @@ export default function About() {
     <section id="about" className="py-20" ref={sectionRef}>
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-responsive-5xl font-space font-bold mb-6 text-holo">
+          <h2 className="text-6xl md:text-7xl font-space font-black mb-8 text-holo">
             Kim jestem i co robię
           </h2>
         </div>
