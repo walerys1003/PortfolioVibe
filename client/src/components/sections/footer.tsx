@@ -20,7 +20,7 @@ export default function Footer() {
               "Promptuję. Wdrażam. Sprzedaję."
             </p>
             <p className="text-xs text-silver-gray leading-relaxed">
-              Przełamywam bariery IT, tworząc aplikacje za grosze dzięki narzędziom AI. Pomagam przedsiębiorcom realizować pomysły bez przepłacania agencjom.
+              Przełamuje bariery IT, tworząc aplikacje przy małych budżetach dzięki narzędziom AI. Pomagam realizować pomysły bez przepłacania agencjom.
             </p>
           </div>
           
