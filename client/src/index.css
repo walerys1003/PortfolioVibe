@@ -281,6 +281,56 @@
 .border-energy-orange { border-color: hsl(15, 100%, 60%); }
 .border-charcoal { border-color: hsl(240, 11%, 16%); }
 
+/* Advanced AI Tools Animations */
+@keyframes gradient-text {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient-text {
+  background-size: 300% 300%;
+  animation: gradient-text 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Enhanced Card Hover Effects */
+.card-ai-tool {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-ai-tool::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, transparent, rgba(0, 255, 255, 0.1), transparent);
+  transform: rotate(45deg);
+  transition: all 0.6s;
+  opacity: 0;
+}
+
+.card-ai-tool:hover::before {
+  animation: shine 0.8s;
+  opacity: 1;
+}
+
+@keyframes shine {
+  0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+  100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+}
+
 /* Responsive text sizes */
 @media (max-width: 768px) {
   .text-responsive-4xl { font-size: 2.25rem; }
