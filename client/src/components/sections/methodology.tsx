@@ -225,9 +225,9 @@ export default function Methodology() {
         </div>
 
         {/* VIBE Coding Philosophy - Spectacular Version */}
-        <div className="mb-20 relative">
+        <div className="mb-16 relative">
           {/* Epic Heading */}
-          <div className="text-center mb-20 relative">
+          <div className="text-center mb-12 relative">
             <div className="absolute inset-0 flex items-center justify-center opacity-10">
               <div className="w-[600px] h-[600px] bg-gradient-to-r from-matrix-green via-electric-cyan to-neural-purple rounded-full blur-3xl animate-pulse"></div>
             </div>
