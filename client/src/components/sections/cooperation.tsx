@@ -246,6 +246,209 @@ export default function Cooperation() {
           </div>
         </div>
 
+        {/* PORÓWNANIE: DAWNIEJ VS DZIŚ - Spektakularny */}
+        <div className="relative mb-32">
+          {/* Kosmiczne tło z efektami */}
+          <div className="absolute inset-0 -z-10 overflow-hidden">
+            <div className="absolute top-1/4 left-1/6 w-[600px] h-[400px] bg-gradient-to-br from-red-500/20 via-energy-orange/20 to-yellow-500/20 rounded-full blur-3xl animate-pulse"></div>
+            <div className="absolute bottom-1/4 right-1/6 w-[700px] h-[500px] bg-gradient-to-tl from-electric-cyan/20 via-matrix-green/20 to-blue-500/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1400px] h-[800px] bg-gradient-to-r from-red-500/5 via-neural-purple/5 to-electric-cyan/5 rounded-full blur-3xl"></div>
+          </div>
+
+          {/* GIGANTYCZNY TYTUŁ */}
+          <div className="text-center mb-20">
+            <div className="flex justify-center items-center gap-12 mb-12">
+              <div className="w-36 h-36 bg-gradient-to-br from-red-500 to-energy-orange rounded-full flex items-center justify-center shadow-2xl shadow-red-500/50 animate-bounce">
+                <i className="fas fa-history text-7xl text-white"></i>
+              </div>
+              <div className="text-8xl font-mono text-electric-cyan animate-pulse">VS</div>
+              <div className="w-36 h-36 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-2xl shadow-electric-cyan/50 animate-bounce delay-300">
+                <i className="fas fa-rocket text-7xl text-white"></i>
+              </div>
+            </div>
+
+            <h2 className="text-5xl md:text-6xl font-space font-black text-center mb-8">
+              <span className="block text-red-400 mb-4 text-6xl">DAWNIEJ</span>
+              <span className="block text-8xl text-energy-orange mb-4">VS</span>
+              <span className="block text-electric-cyan text-6xl">DZIŚ</span>
+            </h2>
+
+            <div className="flex justify-center items-center gap-8 mb-12">
+              <div className="h-3 w-60 bg-gradient-to-r from-red-500 via-energy-orange to-yellow-500 rounded-full animate-pulse"></div>
+              <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center animate-spin">
+                <div className="w-6 h-6 bg-neural-black rounded-full"></div>
+              </div>
+              <div className="h-3 w-60 bg-gradient-to-r from-blue-500 via-electric-cyan to-matrix-green rounded-full animate-pulse"></div>
+            </div>
+
+            <p className="text-3xl font-space font-bold text-neural-purple max-w-6xl mx-auto leading-tight">
+              Rewolucja, która <span className="text-energy-orange">zburzyła mity</span> 
+              i <span className="text-electric-cyan">otworzyła nowe możliwości</span>
+            </p>
+          </div>
+
+          {/* GŁÓWNE PORÓWNANIE - BATTLE CARDS */}
+          <div className="grid lg:grid-cols-2 gap-16 max-w-7xl mx-auto mb-20">
+            {/* DAWNIEJ - CZERWONA KARTA */}
+            <div className="group relative">
+              <div className="absolute -inset-8 bg-gradient-to-br from-red-500/30 via-energy-orange/30 to-yellow-500/30 rounded-3xl blur-3xl opacity-70 group-hover:opacity-100 transition-all duration-700"></div>
+              <div className="relative bg-gradient-to-br from-red-900/80 via-gray-900/90 to-neural-black/95 rounded-3xl p-12 border-4 border-red-500/60 hover:border-red-400/80 transition-all duration-500 transform hover:scale-105">
+                
+                {/* Header z ikoną */}
+                <div className="flex items-center justify-center mb-10">
+                  <div className="w-32 h-32 bg-gradient-to-br from-red-500 to-red-700 rounded-full flex items-center justify-center shadow-2xl shadow-red-500/50 animate-pulse">
+                    <i className="fas fa-skull-crossbones text-6xl text-white"></i>
+                  </div>
+                </div>
+                
+                <h3 className="text-5xl font-space font-black text-red-400 mb-10 text-center transform -rotate-2">
+                  DAWNIEJ - ERA CIERPIENIA
+                </h3>
+                
+                {/* Porównanie metryki */}
+                <div className="space-y-8">
+                  <div className="bg-red-900/40 border-2 border-red-500/50 rounded-2xl p-8 hover:bg-red-800/40 transition-colors duration-300">
+                    <div className="flex items-center mb-4">
+                      <i className="fas fa-money-bill-wave text-3xl text-red-400 mr-4"></i>
+                      <h4 className="text-2xl font-bold text-red-300">KOSZT MVP</h4>
+                    </div>
+                    <div className="text-6xl font-black text-red-400 mb-2">40 000 zł</div>
+                    <p className="text-xl text-red-200">za MVP z trzema ekranami i formularzem</p>
+                  </div>
+
+                  <div className="bg-red-900/40 border-2 border-red-500/50 rounded-2xl p-8 hover:bg-red-800/40 transition-colors duration-300">
+                    <div className="flex items-center mb-4">
+                      <i className="fas fa-hourglass-half text-3xl text-red-400 mr-4"></i>
+                      <h4 className="text-2xl font-bold text-red-300">CZAS REALIZACJI</h4>
+                    </div>
+                    <div className="text-6xl font-black text-red-400 mb-2">3-6 miesięcy</div>
+                    <p className="text-xl text-red-200">"kodowania" z ciągłymi opóźnieniami</p>
+                  </div>
+
+                  <div className="bg-red-900/40 border-2 border-red-500/50 rounded-2xl p-8 hover:bg-red-800/40 transition-colors duration-300">
+                    <div className="flex items-center mb-4">
+                      <i className="fas fa-users text-3xl text-red-400 mr-4"></i>
+                      <h4 className="text-2xl font-bold text-red-300">ZESPÓŁ</h4>
+                    </div>
+                    <div className="text-4xl font-black text-red-400 mb-2">10 osób</div>
+                    <p className="text-xl text-red-200">(z których połowa nie wie, co robi)</p>
+                  </div>
+
+                  <div className="bg-red-900/40 border-2 border-red-500/50 rounded-2xl p-8 hover:bg-red-800/40 transition-colors duration-300">
+                    <p className="text-2xl text-red-300 italic font-bold text-center">
+                      "Nie zna Pan technologii? <br/>
+                      <span className="text-3xl text-red-400">To będzie drożej"</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* DZIŚ - NIEBIESKA KARTA */}
+            <div className="group relative">
+              <div className="absolute -inset-8 bg-gradient-to-br from-electric-cyan/30 via-matrix-green/30 to-blue-500/30 rounded-3xl blur-3xl opacity-70 group-hover:opacity-100 transition-all duration-700"></div>
+              <div className="relative bg-gradient-to-br from-blue-900/80 via-gray-900/90 to-neural-black/95 rounded-3xl p-12 border-4 border-electric-cyan/60 hover:border-electric-cyan/80 transition-all duration-500 transform hover:scale-105">
+                
+                {/* Header z ikoną */}
+                <div className="flex items-center justify-center mb-10">
+                  <div className="w-32 h-32 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-2xl shadow-electric-cyan/50 animate-pulse">
+                    <i className="fas fa-magic text-6xl text-white"></i>
+                  </div>
+                </div>
+                
+                <h3 className="text-5xl font-space font-black text-electric-cyan mb-10 text-center transform rotate-2">
+                  DZIŚ - ERA AI & VIBE
+                </h3>
+                
+                {/* Porównanie metryki */}
+                <div className="space-y-8">
+                  <div className="bg-blue-900/40 border-2 border-electric-cyan/50 rounded-2xl p-8 hover:bg-blue-800/40 transition-colors duration-300">
+                    <div className="flex items-center mb-4">
+                      <i className="fas fa-coins text-3xl text-matrix-green mr-4"></i>
+                      <h4 className="text-2xl font-bold text-electric-cyan">KOSZT MVP</h4>
+                    </div>
+                    <div className="text-6xl font-black text-matrix-green mb-2">2-4 tys. zł</div>
+                    <p className="text-xl text-blue-200">za pełnoprawną aplikację</p>
+                  </div>
+
+                  <div className="bg-blue-900/40 border-2 border-electric-cyan/50 rounded-2xl p-8 hover:bg-blue-800/40 transition-colors duration-300">
+                    <div className="flex items-center mb-4">
+                      <i className="fas fa-bolt text-3xl text-matrix-green mr-4"></i>
+                      <h4 className="text-2xl font-bold text-electric-cyan">CZAS REALIZACJI</h4>
+                    </div>
+                    <div className="text-6xl font-black text-matrix-green mb-2">7-14 dni</div>
+                    <p className="text-xl text-blue-200">od pomysłu do działającego produktu</p>
+                  </div>
+
+                  <div className="bg-blue-900/40 border-2 border-electric-cyan/50 rounded-2xl p-8 hover:bg-blue-800/40 transition-colors duration-300">
+                    <div className="flex items-center mb-4">
+                      <i className="fas fa-robot text-3xl text-matrix-green mr-4"></i>
+                      <h4 className="text-2xl font-bold text-electric-cyan">ZESPÓŁ</h4>
+                    </div>
+                    <div className="text-4xl font-black text-matrix-green mb-2">Ja + AI</div>
+                    <p className="text-xl text-blue-200">zespół, który nie śpi i nie wymaga kawy</p>
+                  </div>
+
+                  <div className="bg-blue-900/40 border-2 border-electric-cyan/50 rounded-2xl p-8 hover:bg-blue-800/40 transition-colors duration-300">
+                    <p className="text-2xl text-electric-cyan italic font-bold text-center">
+                      "Napisz, co chcesz osiągnąć" <br/>
+                      <span className="text-3xl text-matrix-green">- jedyne wymaganie</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* BARIERY ZOSTAŁY PRZEŁAMANE */}
+          <div className="mb-20">
+            <h3 className="text-5xl font-space font-black text-center mb-16 text-holo">
+              BARIERY ZOSTAŁY PRZEŁAMANE
+            </h3>
+            
+            <div className="grid md:grid-cols-3 lg:grid-cols-5 gap-8">
+              {[
+                { icon: "fas fa-microchip", title: "Technologiczne", desc: "AI eliminuje potrzebę znajomości programowania", color: "electric-cyan" },
+                { icon: "fas fa-chart-line", title: "Finansowe", desc: "Koszt spadł o 90%", color: "matrix-green" },
+                { icon: "fas fa-clock", title: "Czasowe", desc: "Miesiące → tygodnie", color: "energy-orange" },
+                { icon: "fas fa-graduation-cap", title: "Kompetencyjne", desc: "Nie musisz być programistą", color: "neural-purple" },
+                { icon: "fas fa-comments", title: "Komunikacyjne", desc: "Konwersacja z AI zastępuje specyfikacje", color: "holo" }
+              ].map((barrier, index) => (
+                <div key={index} className="group relative">
+                  <div className={`absolute -inset-4 bg-gradient-to-br from-${barrier.color}/20 to-${barrier.color}/10 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-all duration-500`}></div>
+                  <div className="relative bg-gradient-to-br from-gray-900/90 to-neural-black/90 rounded-2xl p-8 border border-${barrier.color}/30 hover:border-${barrier.color}/60 transition-all duration-500 text-center">
+                    <div className={`w-20 h-20 bg-gradient-to-br from-${barrier.color} to-${barrier.color}/70 rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl shadow-${barrier.color}/30`}>
+                      <i className={`${barrier.icon} text-3xl text-white`}></i>
+                    </div>
+                    <h4 className={`text-xl font-space font-bold text-${barrier.color} mb-4`}>{barrier.title}</h4>
+                    <p className="text-silver-gray text-sm leading-relaxed">{barrier.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* EPIC FINAL CTA */}
+          <div className="text-center">
+            <div className="relative inline-block">
+              <div className="absolute inset-0 bg-gradient-to-r from-electric-cyan via-matrix-green to-energy-orange blur-3xl opacity-70 animate-pulse"></div>
+              <div className="relative bg-gradient-to-r from-electric-cyan via-matrix-green to-energy-orange p-3 rounded-3xl">
+                <div className="bg-neural-black rounded-3xl px-20 py-12 hover:bg-gray-900 transition-colors duration-500">
+                  <p className="text-5xl font-space font-black text-holo mb-6">
+                    NOWA RZECZYWISTOŚĆ JEST TUTAJ
+                  </p>
+                  <p className="text-3xl text-electric-cyan font-bold mb-4">
+                    Dziś każdy pomysł może stać się rzeczywistością
+                  </p>
+                  <p className="text-xl text-matrix-green">
+                    🚀 W weekend masz działającą aplikację, w tygodniu feedback użytkowników
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
         {/* Cooperation Roles */}
         <div className="mb-16">
           <h3 className="text-5xl md:text-6xl font-space font-black mb-12 text-center text-holo">Role, których szukam</h3>
