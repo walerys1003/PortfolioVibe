@@ -159,7 +159,7 @@ export default function AntiAgency() {
                   <div className="text-xl text-silver-gray leading-relaxed space-y-6">
                     <p className="text-2xl font-semibold text-gray-300">
                       Od lat słyszymy, że <span className="text-energy-orange font-bold">stworzenie aplikacji to skomplikowany proces</span>, 
-                      który wymaga <span className="text-red-400 font-bold">sztabu ludzi, kilkudziesięciu tysięcy złotych</span> 
+                      który wymaga <span className="text-neural-purple font-bold">sztabu ludzi, kilkudziesięciu tysięcy złotych</span> 
                       i cierpliwości godnej mnicha.
                     </p>
                     
@@ -167,7 +167,7 @@ export default function AntiAgency() {
                       <p className="text-lg">
                         Sam słyszałem to wielokrotnie – i za każdym razem, gdy tylko jako klient dawałem po sobie poznać, 
                         że <span className="text-energy-orange font-semibold">nie jestem inżynierem IT</span>, 
-                        <span className="text-red-400 font-bold"> ceny szybowały, terminy się rozmywały, a zakres „nagle" się rozszerzał</span>.
+                        <span className="text-electric-cyan font-bold"> ceny szybowały, terminy się rozmywały, a zakres „nagle" się rozszerzał</span>.
                       </p>
                     </div>
                   </div>
