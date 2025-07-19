@@ -177,30 +177,61 @@ export default function AntiAgency() {
             {/* STORY BLOCKS WITH DRAMATIC TYPOGRAPHY */}
             <div className="grid gap-12 max-w-7xl mx-auto">
               
-              {/* Block 1: The Problem */}
-              <div className="group relative">
-                <div className="absolute -inset-6 bg-gradient-to-r from-gray-800/50 via-gray-700/50 to-gray-800/50 rounded-3xl blur-xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
-                <div className="relative bg-gradient-to-br from-gray-900/90 to-gray-800/90 rounded-3xl p-12 border border-gray-600/50 hover:border-silver-gray/50 transition-all duration-500">
+              {/* Block 1: The Problem - Open Design */}
+              <div className="relative text-center mb-16">
+                <div className="relative">
+                  {/* Floating Background Elements */}
+                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-32 bg-gradient-to-r from-energy-orange/15 via-neural-purple/15 to-electric-cyan/15 rounded-full blur-3xl animate-pulse"></div>
                   
-                  <div className="flex items-center gap-6 mb-8">
-                    <div className="w-16 h-16 bg-gradient-to-br from-gray-600 to-gray-800 rounded-full flex items-center justify-center shadow-2xl">
-                      <i className="fas fa-clock text-2xl text-silver-gray"></i>
+                  {/* Main Title */}
+                  <div className="relative z-10 space-y-8 mb-12">
+                    <h4 className="text-3xl md:text-4xl font-space font-bold text-energy-orange">DAWNA ERA</h4>
+                    
+                    {/* AI-Tech Decorative Elements */}
+                    <div className="flex justify-center items-center gap-6">
+                      <div className="w-10 h-10 bg-gradient-to-br from-energy-orange to-neural-purple rounded-full flex items-center justify-center shadow-lg animate-pulse">
+                        <i className="fas fa-clock text-lg text-white"></i>
+                      </div>
+                      
+                      <div className="flex items-center gap-2">
+                        <div className="h-0.5 w-16 bg-gradient-to-r from-energy-orange to-neural-purple rounded-full"></div>
+                        <div className="w-3 h-3 bg-neural-purple rounded-full animate-pulse"></div>
+                        <div className="h-0.5 w-8 bg-gradient-to-r from-neural-purple to-electric-cyan rounded-full"></div>
+                        <div className="w-2 h-2 bg-electric-cyan rounded-full animate-pulse delay-300"></div>
+                        <div className="h-0.5 w-16 bg-gradient-to-r from-electric-cyan to-matrix-green rounded-full"></div>
+                      </div>
+                      
+                      <div className="w-10 h-10 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-lg animate-pulse delay-500">
+                        <i className="fas fa-exclamation text-lg text-white"></i>
+                      </div>
                     </div>
-                    <h4 className="text-3xl font-space font-bold text-silver-gray">DAWNA ERA</h4>
+                    
+                    {/* Tech Pattern */}
+                    <div className="flex justify-center">
+                      <div className="grid grid-cols-7 gap-1 opacity-30">
+                        {[...Array(7)].map((_, i) => (
+                          <div key={i} className={`w-1.5 h-1.5 rounded-full animate-pulse ${
+                            i % 3 === 0 ? 'bg-energy-orange' : 
+                            i % 3 === 1 ? 'bg-neural-purple' : 'bg-electric-cyan'
+                          }`} style={{animationDelay: `${i * 150}ms`}}></div>
+                        ))}
+                      </div>
+                    </div>
                   </div>
                   
-                  <div className="text-xl text-silver-gray leading-relaxed space-y-6">
+                  {/* Content */}
+                  <div className="relative z-10 text-xl text-silver-gray leading-relaxed space-y-8 max-w-5xl mx-auto">
                     <p className="text-2xl font-semibold text-gray-300">
                       Od lat słyszymy, że <span className="text-energy-orange font-bold">stworzenie aplikacji to skomplikowany proces</span>, 
                       który wymaga <span className="text-neural-purple font-bold">sztabu ludzi, kilkudziesięciu tysięcy złotych</span> 
                       i cierpliwości godnej mnicha.
                     </p>
                     
-                    <div className="bg-gray-800/50 rounded-2xl p-6 border-l-4 border-energy-orange">
+                    <div className="bg-gradient-to-br from-gray-900/50 to-neural-black/50 rounded-2xl p-8 border border-energy-orange/30 backdrop-blur-sm">
                       <p className="text-lg">
                         Sam słyszałem to wielokrotnie – i za każdym razem, gdy tylko jako klient dawałem po sobie poznać, 
                         że <span className="text-energy-orange font-semibold">nie jestem inżynierem IT</span>, 
-                        <span className="text-electric-cyan font-bold"> ceny szybowały, terminy się rozmywały, a zakres „nagle" się rozszerzał</span>.
+                        <span className="text-electric-cyan font-bold">ceny szybowały, terminy się rozmywały, a zakres „nagle" się rozszerzał</span>.
                       </p>
                     </div>
                   </div>
