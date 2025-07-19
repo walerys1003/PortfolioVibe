@@ -851,7 +851,7 @@ export default function AntiAgency() {
                   
                   <div className="text-lg text-silver-gray leading-relaxed space-y-4">
                     <p>
-                      Czasy, w których <span className="text-energy-orange font-semibold">niewiedza klienta była biznesowym atutem wykonawcy</span> – <span className="text-red-400 font-bold">kończą się</span>.
+                      Czasy, w których <span className="text-energy-orange font-semibold">niewiedza klienta była biznesowym atutem wykonawcy</span> – <span className="text-neural-purple font-bold">kończą się</span>.
                     </p>
                     <p>
                       Dziś, jeśli jesteś <span className="text-matrix-green font-semibold">przedsiębiorczy, zdeterminowany i masz pomysł</span> 
@@ -869,7 +869,7 @@ export default function AntiAgency() {
               <div className="relative bg-gradient-to-br from-gray-900/90 to-neural-black/90 rounded-3xl p-16 border-2 border-gradient">
                 <div className="text-center space-y-8">
                   <div className="flex justify-center items-center gap-4 mb-8">
-                    <div className="w-16 h-16 bg-gradient-to-br from-energy-orange to-red-500 rounded-full flex items-center justify-center shadow-2xl shadow-energy-orange/50 animate-pulse">
+                    <div className="w-16 h-16 bg-gradient-to-br from-energy-orange to-neural-purple rounded-full flex items-center justify-center shadow-2xl shadow-energy-orange/50 animate-pulse">
                       <i className="fas fa-fire text-2xl text-white"></i>
                     </div>
                     <div className="w-20 h-20 bg-gradient-to-br from-electric-cyan to-neural-purple rounded-full flex items-center justify-center shadow-2xl shadow-electric-cyan/50">
