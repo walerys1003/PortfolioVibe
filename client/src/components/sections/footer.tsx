@@ -143,13 +143,7 @@ export default function Footer() {
               © 2025 Tomasz Kotliński | AI Project Creator
             </p>
 
-            <div className="mt-3 space-x-4">
-              <a href="#" className="text-xs text-silver-gray hover:text-electric-cyan transition-colors duration-300">Polityka prywatności</a>
-              <span className="text-xs text-gray-600">|</span>
-              <a href="#" className="text-xs text-silver-gray hover:text-electric-cyan transition-colors duration-300">Regulamin</a>
-              <span className="text-xs text-gray-600">|</span>
-              <a href="#" className="text-xs text-silver-gray hover:text-electric-cyan transition-colors duration-300">Cookies</a>
-            </div>
+
           </div>
         </div>
       </div>

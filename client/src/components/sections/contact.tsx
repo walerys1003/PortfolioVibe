@@ -157,7 +157,7 @@ export default function Contact() {
                 <div>
                   <div className="flex items-center mb-2">
                     <i className="fas fa-envelope text-electric-cyan mr-3"></i>
-                    <span>kotlinski.tomek@maja.com</span>
+                    <span>kotlinski.tomek@gmail.com</span>
                   </div>
                   <p className="text-xs text-silver-gray ml-6">Odpowiadam w ciągu 24h<br/>Idealny dla szczegółowych propozycji</p>
                 </div>

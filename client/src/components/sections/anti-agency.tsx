@@ -286,8 +286,7 @@ export default function AntiAgency() {
                   <div className="text-lg text-silver-gray leading-relaxed space-y-4">
                     <p>
                       Chcę, żeby każdy przedsiębiorca <span className="text-electric-cyan font-semibold">wiedział, że ma wybór</span>. 
-                      Że nie musi zaczynać od <span className="text-energy-orange font-bold">50-tysięcznej wyceny za</span> 
-                      <span className="text-energy-orange font-bold">MVP</span>, które może nie sprawdzić się na rynku.
+                      Że nie musi zaczynać od <span className="text-energy-orange font-bold">50-tysięcznej wyceny za MVP</span>, które może nie sprawdzić się na rynku.
                     </p>
                     <p>
                       Może zacząć <span className="text-matrix-green font-semibold">mądrze</span> – przetestować pomysł 
@@ -314,8 +313,7 @@ export default function AntiAgency() {
                   
                   <div className="text-lg text-silver-gray leading-relaxed space-y-4">
                     <p>
-                      Czasy, w których <span className="text-energy-orange font-semibold">niewiedza klienta była biznesowym atutem</span> 
-                      <span className="text-energy-orange font-semibold">wykonawcy</span> – <span className="text-red-400 font-bold">kończą się</span>.
+                      Czasy, w których <span className="text-energy-orange font-semibold">niewiedza klienta była biznesowym atutem wykonawcy</span> – <span className="text-red-400 font-bold">kończą się</span>.
                     </p>
                     <p>
                       Dziś, jeśli jesteś <span className="text-matrix-green font-semibold">przedsiębiorczy, zdeterminowany i masz pomysł</span> 
