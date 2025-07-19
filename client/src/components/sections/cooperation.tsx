@@ -204,7 +204,7 @@ export default function Cooperation() {
               </div>
             </div>
 
-            <h2 className="text-6xl md:text-8xl lg:text-9xl font-space font-black text-center mb-8">
+            <h2 className="text-5xl md:text-6xl font-space font-black text-center mb-8">
               <span className="block text-energy-orange mb-4">💡 CZAS PRZESTAĆ</span>
               <span className="block text-electric-cyan mb-4">PRZEPŁACAĆ</span>
               <span className="block text-holo">ZA MIT "WIELKIEGO IT"</span>
@@ -218,7 +218,7 @@ export default function Cooperation() {
               <div className="h-2 w-40 bg-gradient-to-r from-matrix-green via-energy-orange to-transparent rounded-full"></div>
             </div>
 
-            <p className="text-4xl md:text-5xl font-space font-bold text-neural-purple max-w-6xl mx-auto leading-tight">
+            <p className="text-2xl md:text-3xl font-space font-bold text-neural-purple max-w-6xl mx-auto leading-tight">
               Koniec ery, w której niewiedza klienta była 
               <span className="text-energy-orange"> biznesowym atutem</span> wykonawcy
             </p>
