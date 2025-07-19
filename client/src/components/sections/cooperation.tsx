@@ -181,6 +181,154 @@ export default function Cooperation() {
           </div>
         </div>
 
+        {/* Anti-Agency Manifesto - Spektakularny */}
+        <div className="relative mb-32">
+          {/* Gigantyczne tło z efektami */}
+          <div className="absolute inset-0 -z-10 overflow-hidden">
+            <div className="absolute top-0 left-1/4 w-96 h-96 bg-gradient-to-br from-energy-orange/30 via-electric-cyan/20 to-neural-purple/30 rounded-full blur-3xl animate-pulse"></div>
+            <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-gradient-to-tl from-matrix-green/30 via-electric-cyan/20 to-energy-orange/30 rounded-full blur-3xl animate-pulse delay-1000"></div>
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1200px] h-[600px] bg-gradient-to-r from-electric-cyan/10 via-neural-purple/10 to-matrix-green/10 rounded-full blur-3xl"></div>
+          </div>
+
+          {/* Gigantyczny nagłówek z ikonami */}
+          <div className="text-center mb-20">
+            <div className="flex justify-center items-center gap-8 mb-8">
+              <div className="w-32 h-32 bg-gradient-to-br from-energy-orange to-energy-orange/70 rounded-3xl flex items-center justify-center shadow-2xl shadow-energy-orange/40 animate-bounce">
+                <i className="fas fa-lightbulb text-6xl text-white"></i>
+              </div>
+              <div className="w-40 h-40 bg-gradient-to-br from-electric-cyan to-electric-cyan/70 rounded-full flex items-center justify-center shadow-2xl shadow-electric-cyan/40">
+                <i className="fas fa-fist-raised text-7xl text-white"></i>
+              </div>
+              <div className="w-32 h-32 bg-gradient-to-br from-matrix-green to-matrix-green/70 rounded-3xl flex items-center justify-center shadow-2xl shadow-matrix-green/40 animate-bounce delay-500">
+                <i className="fas fa-ban text-6xl text-white"></i>
+              </div>
+            </div>
+
+            <h2 className="text-6xl md:text-8xl lg:text-9xl font-space font-black text-center mb-8">
+              <span className="block text-energy-orange mb-4">💡 CZAS PRZESTAĆ</span>
+              <span className="block text-electric-cyan mb-4">PRZEPŁACAĆ</span>
+              <span className="block text-holo">ZA MIT "WIELKIEGO IT"</span>
+            </h2>
+
+            <div className="flex justify-center items-center gap-6 mb-12">
+              <div className="h-2 w-40 bg-gradient-to-r from-transparent via-energy-orange to-electric-cyan rounded-full"></div>
+              <div className="w-8 h-8 bg-electric-cyan rounded-full animate-pulse"></div>
+              <div className="h-2 w-60 bg-gradient-to-r from-electric-cyan via-neural-purple to-matrix-green rounded-full"></div>
+              <div className="w-8 h-8 bg-matrix-green rounded-full animate-pulse"></div>
+              <div className="h-2 w-40 bg-gradient-to-r from-matrix-green via-energy-orange to-transparent rounded-full"></div>
+            </div>
+
+            <p className="text-4xl md:text-5xl font-space font-bold text-neural-purple max-w-6xl mx-auto leading-tight">
+              Koniec ery, w której niewiedza klienta była 
+              <span className="text-energy-orange"> biznesowym atutem</span> wykonawcy
+            </p>
+          </div>
+
+          {/* Manifesto Content Cards */}
+          <div className="grid lg:grid-cols-2 gap-12 max-w-7xl mx-auto">
+            {/* Problem Card */}
+            <div className="group relative">
+              <div className="absolute -inset-6 bg-gradient-to-r from-energy-orange/30 to-electric-cyan/30 rounded-3xl blur-2xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
+              <div className="relative bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-3xl p-12 border-2 border-energy-orange/40 hover:border-energy-orange/80 transition-all duration-500">
+                <div className="flex items-center justify-center mb-8">
+                  <div className="w-28 h-28 bg-gradient-to-br from-energy-orange to-red-500 rounded-full flex items-center justify-center shadow-2xl shadow-energy-orange/40">
+                    <i className="fas fa-exclamation-triangle text-5xl text-white"></i>
+                  </div>
+                </div>
+                
+                <h3 className="text-3xl font-space font-black text-energy-orange mb-8 text-center">
+                  STARY ŚWIAT IT
+                </h3>
+                
+                <div className="space-y-6 text-lg text-silver-gray leading-relaxed">
+                  <p>
+                    Od lat słyszymy, że stworzenie aplikacji to <span className="text-energy-orange font-semibold">skomplikowany proces</span>, 
+                    który wymaga sztabu ludzi, <span className="text-red-400 font-bold">kilkudziesięciu tysięcy złotych</span> 
+                    i cierpliwości godnej mnicha.
+                  </p>
+                  
+                  <div className="bg-red-900/20 border border-red-500/30 rounded-xl p-6">
+                    <p className="text-red-300 font-semibold mb-3">Typowy scenariusz:</p>
+                    <ul className="space-y-2 text-red-200">
+                      <li>• Aplikacja miała być gotowa w <span className="font-bold">4 tygodnie</span></li>
+                      <li>• "Kodowała się" przez <span className="font-bold text-red-400">4 miesiące</span></li>
+                      <li>• Kosztowała jak <span className="font-bold text-red-400">używane Volvo z 2020</span></li>
+                    </ul>
+                  </div>
+
+                  <p>
+                    <span className="text-energy-orange font-semibold">"Nie zna Pan Reacta? Angulara?"</span> 
+                    – w oczach niektórych wykonawców oznacza to tylko jedno: 
+                    <span className="text-red-400 font-bold"> można wycenić 5x wyżej</span>.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Solution Card */}
+            <div className="group relative">
+              <div className="absolute -inset-6 bg-gradient-to-r from-electric-cyan/30 to-matrix-green/30 rounded-3xl blur-2xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
+              <div className="relative bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-3xl p-12 border-2 border-matrix-green/40 hover:border-matrix-green/80 transition-all duration-500">
+                <div className="flex items-center justify-center mb-8">
+                  <div className="w-28 h-28 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-2xl shadow-matrix-green/40">
+                    <i className="fas fa-rocket text-5xl text-white"></i>
+                  </div>
+                </div>
+                
+                <h3 className="text-3xl font-space font-black text-matrix-green mb-8 text-center">
+                  NOWA ERA AI & VIBE
+                </h3>
+                
+                <div className="space-y-6 text-lg text-silver-gray leading-relaxed">
+                  <p>
+                    <span className="text-electric-cyan font-semibold">Rewolucja sztucznej inteligencji</span> i narzędzi 
+                    <span className="text-matrix-green font-bold"> VIBE Coding</span> sprawiła, 
+                    że mit "wielkiego IT" <span className="text-energy-orange font-bold">runął jak domek z kart</span>.
+                  </p>
+                  
+                  <div className="bg-matrix-green/10 border border-matrix-green/30 rounded-xl p-6">
+                    <p className="text-matrix-green font-semibold mb-3">Nowa rzeczywistość:</p>
+                    <div className="flex items-center justify-between">
+                      <div className="text-center">
+                        <div className="text-3xl font-bold text-red-400 mb-2">30-70k zł</div>
+                        <div className="text-sm text-red-300">Stary model</div>
+                        <div className="text-xs text-red-200">Agencje/Software House</div>
+                      </div>
+                      <div className="text-4xl text-electric-cyan">→</div>
+                      <div className="text-center">
+                        <div className="text-3xl font-bold text-matrix-green mb-2">2-4k zł</div>
+                        <div className="text-sm text-matrix-green">VIBE Coding</div>
+                        <div className="text-xs text-silver-gray">Pełnoprawne MVP</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <p className="text-center text-2xl font-space font-bold text-holo">
+                    🚀 XXI wiek naprawdę nadszedł!
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Epic Call to Action */}
+          <div className="mt-20 text-center">
+            <div className="relative inline-block">
+              <div className="absolute inset-0 bg-gradient-to-r from-electric-cyan via-neural-purple to-matrix-green blur-2xl opacity-60 animate-pulse"></div>
+              <div className="relative bg-gradient-to-r from-electric-cyan via-neural-purple to-matrix-green p-2 rounded-3xl">
+                <div className="bg-neural-black rounded-3xl px-16 py-8 hover:bg-gray-900 transition-colors duration-500">
+                  <p className="text-4xl md:text-5xl font-space font-black text-holo mb-4">
+                    Razem zakończymy erę przepłacania
+                  </p>
+                  <p className="text-2xl text-electric-cyan font-semibold">
+                    Czas na sprawiedliwe IT dla wszystkich
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
         {/* Cooperation Roles */}
         <div className="mb-16">
           <h3 className="text-5xl md:text-6xl font-space font-black mb-12 text-center text-holo">Role, których szukam</h3>
