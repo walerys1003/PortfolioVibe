@@ -112,6 +112,17 @@ export default function Methodology() {
                 Platforma do błyskawicznego generowania aplikacji i interfejsów użytkownika przez prompty.
               </p>
             </div>
+            
+            <div className="card-holo rounded-xl p-6 hover:transform hover:scale-105 transition-all duration-300">
+              <div className="flex items-center mb-4">
+                <i className="fas fa-magic text-2xl text-energy-orange mr-3"></i>
+                <h4 className="text-lg font-space font-semibold">Same.new</h4>
+              </div>
+              <p className="text-sm text-silver-gray mb-3">Tworzy pełne aplikacje przez prompty</p>
+              <p className="text-xs text-ghost-white leading-relaxed">
+                Wykorzystuje AI‑asystenta (tzw. Agenticmax), oferuje edytor, backend, integrację z bazami danych.
+              </p>
+            </div>
           </div>
         </div>
 
