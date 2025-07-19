@@ -107,7 +107,7 @@ export default function Footer() {
                 </div>
                 <div className="flex items-center">
                   <i className="fas fa-envelope text-neural-purple mr-2"></i>
-                  <span>kotlinski.tomek@maja.com</span>
+                  <span>kotlinski.tomek@gmail.com</span>
                 </div>
                 <div className="flex items-center">
                   <i className="fas fa-map-marker-alt text-matrix-green mr-2"></i>
