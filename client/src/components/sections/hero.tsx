@@ -32,7 +32,7 @@ export default function Hero() {
           
           {/* Profile Image */}
           <div className="flex-shrink-0 animate-fade-in">
-            <div className="w-64 h-64 lg:w-80 lg:h-80 overflow-hidden rounded-full border-2 border-gray-600/50 shadow-lg">
+            <div className="w-96 h-96 lg:w-[500px] lg:h-[500px] overflow-hidden rounded-full border-2 border-gray-600/50 shadow-lg">
               <img 
                 src="https://res.cloudinary.com/dreqn3t7e/image/upload/v1750956043/ChatGPT_Image_26_cze_2025_18_39_02_hednaq.png"
                 alt="Tomasz Kotliński - AI Project Creator"
