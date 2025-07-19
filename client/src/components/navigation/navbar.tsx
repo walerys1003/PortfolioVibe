@@ -28,9 +28,13 @@ export default function Navbar({ isMobileMenuOpen, setIsMobileMenuOpen }: Navbar
     <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled ? 'glass-morphism' : 'glass-morphism'}`}>
       <div className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
-          <div className="text-xl font-space font-bold text-gradient cursor-pointer"
+          <div className="cursor-pointer"
                onClick={() => scrollToSection('home')}>
-            Tomasz Kotliński
+            <img 
+              src="https://res.cloudinary.com/dreqn3t7e/image/upload/e_background_removal/f_png/v1752906803/logo_neural_nexus_v2_gkny4n.png"
+              alt="Neural Nexus Logo"
+              className="h-8 w-auto hover:scale-105 transition-transform duration-300"
+            />
           </div>
           
           <div className="hidden md:flex space-x-6">
