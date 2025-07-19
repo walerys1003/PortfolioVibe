@@ -35,7 +35,7 @@ export default function Hero() {
             <img 
               src="https://res.cloudinary.com/dreqn3t7e/image/upload/v1750956043/ChatGPT_Image_26_cze_2025_18_39_02_hednaq.png"
               alt="Tomasz Kotliński - AI Project Creator"
-              className="w-full max-w-lg lg:max-w-xl object-contain hover:scale-105 transition-transform duration-500 border border-gray-700/30 rounded-lg shadow-lg"
+              className="w-full max-w-lg lg:max-w-xl object-contain hover:scale-105 transition-transform duration-500 border-2 border-gray-600/50 rounded-2xl shadow-lg"
             />
           </div>
         </div>
