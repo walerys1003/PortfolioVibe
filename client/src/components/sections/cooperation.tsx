@@ -172,7 +172,7 @@ export default function Cooperation() {
             <div className="mt-16 flex justify-center">
               <div className="bg-gradient-to-r from-electric-cyan via-neural-purple to-matrix-green p-1 rounded-2xl hover:shadow-2xl hover:shadow-electric-cyan/30 transition-all duration-500">
                 <div className="bg-neural-black rounded-2xl px-12 py-6 hover:bg-gray-900 transition-colors duration-300">
-                  <p className="text-2xl font-space font-bold text-transparent bg-clip-text bg-gradient-to-r from-electric-cyan via-neural-purple to-matrix-green">
+                  <p className="text-2xl font-space font-bold text-holo">
                     Razem zmienimy świat technologii
                   </p>
                 </div>
