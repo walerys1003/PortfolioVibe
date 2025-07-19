@@ -224,31 +224,109 @@ export default function Methodology() {
           </div>
         </div>
 
-        {/* VIBE Coding Philosophy */}
-        <div className="card-holo rounded-2xl p-8">
-          <h3 className="text-2xl font-space font-bold mb-6 text-center text-gradient">Filozofia VIBE Coding</h3>
-          <div className="grid md:grid-cols-3 gap-8">
-            <div className="text-center">
-              <div className="w-16 h-16 bg-electric-cyan/20 rounded-full flex items-center justify-center mx-auto mb-4">
-                <i className="fas fa-tachometer-alt text-2xl text-electric-cyan"></i>
-              </div>
-              <h4 className="text-lg font-space font-semibold mb-2 text-electric-cyan">Velocity</h4>
-              <p className="text-sm text-silver-gray">Od pomysłu do działającego produktu w rekordowym czasie</p>
+        {/* VIBE Coding Philosophy - Spectacular Version */}
+        <div className="mb-20 relative">
+          {/* Epic Heading */}
+          <div className="text-center mb-20 relative">
+            <div className="absolute inset-0 flex items-center justify-center opacity-10">
+              <div className="w-[600px] h-[600px] bg-gradient-to-r from-matrix-green via-electric-cyan to-neural-purple rounded-full blur-3xl animate-pulse"></div>
             </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-neural-purple/20 rounded-full flex items-center justify-center mx-auto mb-4">
-                <i className="fas fa-brain text-2xl text-neural-purple"></i>
+            <h3 className="text-6xl md:text-7xl font-space font-black text-holo mb-6 relative z-10">
+              Filozofia VIBE Coding
+            </h3>
+            <div className="h-2 w-40 mx-auto bg-gradient-to-r from-matrix-green via-electric-cyan to-neural-purple rounded-full mb-6"></div>
+            <p className="text-xl text-silver-gray font-space max-w-3xl mx-auto leading-relaxed">
+              Rewolucyjna metodologia łącząca szybkość, inteligencję i fokus biznesowy
+            </p>
+          </div>
+
+          {/* Spectacular VIBE Cards */}
+          <div className="grid lg:grid-cols-3 gap-12">
+            {/* Velocity */}
+            <div className="group relative">
+              <div className="absolute -inset-4 bg-gradient-to-r from-electric-cyan to-electric-cyan/30 rounded-3xl blur-xl opacity-0 group-hover:opacity-30 transition-all duration-500"></div>
+              <div className="relative bg-gradient-to-br from-gray-900/80 to-neural-black/80 rounded-3xl p-10 border border-electric-cyan/30 hover:border-electric-cyan/60 transition-all duration-500 hover:transform hover:scale-105">
+                <div className="text-center">
+                  <div className="relative mb-8">
+                    <div className="absolute inset-0 bg-electric-cyan/20 rounded-full blur-2xl animate-pulse"></div>
+                    <div className="relative w-32 h-32 bg-gradient-to-br from-electric-cyan to-electric-cyan/70 rounded-full flex items-center justify-center mx-auto group-hover:animate-bounce shadow-2xl shadow-electric-cyan/30">
+                      <i className="fas fa-tachometer-alt text-6xl text-white"></i>
+                    </div>
+                  </div>
+                  
+                  <h4 className="text-4xl font-space font-bold text-white mb-4 group-hover:text-electric-cyan transition-colors duration-300">
+                    Velocity
+                  </h4>
+                  <div className="h-1 w-20 bg-gradient-to-r from-electric-cyan to-transparent rounded-full mx-auto mb-6"></div>
+                  <p className="text-lg text-silver-gray leading-relaxed">
+                    Od pomysłu do działającego produktu w rekordowym czasie
+                  </p>
+                  
+                  {/* Floating particles effect */}
+                  <div className="absolute top-4 right-4 w-3 h-3 bg-electric-cyan rounded-full opacity-60 animate-ping"></div>
+                  <div className="absolute bottom-6 left-6 w-2 h-2 bg-electric-cyan/70 rounded-full opacity-40 animate-pulse"></div>
+                </div>
               </div>
-              <h4 className="text-lg font-space font-semibold mb-2 text-neural-purple">Intelligence</h4>
-              <p className="text-sm text-silver-gray">Wykorzystanie AI do automatyzacji złożonych procesów</p>
             </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-matrix-green/20 rounded-full flex items-center justify-center mx-auto mb-4">
-                <i className="fas fa-bullseye text-2xl text-matrix-green"></i>
+
+            {/* Intelligence */}
+            <div className="group relative">
+              <div className="absolute -inset-4 bg-gradient-to-r from-neural-purple to-neural-purple/30 rounded-3xl blur-xl opacity-0 group-hover:opacity-30 transition-all duration-500"></div>
+              <div className="relative bg-gradient-to-br from-gray-900/80 to-neural-black/80 rounded-3xl p-10 border border-neural-purple/30 hover:border-neural-purple/60 transition-all duration-500 hover:transform hover:scale-105">
+                <div className="text-center">
+                  <div className="relative mb-8">
+                    <div className="absolute inset-0 bg-neural-purple/20 rounded-full blur-2xl animate-pulse"></div>
+                    <div className="relative w-32 h-32 bg-gradient-to-br from-neural-purple to-neural-purple/70 rounded-full flex items-center justify-center mx-auto group-hover:animate-bounce shadow-2xl shadow-neural-purple/30">
+                      <i className="fas fa-brain text-6xl text-white"></i>
+                    </div>
+                  </div>
+                  
+                  <h4 className="text-4xl font-space font-bold text-white mb-4 group-hover:text-neural-purple transition-colors duration-300">
+                    Intelligence
+                  </h4>
+                  <div className="h-1 w-20 bg-gradient-to-r from-neural-purple to-transparent rounded-full mx-auto mb-6"></div>
+                  <p className="text-lg text-silver-gray leading-relaxed">
+                    Wykorzystanie AI do automatyzacji złożonych procesów
+                  </p>
+                  
+                  {/* Floating particles effect */}
+                  <div className="absolute top-8 left-8 w-3 h-3 bg-neural-purple rounded-full opacity-60 animate-ping"></div>
+                  <div className="absolute bottom-4 right-8 w-2 h-2 bg-neural-purple/70 rounded-full opacity-40 animate-pulse"></div>
+                </div>
               </div>
-              <h4 className="text-lg font-space font-semibold mb-2 text-matrix-green">Business Focus</h4>
-              <p className="text-sm text-silver-gray">Koncentracja na wartości dla użytkownika, nie na technologii</p>
             </div>
+
+            {/* Business Focus */}
+            <div className="group relative">
+              <div className="absolute -inset-4 bg-gradient-to-r from-matrix-green to-matrix-green/30 rounded-3xl blur-xl opacity-0 group-hover:opacity-30 transition-all duration-500"></div>
+              <div className="relative bg-gradient-to-br from-gray-900/80 to-neural-black/80 rounded-3xl p-10 border border-matrix-green/30 hover:border-matrix-green/60 transition-all duration-500 hover:transform hover:scale-105">
+                <div className="text-center">
+                  <div className="relative mb-8">
+                    <div className="absolute inset-0 bg-matrix-green/20 rounded-full blur-2xl animate-pulse"></div>
+                    <div className="relative w-32 h-32 bg-gradient-to-br from-matrix-green to-matrix-green/70 rounded-full flex items-center justify-center mx-auto group-hover:animate-bounce shadow-2xl shadow-matrix-green/30">
+                      <i className="fas fa-bullseye text-6xl text-white"></i>
+                    </div>
+                  </div>
+                  
+                  <h4 className="text-4xl font-space font-bold text-white mb-4 group-hover:text-matrix-green transition-colors duration-300">
+                    Business Focus
+                  </h4>
+                  <div className="h-1 w-20 bg-gradient-to-r from-matrix-green to-transparent rounded-full mx-auto mb-6"></div>
+                  <p className="text-lg text-silver-gray leading-relaxed">
+                    Koncentracja na wartości dla użytkownika, nie na technologii
+                  </p>
+                  
+                  {/* Floating particles effect */}
+                  <div className="absolute top-6 right-6 w-3 h-3 bg-matrix-green rounded-full opacity-60 animate-ping"></div>
+                  <div className="absolute bottom-8 left-4 w-2 h-2 bg-matrix-green/70 rounded-full opacity-40 animate-pulse"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Bottom accent line */}
+          <div className="mt-16 flex justify-center">
+            <div className="h-1 w-64 bg-gradient-to-r from-transparent via-electric-cyan to-transparent rounded-full"></div>
           </div>
         </div>
       </div>
