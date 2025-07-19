@@ -176,25 +176,25 @@ export default function AntiAgency() {
 
               {/* Block 2: The Shocking Reality */}
               <div className="group relative">
-                <div className="absolute -inset-6 bg-gradient-to-r from-energy-orange/30 via-red-500/30 to-energy-orange/30 rounded-3xl blur-xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
-                <div className="relative bg-gradient-to-br from-red-900/90 to-energy-orange/10 rounded-3xl p-12 border border-energy-orange/50 hover:border-energy-orange/80 transition-all duration-500">
+                <div className="absolute -inset-6 bg-gradient-to-r from-neural-purple/30 via-electric-cyan/30 to-neural-purple/30 rounded-3xl blur-xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
+                <div className="relative bg-gradient-to-br from-neural-purple/20 to-electric-cyan/10 rounded-3xl p-12 border border-neural-purple/50 hover:border-neural-purple/80 transition-all duration-500">
                   
                   <div className="flex items-center gap-6 mb-8">
-                    <div className="w-20 h-20 bg-gradient-to-br from-energy-orange to-red-500 rounded-full flex items-center justify-center shadow-2xl shadow-energy-orange/50 animate-pulse">
-                      <i className="fas fa-bomb text-3xl text-white"></i>
+                    <div className="w-20 h-20 bg-gradient-to-br from-neural-purple to-electric-cyan rounded-full flex items-center justify-center shadow-2xl shadow-neural-purple/50 animate-pulse">
+                      <i className="fas fa-bug text-3xl text-white"></i>
                     </div>
-                    <h4 className="text-4xl font-space font-black text-energy-orange">SZOKUJĄCA PRAWDA</h4>
+                    <h4 className="text-4xl font-space font-black text-neural-purple">SZOKUJĄCA PRAWDA</h4>
                   </div>
                   
                   <div className="text-center space-y-8">
-                    <div className="bg-neural-black/80 rounded-2xl p-8 border border-energy-orange/30">
-                      <p className="text-3xl font-space font-bold text-energy-orange mb-4">
+                    <div className="bg-neural-black/80 rounded-2xl p-8 border border-neural-purple/30">
+                      <p className="text-3xl font-space font-bold text-electric-cyan mb-4">
                         4 TYGODNIE → 4 MIESIĄCE
                       </p>
                       <p className="text-xl text-silver-gray">
-                        Aplikacja, która miała być gotowa w cztery tygodnie, finalnie <span className="text-energy-orange font-semibold">"kodowała się" przez cztery miesiące</span>. 
+                        Aplikacja, która miała być gotowa w cztery tygodnie, finalnie <span className="text-neural-purple font-semibold">"kodowała się" przez cztery miesiące</span>. 
                       </p>
-                      <div className="mt-6 p-4 bg-gradient-to-r from-energy-orange/20 to-red-500/20 rounded-xl">
+                      <div className="mt-6 p-4 bg-gradient-to-r from-neural-purple/20 to-electric-cyan/20 rounded-xl">
                         <p className="text-2xl font-bold text-holo">
                           A KOSZTOWAŁA JAK UŻYWANE VOLVO Z 2020!
                         </p>
@@ -206,40 +206,40 @@ export default function AntiAgency() {
 
               {/* Block 3: The Corrupt Practice */}
               <div className="group relative">
-                <div className="absolute -inset-6 bg-gradient-to-r from-red-500/30 via-energy-orange/30 to-red-500/30 rounded-3xl blur-xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
-                <div className="relative bg-gradient-to-br from-neural-black/95 to-red-900/20 rounded-3xl p-12 border-2 border-red-500/50 hover:border-red-500/80 transition-all duration-500">
+                <div className="absolute -inset-6 bg-gradient-to-r from-energy-orange/30 via-neural-purple/30 to-energy-orange/30 rounded-3xl blur-xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
+                <div className="relative bg-gradient-to-br from-neural-black/95 to-energy-orange/10 rounded-3xl p-12 border-2 border-energy-orange/50 hover:border-energy-orange/80 transition-all duration-500">
                   
                   <div className="text-center mb-12">
                     <div className="flex justify-center items-center gap-4 mb-6">
-                      <div className="w-16 h-16 bg-gradient-to-br from-red-500 to-red-700 rounded-full flex items-center justify-center shadow-2xl shadow-red-500/50 animate-pulse">
-                        <i className="fas fa-skull text-2xl text-white"></i>
+                      <div className="w-16 h-16 bg-gradient-to-br from-energy-orange to-neural-purple rounded-full flex items-center justify-center shadow-2xl shadow-energy-orange/50 animate-pulse">
+                        <i className="fas fa-server text-2xl text-white"></i>
                       </div>
-                      <h4 className="text-5xl font-space font-black text-red-400">NORMA BRANŻY</h4>
-                      <div className="w-16 h-16 bg-gradient-to-br from-red-700 to-red-500 rounded-full flex items-center justify-center shadow-2xl shadow-red-500/50 animate-pulse delay-500">
-                        <i className="fas fa-fire text-2xl text-white"></i>
+                      <h4 className="text-4xl font-space font-black text-energy-orange">NORMA BRANŻY</h4>
+                      <div className="w-16 h-16 bg-gradient-to-br from-neural-purple to-energy-orange rounded-full flex items-center justify-center shadow-2xl shadow-neural-purple/50 animate-pulse delay-500">
+                        <i className="fas fa-code text-2xl text-white"></i>
                       </div>
                     </div>
                   </div>
                   
-                  <div className="bg-gradient-to-br from-gray-900/90 to-neural-black/90 rounded-2xl p-8 border border-red-500/30">
+                  <div className="bg-gradient-to-br from-gray-900/90 to-neural-black/90 rounded-2xl p-8 border border-energy-orange/30">
                     <div className="text-center space-y-6">
                       <div className="text-2xl font-bold text-silver-gray mb-6">
-                        Praktyka bazowania na <span className="text-red-400 font-black">NIEWIEDZY KLIENTA</span> to niestety norma:
+                        Praktyka bazowania na <span className="text-energy-orange font-black">NIEWIEDZY KLIENTA</span> to niestety norma:
                       </div>
                       
                       <div className="grid md:grid-cols-3 gap-4">
-                        <div className="bg-red-500/10 border border-red-500/30 rounded-xl p-4">
-                          <p className="text-red-400 font-bold">"Nie zna Pan Reacta?"</p>
+                        <div className="bg-neural-purple/10 border border-neural-purple/30 rounded-xl p-4">
+                          <p className="text-neural-purple font-bold">"Nie zna Pan Reacta?"</p>
                         </div>
-                        <div className="bg-red-500/10 border border-red-500/30 rounded-xl p-4">
-                          <p className="text-red-400 font-bold">"Angulara?"</p>
+                        <div className="bg-electric-cyan/10 border border-electric-cyan/30 rounded-xl p-4">
+                          <p className="text-electric-cyan font-bold">"Angulara?"</p>
                         </div>
-                        <div className="bg-red-500/10 border border-red-500/30 rounded-xl p-4">
-                          <p className="text-red-400 font-bold">"Co to middleware?"</p>
+                        <div className="bg-energy-orange/10 border border-energy-orange/30 rounded-xl p-4">
+                          <p className="text-energy-orange font-bold">"Co to middleware?"</p>
                         </div>
                       </div>
                       
-                      <div className="bg-gradient-to-r from-red-500 via-energy-orange to-red-500 p-1 rounded-2xl">
+                      <div className="bg-gradient-to-r from-energy-orange via-neural-purple to-electric-cyan p-1 rounded-2xl">
                         <div className="bg-neural-black rounded-2xl px-8 py-6">
                           <p className="text-3xl font-space font-black text-holo">
                             = WYCENA 5x WYŻSZA
