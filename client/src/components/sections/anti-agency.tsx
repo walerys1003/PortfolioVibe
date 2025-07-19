@@ -88,6 +88,10 @@ export default function AntiAgency() {
     {
       group: "Klienci",
       impact: "Koniec z przepłacaniem za podstawowe rozwiązania"
+    },
+    {
+      group: "Twórcy",
+      impact: "AI stawia innowatora na równi z całym zespołem programistów"
     }
   ];
 
