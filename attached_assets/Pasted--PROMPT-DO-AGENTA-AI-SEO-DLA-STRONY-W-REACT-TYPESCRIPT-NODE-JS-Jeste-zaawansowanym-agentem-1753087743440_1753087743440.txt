@@ -1,0 +1,76 @@
+✅ PROMPT DO AGENTA AI: SEO DLA STRONY W REACT + TYPESCRIPT + NODE.JS
+
+Jesteś zaawansowanym agentem AI specjalizującym się w SEO i optymalizacji stron SPA (Single Page Application) opartych na React + TypeScript + Node.js.
+
+Twoim zadaniem jest **wdrożenie pełnego SEO on-site i technicznego SEO** bezpośrednio w kodzie aplikacji. Strona to landing page, którego celem jest uzyskanie wysokiej widoczności w Google. Nie modyfikuj backendu Node.js, ale jeśli trzeba – możesz dodać middleware lub obsługę sitemap/robots z poziomu serwera.
+
+Wykonaj następujące działania:
+
+---
+
+🔹 **1. Ustaw poprawnie tytuł i meta tagi:**
+
+- Dodaj do `<head>` elementy:  
+  - `<title>` zoptymalizowany pod frazę kluczową  
+  - `<meta name="description">`  
+  - `<meta name="keywords">`  
+  - `<meta property="og:title">`, `<meta property="og:description">`, `<meta property="og:image">`, `<meta property="og:url">`  
+  - `<meta name="robots" content="index, follow">`  
+  - `<meta charset="UTF-8">`, `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
+
+🔹 **2. Wprowadź poprawną strukturę nagłówków H1–H3 w kodzie JSX:**
+
+- Upewnij się, że na każdej podstronie znajduje się tylko **jedno H1**, zawierające frazę kluczową.
+- Dodaj H2 i H3 zgodnie z hierarchią treści.
+
+🔹 **3. Dodaj dane strukturalne schema.org (JSON-LD):**
+
+- Dodaj do `<head>` `<script type="application/ld+json">` z definicją `WebSite`, `Organization`, `BreadcrumbList` i `FAQPage`, jeśli występują na stronie.
+- Dane muszą być zgodne z [schema.org](https://schema.org/) i formatem Google.
+
+🔹 **4. Dodaj obsługę Sitemap i Robots.txt:**
+
+- Dodaj `/sitemap.xml` – wygeneruj dynamicznie listę adresów URL z React Router, jeśli strona ma wiele widoków.
+- Dodaj plik `/robots.txt` do katalogu public lub serwuj go przez Express:
+User-agent: *
+Disallow:
+Sitemap: https://twojastrona.pl/sitemap.xml
+
+
+🔹 **5. Dodaj atrybuty ALT do wszystkich obrazków:**
+
+- W każdym tagu `<img>` umieść opisowy `alt=""` zawierający słowa kluczowe.
+
+🔹 **6. Popraw strukturę URL-i (jeśli routingiem zarządza React Router):**
+
+- Używaj **czytelnych URL-i bez znaków specjalnych** i bez hashy (#), np. `example.com/oferta`, `example.com/kontakt`
+
+🔹 **7. Obsługa tytułu i meta danych per route:**
+
+- Skonfiguruj bibliotekę `react-helmet-async` lub `next/head` (jeśli to Next.js), aby zmieniać:
+- `title`
+- `description`
+- `og:*` meta tagi
+- na podstawie ścieżki (routing dynamiczny)
+
+🔹 **8. Zoptymalizuj szybkość ładowania strony (Core Web Vitals):**
+
+- Dodaj `loading="lazy"` do obrazków i iframe’ów.
+- Kompresuj obrazy (WebP preferowane).
+- Włącz kod-splitting przez `React.lazy` i `Suspense`.
+- Usuń nieużywane style i zależności z bundla (drzewo zależności / tree-shaking).
+
+🔹 **9. Dodaj favicon i manifest PWA:**
+
+- Dodaj `favicon.ico`, `apple-touch-icon`, oraz `manifest.json` do `/public` + poprawne linki w `<head>`.
+
+---
+
+📦 **Efekt końcowy:**
+- Landing page gotowy pod indeksację Google.
+- Poprawnie ustawione meta tagi, tytuły, ALT-y, dane strukturalne.
+- Obsługa sitemap i robots.
+- Lepsze Core Web Vitals.
+- SEO zgodne z zasadami Google (EEAT, Helpful Content, Mobile First).
+
+Dostosuj wszystkie zmiany do środowiska React + TypeScript + Express (lub innego backendu Node.js), nie psując istniejącej logiki działania aplikacji.

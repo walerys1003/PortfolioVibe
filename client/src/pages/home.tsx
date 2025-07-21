@@ -10,6 +10,8 @@ import AntiAgency from "@/components/sections/anti-agency";
 import Contact from "@/components/sections/contact";
 import Footer from "@/components/sections/footer";
 import ParticleBackground from "@/components/ui/particle-background";
+import { SEOHead } from "@/components/seo/SEOHead";
+import { homepageStructuredData } from "@/data/structuredData";
 import { useState } from "react";
 
 export default function Home() {
@@ -32,28 +34,38 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-deep-neural text-ghost-white">
-      <ParticleBackground />
-      <Navbar 
-        isMobileMenuOpen={isMobileMenuOpen} 
-        setIsMobileMenuOpen={setIsMobileMenuOpen} 
+    <>
+      <SEOHead 
+        title="Tomasz Kotliński - AI Project Creator & VIBE Coding Specialist"
+        description="Tomasz Kotliński - twórca kilkudziesięciu projektów AI, specjalista VIBE Coding. Aplikacje webowe, MVP, startupy w 7-14 dni za 2-4k PLN. Poznaj moje projekty i metodologię AI."
+        keywords="AI Project Creator, VIBE Coding, MVP development, aplikacje webowe, startupy, sztuczna inteligencja, development, React, TypeScript, Node.js, Tomasz Kotliński, AI developer Polska"
+        ogUrl="https://kotlinski.pl"
+        canonicalUrl="https://kotlinski.pl"
+        structuredData={homepageStructuredData}
       />
-      <MobileMenu 
-        isOpen={isMobileMenuOpen} 
-        onClose={() => setIsMobileMenuOpen(false)} 
-      />
-      
-      <main>
-        <Hero />
-        <About />
-        <Methodology />
-        <Projects />
-        <Cooperation />
-        <AntiAgency />
-        <Contact />
-      </main>
-      
-      <Footer />
-    </div>
+      <div className="min-h-screen bg-deep-neural text-ghost-white">
+        <ParticleBackground />
+        <Navbar 
+          isMobileMenuOpen={isMobileMenuOpen} 
+          setIsMobileMenuOpen={setIsMobileMenuOpen} 
+        />
+        <MobileMenu 
+          isOpen={isMobileMenuOpen} 
+          onClose={() => setIsMobileMenuOpen(false)} 
+        />
+        
+        <main>
+          <Hero />
+          <About />
+          <Methodology />
+          <Projects />
+          <Cooperation />
+          <AntiAgency />
+          <Contact />
+        </main>
+        
+        <Footer />
+      </div>
+    </>
   );
 }

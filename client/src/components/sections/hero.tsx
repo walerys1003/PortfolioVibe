@@ -17,8 +17,10 @@ export default function Hero() {
             <div className="w-96 h-96 lg:w-[500px] lg:h-[500px] overflow-hidden rounded-full border-2 border-gray-600/50 shadow-lg">
               <img 
                 src="https://res.cloudinary.com/dreqn3t7e/image/upload/v1750956043/ChatGPT_Image_26_cze_2025_18_39_02_hednaq.png"
-                alt="Tomasz Kotliński - AI Project Creator"
+                alt="Tomasz Kotliński - AI Project Creator i VIBE Coding Specialist, twórca kilkudziesięciu projektów AI"
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="eager"
+                decoding="async"
               />
             </div>
           </div>

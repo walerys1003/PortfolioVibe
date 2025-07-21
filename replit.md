@@ -1,7 +1,7 @@
 # Replit.md
 
 ## Overview
-This is a modern web application showcasing Tomasz Kotliński's portfolio as an AI Project Creator and VIBE Coding Specialist. The project demonstrates his innovative approach to creating MVPs and startups using AI-powered development tools.
+This is a modern, SEO-optimized web application showcasing Tomasz Kotliński's portfolio as an AI Project Creator and VIBE Coding Specialist. The project demonstrates his innovative approach to creating MVPs and startups using AI-powered development tools, featuring comprehensive SEO implementation for maximum visibility in Google search results.
 
 ## User Preferences
 Preferred communication style: Simple, everyday language.
@@ -15,12 +15,15 @@ Preferred communication style: Simple, everyday language.
 - **UI Components**: Radix UI primitives with shadcn/ui component library
 - **State Management**: TanStack Query for server state management
 - **Build Tool**: Vite for fast development and optimized builds
+- **SEO**: react-helmet-async for dynamic meta tag management
+- **Performance**: Image lazy loading and Core Web Vitals optimization
 
 ### Backend Architecture
 - **Runtime**: Node.js with Express.js server
 - **Language**: TypeScript with ES modules
 - **API Design**: RESTful endpoints with Zod validation
 - **Development**: tsx for TypeScript execution in development
+- **SEO Endpoints**: Dynamic sitemap.xml and robots.txt generation
 
 ### Design System
 - **Theme**: Neural Nexus - AI-inspired dark theme with cyberpunk aesthetics
@@ -110,4 +113,42 @@ Preferred communication style: Simple, everyday language.
 - Environment variables for database connection
 - Static file serving capability
 
-The application follows a monorepo structure with clear separation between client and server code, enabling efficient development and deployment workflows.
+## SEO Implementation (July 2025)
+
+### Complete SEO Optimization
+The application has been fully optimized for search engine visibility and technical SEO:
+
+#### Meta Tags & HTML Structure
+- **Comprehensive meta tags**: title, description, keywords, author, robots, googlebot
+- **Open Graph tags**: Complete Facebook/LinkedIn sharing optimization
+- **Twitter Card tags**: Enhanced social media preview
+- **Canonical URLs**: Proper URL canonicalization to prevent duplicate content
+- **Structured data (JSON-LD)**: schema.org compliant data for WebSite, Organization, Person, Service, and BreadcrumbList
+
+#### Heading Structure (SEO-compliant H1-H3 hierarchy)
+- **H1**: "Tomasz Kotliński" (main page title with primary keyword)
+- **H2**: "Kim jestem i co robię" (About section)
+- **H2**: "Projekty" (Projects section with 40+ AI projects)
+- **H3**: Individual project names and section subsections
+
+#### SEO Endpoints
+- **/robots.txt**: Search engine crawling directives
+- **/sitemap.xml**: Dynamic XML sitemap with all sections and proper priorities
+- **PWA manifest.json**: Progressive Web App configuration
+
+#### Image Optimization
+- **Descriptive alt texts**: All images have SEO-optimized alt attributes
+- **Performance attributes**: loading="eager" for hero image, lazy loading ready for other images
+- **CDN optimization**: Cloudinary integration for optimized image delivery
+
+#### Technical SEO
+- **Core Web Vitals optimization**: Performance-focused loading strategies
+- **Mobile-first responsive design**: Optimized for Mobile First indexing
+- **Clean URL structure**: SEO-friendly routing with wouter
+- **Language targeting**: Polish language (lang="pl") for local SEO
+- **Theme color and PWA**: Full Progressive Web App support
+
+#### Keywords & Content Strategy
+Primary keywords: "AI Project Creator", "VIBE Coding", "MVP development", "aplikacje webowe", "startupy", "sztuczna inteligencja", "Tomasz Kotliński"
+
+The application follows a monorepo structure with clear separation between client and server code, enabling efficient development and deployment workflows while maintaining excellent SEO performance.
