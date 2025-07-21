@@ -109,7 +109,7 @@ export default function AntiAgency() {
     <section id="anti-agency" className="py-20">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-responsive-5xl font-space font-bold mb-6 text-gradient">
+          <h2 className="text-5xl md:text-6xl font-space font-bold mb-6 text-holo">
             💡 Czas przestać przepłacać za mit "wielkiego IT"
           </h2>
           <p className="text-xl text-energy-orange mb-8">Koniec ery, w której niewiedza klienta była biznesowym atutem wykonawcy</p>
@@ -174,201 +174,84 @@ export default function AntiAgency() {
               </div>
             </div>
 
-            {/* STORY BLOCKS WITH DRAMATIC TYPOGRAPHY */}
-            <div className="grid gap-12 max-w-7xl mx-auto">
+            {/* STORY BLOCKS - CLEAN DESIGN */}
+            <div className="space-y-20 max-w-6xl mx-auto">
               
-              {/* Block 1: The Problem - Open Design */}
-              <div className="relative text-center mb-16">
-                <div className="relative">
-                  {/* Floating Background Elements */}
-                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-32 bg-gradient-to-r from-energy-orange/15 via-neural-purple/15 to-electric-cyan/15 rounded-full blur-3xl animate-pulse"></div>
+              {/* Block 1: The Problem */}
+              <div className="text-center">
+                <h4 className="text-4xl md:text-5xl font-space font-bold mb-8 text-energy-orange">
+                  DAWNA ERA
+                </h4>
+                
+                <div className="card-holo rounded-2xl p-12 mb-8">
+                  <p className="text-xl md:text-2xl text-ghost-white leading-relaxed mb-8">
+                    Od lat słyszymy, że <span className="text-energy-orange font-semibold">stworzenie aplikacji to skomplikowany proces</span>, 
+                    który wymaga <span className="text-neural-purple font-semibold">sztabu ludzi, kilkudziesięciu tysięcy złotych</span> 
+                    i cierpliwości godnej mnicha.
+                  </p>
                   
-                  {/* Main Title */}
-                  <div className="relative z-10 space-y-8 mb-12">
-                    <h4 className="text-3xl md:text-4xl font-space font-bold text-energy-orange">DAWNA ERA</h4>
-                    
-                    {/* AI-Tech Decorative Elements */}
-                    <div className="flex justify-center items-center gap-6">
-                      <div className="w-10 h-10 bg-gradient-to-br from-energy-orange to-neural-purple rounded-full flex items-center justify-center shadow-lg animate-pulse">
-                        <i className="fas fa-clock text-lg text-white"></i>
-                      </div>
-                      
-                      <div className="flex items-center gap-2">
-                        <div className="h-0.5 w-16 bg-gradient-to-r from-energy-orange to-neural-purple rounded-full"></div>
-                        <div className="w-3 h-3 bg-neural-purple rounded-full animate-pulse"></div>
-                        <div className="h-0.5 w-8 bg-gradient-to-r from-neural-purple to-electric-cyan rounded-full"></div>
-                        <div className="w-2 h-2 bg-electric-cyan rounded-full animate-pulse delay-300"></div>
-                        <div className="h-0.5 w-16 bg-gradient-to-r from-electric-cyan to-matrix-green rounded-full"></div>
-                      </div>
-                      
-                      <div className="w-10 h-10 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-lg animate-pulse delay-500">
-                        <i className="fas fa-exclamation text-lg text-white"></i>
-                      </div>
-                    </div>
-                    
-                    {/* Tech Pattern */}
-                    <div className="flex justify-center">
-                      <div className="grid grid-cols-7 gap-1 opacity-30">
-                        {[...Array(7)].map((_, i) => (
-                          <div key={i} className={`w-1.5 h-1.5 rounded-full animate-pulse ${
-                            i % 3 === 0 ? 'bg-energy-orange' : 
-                            i % 3 === 1 ? 'bg-neural-purple' : 'bg-electric-cyan'
-                          }`} style={{animationDelay: `${i * 150}ms`}}></div>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                  
-                  {/* Content */}
-                  <div className="relative z-10 text-xl text-silver-gray leading-relaxed space-y-8 max-w-5xl mx-auto">
-                    <p className="text-2xl font-semibold text-gray-300">
-                      Od lat słyszymy, że <span className="text-energy-orange font-bold">stworzenie aplikacji to skomplikowany proces</span>, 
-                      który wymaga <span className="text-neural-purple font-bold">sztabu ludzi, kilkudziesięciu tysięcy złotych</span> 
-                      i cierpliwości godnej mnicha.
+                  <div className="bg-energy-orange/10 rounded-xl p-6 border border-energy-orange/30">
+                    <p className="text-lg text-silver-gray">
+                      Sam słyszałem to wielokrotnie – i za każdym razem, gdy tylko jako klient dawałem po sobie poznać, 
+                      że <span className="text-energy-orange font-semibold">nie jestem inżynierem IT</span>, 
+                      <span className="text-electric-cyan font-semibold">ceny szybowały, terminy się rozmywały, a zakres „nagle" się rozszerzał</span>.
                     </p>
-                    
-                    <div className="bg-gradient-to-br from-gray-900/50 to-neural-black/50 rounded-2xl p-8 border border-energy-orange/30 backdrop-blur-sm">
-                      <p className="text-lg">
-                        Sam słyszałem to wielokrotnie – i za każdym razem, gdy tylko jako klient dawałem po sobie poznać, 
-                        że <span className="text-energy-orange font-semibold">nie jestem inżynierem IT</span>, 
-                        <span className="text-electric-cyan font-bold">ceny szybowały, terminy się rozmywały, a zakres „nagle" się rozszerzał</span>.
-                      </p>
-                    </div>
                   </div>
                 </div>
               </div>
 
-              {/* Block 2: The Shocking Reality - Open Design */}
-              <div className="relative text-center mb-16">
-                <div className="relative">
-                  {/* Floating Background Elements */}
-                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-32 bg-gradient-to-r from-neural-purple/15 via-electric-cyan/15 to-matrix-green/15 rounded-full blur-3xl animate-pulse"></div>
-                  
-                  {/* Main Title */}
-                  <div className="relative z-10 space-y-8 mb-12">
-                    <h4 className="text-3xl md:text-4xl font-space font-bold text-neural-purple">SZOKUJĄCA PRAWDA</h4>
-                    
-                    {/* AI-Tech Decorative Elements */}
-                    <div className="flex justify-center items-center gap-6">
-                      <div className="w-10 h-10 bg-gradient-to-br from-neural-purple to-electric-cyan rounded-full flex items-center justify-center shadow-lg animate-pulse">
-                        <i className="fas fa-exclamation-triangle text-lg text-white"></i>
-                      </div>
-                      
-                      <div className="flex items-center gap-2">
-                        <div className="h-0.5 w-16 bg-gradient-to-r from-neural-purple to-electric-cyan rounded-full"></div>
-                        <div className="w-3 h-3 bg-electric-cyan rounded-full animate-pulse"></div>
-                        <div className="h-0.5 w-8 bg-gradient-to-r from-electric-cyan to-matrix-green rounded-full"></div>
-                        <div className="w-2 h-2 bg-matrix-green rounded-full animate-pulse delay-300"></div>
-                        <div className="h-0.5 w-16 bg-gradient-to-r from-matrix-green to-energy-orange rounded-full"></div>
-                      </div>
-                      
-                      <div className="w-10 h-10 bg-gradient-to-br from-matrix-green to-energy-orange rounded-full flex items-center justify-center shadow-lg animate-pulse delay-500">
-                        <i className="fas fa-bug text-lg text-white"></i>
-                      </div>
+              {/* Block 2: The Shocking Reality */}
+              <div className="text-center">
+                <h4 className="text-4xl md:text-5xl font-space font-bold mb-8 text-neural-purple">
+                  SZOKUJĄCA PRAWDA
+                </h4>
+                
+                <div className="card-holo rounded-2xl p-12">
+                  <div className="text-center mb-8">
+                    <div className="text-4xl md:text-5xl font-space font-bold text-electric-cyan mb-4">
+                      4 TYGODNIE → 4 MIESIĄCE
                     </div>
-                    
-                    {/* Tech Pattern */}
-                    <div className="flex justify-center">
-                      <div className="grid grid-cols-7 gap-1 opacity-30">
-                        {[...Array(7)].map((_, i) => (
-                          <div key={i} className={`w-1.5 h-1.5 rounded-full animate-pulse ${
-                            i % 3 === 0 ? 'bg-neural-purple' : 
-                            i % 3 === 1 ? 'bg-electric-cyan' : 'bg-matrix-green'
-                          }`} style={{animationDelay: `${i * 150}ms`}}></div>
-                        ))}
-                      </div>
-                    </div>
+                    <p className="text-xl text-silver-gray leading-relaxed mb-8">
+                      Aplikacja, która miała być gotowa w cztery tygodnie, finalnie <span className="text-neural-purple font-semibold">"kodowała się" przez cztery miesiące</span>.
+                    </p>
                   </div>
                   
-                  {/* Content */}
-                  <div className="relative z-10 max-w-5xl mx-auto space-y-8">
-                    <div className="bg-gradient-to-br from-gray-900/50 to-neural-black/50 rounded-2xl p-8 border border-neural-purple/30 backdrop-blur-sm">
-                      <p className="text-3xl font-space font-bold text-electric-cyan mb-4">
-                        4 TYGODNIE → 4 MIESIĄCE
-                      </p>
-                      <p className="text-xl text-silver-gray leading-relaxed">
-                        Aplikacja, która miała być gotowa w cztery tygodnie, finalnie <span className="text-neural-purple font-semibold">"kodowała się" przez cztery miesiące</span>. 
-                      </p>
-                      <div className="mt-6 p-4 bg-gradient-to-r from-neural-purple/20 to-electric-cyan/20 rounded-xl">
-                        <p className="text-2xl font-bold text-holo">
-                          A KOSZTOWAŁA JAK UŻYWANE VOLVO Z 2020!
-                        </p>
-                      </div>
-                    </div>
+                  <div className="bg-neural-purple/10 rounded-xl p-8 border border-neural-purple/30">
+                    <p className="text-3xl md:text-4xl font-space font-bold text-holo">
+                      A KOSZTOWAŁA JAK UŻYWANE VOLVO Z 2020!
+                    </p>
                   </div>
                 </div>
               </div>
 
-              {/* Block 3: The Corrupt Practice - Open Design */}
-              <div className="relative text-center mb-16">
-                <div className="relative">
-                  {/* Floating Background Elements */}
-                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-32 bg-gradient-to-r from-energy-orange/15 via-neural-purple/15 to-electric-cyan/15 rounded-full blur-3xl animate-pulse"></div>
+              {/* Block 3: The Corrupt Practice */}
+              <div className="text-center">
+                <h4 className="text-4xl md:text-5xl font-space font-bold mb-8 text-energy-orange">
+                  NORMA BRANŻY
+                </h4>
+                
+                <div className="card-holo rounded-2xl p-12">
+                  <div className="text-2xl md:text-3xl font-semibold text-ghost-white mb-8">
+                    Praktyka bazowania na <span className="text-energy-orange font-bold">NIEWIEDZY KLIENTA</span> to niestety norma:
+                  </div>
                   
-                  {/* Main Title */}
-                  <div className="relative z-10 space-y-8 mb-12">
-                    <h4 className="text-3xl md:text-4xl font-space font-bold text-energy-orange">NORMA BRANŻY</h4>
-                    
-                    {/* AI-Tech Decorative Elements */}
-                    <div className="flex justify-center items-center gap-6">
-                      <div className="w-10 h-10 bg-gradient-to-br from-energy-orange to-neural-purple rounded-full flex items-center justify-center shadow-lg animate-pulse">
-                        <i className="fas fa-server text-lg text-white"></i>
-                      </div>
-                      
-                      <div className="flex items-center gap-2">
-                        <div className="h-0.5 w-16 bg-gradient-to-r from-energy-orange to-neural-purple rounded-full"></div>
-                        <div className="w-3 h-3 bg-neural-purple rounded-full animate-pulse"></div>
-                        <div className="h-0.5 w-8 bg-gradient-to-r from-neural-purple to-electric-cyan rounded-full"></div>
-                        <div className="w-2 h-2 bg-electric-cyan rounded-full animate-pulse delay-300"></div>
-                        <div className="h-0.5 w-16 bg-gradient-to-r from-electric-cyan to-matrix-green rounded-full"></div>
-                      </div>
-                      
-                      <div className="w-10 h-10 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-lg animate-pulse delay-500">
-                        <i className="fas fa-code text-lg text-white"></i>
-                      </div>
+                  <div className="grid md:grid-cols-3 gap-6 mb-8">
+                    <div className="bg-neural-purple/10 border border-neural-purple/30 rounded-xl p-6">
+                      <p className="text-neural-purple font-bold text-lg">"Nie zna Pan Reacta?"</p>
                     </div>
-                    
-                    {/* Tech Pattern */}
-                    <div className="flex justify-center">
-                      <div className="grid grid-cols-7 gap-1 opacity-30">
-                        {[...Array(7)].map((_, i) => (
-                          <div key={i} className={`w-1.5 h-1.5 rounded-full animate-pulse ${
-                            i % 3 === 0 ? 'bg-energy-orange' : 
-                            i % 3 === 1 ? 'bg-neural-purple' : 'bg-electric-cyan'
-                          }`} style={{animationDelay: `${i * 150}ms`}}></div>
-                        ))}
-                      </div>
+                    <div className="bg-electric-cyan/10 border border-electric-cyan/30 rounded-xl p-6">
+                      <p className="text-electric-cyan font-bold text-lg">"Angulara?"</p>
+                    </div>
+                    <div className="bg-energy-orange/10 border border-energy-orange/30 rounded-xl p-6">
+                      <p className="text-energy-orange font-bold text-lg">"Co to middleware?"</p>
                     </div>
                   </div>
                   
-                  {/* Content */}
-                  <div className="relative z-10 max-w-5xl mx-auto">
-                    <div className="bg-gradient-to-br from-gray-900/50 to-neural-black/50 rounded-2xl p-8 border border-energy-orange/30 backdrop-blur-sm">
-                      <div className="text-center space-y-6">
-                        <div className="text-2xl font-bold text-silver-gray mb-6">
-                          Praktyka bazowania na <span className="text-energy-orange font-black">NIEWIEDZY KLIENTA</span> to niestety norma:
-                        </div>
-                        
-                        <div className="grid md:grid-cols-3 gap-4">
-                          <div className="bg-neural-purple/10 border border-neural-purple/30 rounded-xl p-4">
-                            <p className="text-neural-purple font-bold">"Nie zna Pan Reacta?"</p>
-                          </div>
-                          <div className="bg-electric-cyan/10 border border-electric-cyan/30 rounded-xl p-4">
-                            <p className="text-electric-cyan font-bold">"Angulara?"</p>
-                          </div>
-                          <div className="bg-energy-orange/10 border border-energy-orange/30 rounded-xl p-4">
-                            <p className="text-energy-orange font-bold">"Co to middleware?"</p>
-                          </div>
-                        </div>
-                        
-                        <div className="bg-gradient-to-r from-energy-orange via-neural-purple to-electric-cyan p-1 rounded-2xl">
-                          <div className="bg-neural-black rounded-2xl px-8 py-6">
-                            <p className="text-3xl font-space font-black text-holo">
-                              = WYCENA 5x WYŻSZA
-                            </p>
-                          </div>
-                        </div>
-                      </div>
+                  <div className="gradient-border inline-block">
+                    <div className="bg-neural-black rounded-xl px-8 py-6">
+                      <p className="text-3xl md:text-4xl font-space font-bold text-holo">
+                        = WYCENA 5x WYŻSZA
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -378,141 +261,63 @@ export default function AntiAgency() {
         </div>
 
         {/* REVOLUTIONARY NEW ERA SECTION */}
-        <div className="relative mb-20 overflow-hidden">
-          {/* Epic Background Effects */}
-          <div className="absolute inset-0 -z-10">
-            <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-neural-black via-electric-cyan/5 to-neural-black"></div>
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-gradient-to-r from-electric-cyan/20 via-neural-purple/20 to-matrix-green/20 rounded-full blur-3xl animate-pulse"></div>
-            <div className="absolute top-1/4 right-1/4 w-64 h-64 bg-gradient-to-br from-matrix-green/30 via-electric-cyan/30 to-transparent rounded-full blur-2xl animate-pulse delay-700"></div>
-          </div>
-
-          {/* OPEN REVOLUTIONARY STATEMENT */}
-          <div className="relative z-10 text-center mb-16">
-            <div className="relative">
-              {/* Floating Background Elements */}
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-40 bg-gradient-to-r from-electric-cyan/15 via-matrix-green/15 to-neural-purple/15 rounded-full blur-3xl animate-pulse"></div>
+        <div className="relative mb-20">
+          <div className="max-w-6xl mx-auto text-center">
+            <h3 className="text-5xl md:text-6xl font-space font-bold mb-16 text-holo">
+              XXI WIEK NAPRAWDĘ
+            </h3>
+            
+            <div className="card-holo rounded-2xl p-12 mb-12">
+              <h4 className="text-3xl md:text-4xl font-space font-bold text-electric-cyan mb-8">
+                NOWA ERA AI
+              </h4>
               
-              {/* Main Title */}
-              <div className="relative z-10 space-y-8">
-                <h3 className="text-4xl md:text-5xl font-space font-bold">
-                  <span className="block text-electric-cyan mb-4">XXI WIEK</span>
-                  <span className="block text-matrix-green">NAPRAWDĘ</span>
-                </h3>
-                
-                {/* AI Revolution Decorative Elements */}
-                <div className="flex justify-center items-center gap-8">
-                  <div className="w-12 h-12 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-lg animate-pulse">
-                    <i className="fas fa-rocket text-xl text-white"></i>
-                  </div>
-                  
-                  <div className="flex items-center gap-3">
-                    <div className="h-0.5 w-20 bg-gradient-to-r from-electric-cyan to-matrix-green rounded-full"></div>
-                    <div className="w-4 h-4 bg-matrix-green rounded-full animate-pulse"></div>
-                    <div className="h-0.5 w-12 bg-gradient-to-r from-matrix-green to-neural-purple rounded-full"></div>
-                    <div className="w-3 h-3 bg-neural-purple rounded-full animate-pulse delay-300"></div>
-                    <div className="h-0.5 w-20 bg-gradient-to-r from-neural-purple to-electric-cyan rounded-full"></div>
-                  </div>
-                  
-                  <div className="w-12 h-12 bg-gradient-to-br from-matrix-green to-neural-purple rounded-full flex items-center justify-center shadow-lg animate-pulse delay-500">
-                    <i className="fas fa-bolt text-xl text-white"></i>
-                  </div>
+              <div className="grid lg:grid-cols-2 gap-12">
+                {/* Revolution Statement */}
+                <div className="text-left">
+                  <h5 className="text-2xl font-space font-semibold text-neural-purple mb-6">REWOLUCJA AI</h5>
+                  <p className="text-lg text-silver-gray leading-relaxed">
+                    Rewolucja <span className="text-electric-cyan font-semibold">sztucznej inteligencji</span> i narzędzi 
+                    <span className="text-matrix-green font-semibold"> VIBE Coding</span> sprawiła, że mit „wielkiego IT" 
+                    <span className="text-neural-purple font-semibold"> został zdemolowany</span>.
+                  </p>
                 </div>
-                
-                {/* Tech Circuit Pattern */}
-                <div className="flex justify-center">
-                  <div className="grid grid-cols-9 gap-1 opacity-30">
-                    {[...Array(9)].map((_, i) => (
-                      <div key={i} className={`w-1.5 h-1.5 rounded-full animate-pulse ${
-                        i % 4 === 0 ? 'bg-electric-cyan' : 
-                        i % 4 === 1 ? 'bg-matrix-green' : 
-                        i % 4 === 2 ? 'bg-neural-purple' : 'bg-energy-orange'
-                      }`} style={{animationDelay: `${i * 150}ms`}}></div>
-                    ))}
-                  </div>
+
+                {/* Cost Revolution */}
+                <div className="text-left">
+                  <h5 className="text-2xl font-space font-semibold text-matrix-green mb-6">KOSZT SPADŁ</h5>
+                  <p className="text-lg text-silver-gray leading-relaxed">
+                    Zamiast płacić <span className="text-energy-orange font-semibold">30–70 tys. zł</span> agencji 
+                    za proste MVP, można stworzyć <span className="text-matrix-green font-semibold">pełnoprawną aplikację</span> 
+                    samodzielnie – za <span className="text-electric-cyan font-semibold">2 000 - 4 000 zł</span>.
+                  </p>
                 </div>
               </div>
             </div>
-          </div>
 
-          {/* Revolutionary Content Block */}
-          <div className="max-w-7xl mx-auto">
-            <div className="group relative">
-              <div className="absolute -inset-8 bg-gradient-to-r from-electric-cyan/30 via-matrix-green/30 to-neural-purple/30 rounded-3xl blur-2xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
-              <div className="relative bg-gradient-to-br from-electric-cyan/10 to-matrix-green/10 rounded-3xl p-16 border-2 border-electric-cyan/50 hover:border-electric-cyan/80 transition-all duration-500">
-                
-                <div className="text-center space-y-12">
-                  <div className="flex justify-center items-center gap-6 mb-12">
-                    <div className="w-20 h-20 bg-gradient-to-br from-neural-purple to-electric-cyan rounded-full flex items-center justify-center shadow-2xl shadow-neural-purple/50 animate-pulse">
-                      <i className="fas fa-brain text-3xl text-white"></i>
-                    </div>
-                    <h4 className="text-4xl font-space font-black text-electric-cyan">NOWA ERA AI</h4>
-                    <div className="w-20 h-20 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-2xl shadow-electric-cyan/50 animate-pulse delay-500">
-                      <i className="fas fa-microchip text-3xl text-white"></i>
-                    </div>
-                  </div>
-                  
-                  <div className="grid lg:grid-cols-2 gap-8">
-                    {/* Revolution Statement */}
-                    <div className="bg-gradient-to-br from-gray-900/90 to-neural-black/90 rounded-2xl p-8 border border-electric-cyan/30">
-                      <div className="flex items-center gap-4 mb-6">
-                        <div className="w-12 h-12 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center">
-                          <i className="fas fa-robot text-xl text-white"></i>
-                        </div>
-                        <h5 className="text-2xl font-space font-bold text-electric-cyan">REWOLUCJA AI</h5>
-                      </div>
-                      <p className="text-lg text-silver-gray leading-relaxed">
-                        Rewolucja <span className="text-electric-cyan font-bold">sztucznej inteligencji</span> i narzędzi 
-                        <span className="text-matrix-green font-bold"> VIBE Coding</span> sprawiła, że mit „wielkiego IT" 
-                        <span className="text-neural-purple font-bold"> został zdemolowany</span>.
-                      </p>
-                    </div>
-
-                    {/* Cost Revolution */}
-                    <div className="bg-gradient-to-br from-gray-900/90 to-neural-black/90 rounded-2xl p-8 border border-matrix-green/30">
-                      <div className="flex items-center gap-4 mb-6">
-                        <div className="w-12 h-12 bg-gradient-to-br from-matrix-green to-electric-cyan rounded-full flex items-center justify-center">
-                          <i className="fas fa-chart-line text-xl text-white"></i>
-                        </div>
-                        <h5 className="text-2xl font-space font-bold text-matrix-green">KOSZT SPADŁ</h5>
-                      </div>
-                      <p className="text-lg text-silver-gray leading-relaxed">
-                        Zamiast płacić <span className="text-energy-orange font-bold">30–70 tys. zł</span> agencji 
-                        za proste MVP, można stworzyć <span className="text-matrix-green font-bold">pełnoprawną aplikację</span> 
-                        samodzielnie – za <span className="text-electric-cyan font-bold">2 000 - 4 000 zł</span>.
-                      </p>
-                    </div>
-                  </div>
-
-                  {/* Dramatic Price Comparison */}
-                  <div className="bg-gradient-to-br from-neural-black/90 to-gray-900/90 rounded-2xl p-12 border-2 border-gradient">
-                    <div className="grid md:grid-cols-3 gap-8 items-center">
-                      <div className="text-center">
-                        <div className="text-6xl font-space font-black text-energy-orange mb-4">70 000 zł</div>
-                        <div className="text-lg text-silver-gray">TRADYCYJNE IT</div>
-                      </div>
-                      
-                      <div className="flex justify-center items-center">
-                        <div className="w-16 h-16 bg-gradient-to-r from-electric-cyan via-neural-purple to-matrix-green rounded-full flex items-center justify-center shadow-2xl animate-spin-slow">
-                          <i className="fas fa-robot text-2xl text-white"></i>
-                        </div>
-                      </div>
-                      
-                      <div className="text-center">
-                        <div className="text-6xl font-space font-black text-matrix-green mb-4">4 000 zł</div>
-                        <div className="text-lg text-silver-gray">AI CODING</div>
-                      </div>
-                    </div>
-                    
-                    <div className="mt-8 text-center">
-                      <div className="bg-gradient-to-r from-matrix-green via-electric-cyan to-matrix-green p-1 rounded-2xl inline-block">
-                        <div className="bg-neural-black rounded-2xl px-8 py-4">
-                          <p className="text-3xl font-space font-black text-holo">
-                            OSZCZĘDNOŚĆ: 95%
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+            {/* Price Comparison */}
+            <div className="grid md:grid-cols-3 gap-8 items-center">
+              <div className="card-holo rounded-xl p-8 text-center">
+                <div className="text-4xl md:text-5xl font-space font-bold text-energy-orange mb-4">70 000 zł</div>
+                <div className="text-lg text-silver-gray">TRADYCYJNE IT</div>
+              </div>
+              
+              <div className="flex justify-center">
+                <div className="text-6xl font-bold text-holo">→</div>
+              </div>
+              
+              <div className="card-holo rounded-xl p-8 text-center">
+                <div className="text-4xl md:text-5xl font-space font-bold text-matrix-green mb-4">4 000 zł</div>
+                <div className="text-lg text-silver-gray">AI CODING</div>
+              </div>
+            </div>
+            
+            <div className="mt-12">
+              <div className="gradient-border inline-block">
+                <div className="bg-neural-black rounded-xl px-8 py-6">
+                  <p className="text-3xl md:text-4xl font-space font-bold text-holo">
+                    OSZCZĘDNOŚĆ: 95%
+                  </p>
                 </div>
               </div>
             </div>
@@ -520,87 +325,48 @@ export default function AntiAgency() {
         </div>
 
         {/* AI-POWERED COMPARISON SECTION */}
-        <div className="relative mb-20 overflow-hidden">
-          {/* Background Effects */}
-          <div className="absolute inset-0 -z-10">
-            <div className="absolute top-1/2 left-1/4 w-80 h-80 bg-gradient-to-br from-neural-purple/20 via-electric-cyan/20 to-transparent rounded-full blur-3xl animate-pulse"></div>
-            <div className="absolute bottom-1/4 right-1/4 w-72 h-72 bg-gradient-to-tl from-matrix-green/20 via-neural-purple/20 to-transparent rounded-full blur-3xl animate-pulse delay-1000"></div>
-          </div>
-
-          <div className="relative z-10 max-w-7xl mx-auto">
+        <div className="relative mb-20">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-16">
-              <h3 className="text-3xl md:text-4xl font-space font-bold mb-8 text-holo">
+              <h3 className="text-4xl md:text-5xl font-space font-bold mb-8 text-holo">
                 EWOLUCJA IT
               </h3>
-              <div className="flex justify-center items-center gap-6">
-                <div className="w-12 h-12 bg-gradient-to-br from-energy-orange to-neural-purple rounded-full flex items-center justify-center animate-pulse">
-                  <i className="fas fa-history text-xl text-white"></i>
-                </div>
-                <div className="h-1 w-24 bg-gradient-to-r from-energy-orange to-matrix-green rounded-full"></div>
-                <div className="w-16 h-16 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-2xl">
-                  <i className="fas fa-robot text-2xl text-white"></i>
-                </div>
-                <div className="h-1 w-24 bg-gradient-to-r from-matrix-green to-electric-cyan rounded-full"></div>
-                <div className="w-12 h-12 bg-gradient-to-br from-matrix-green to-electric-cyan rounded-full flex items-center justify-center animate-pulse delay-500">
-                  <i className="fas fa-microchip text-xl text-white"></i>
-                </div>
-              </div>
             </div>
 
             <div className="grid lg:grid-cols-2 gap-12">
               {/* Legacy IT Block */}
-              <div className="group relative">
-                <div className="absolute -inset-4 bg-gradient-to-r from-energy-orange/30 to-neural-purple/30 rounded-3xl blur-xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
-                <div className="relative bg-gradient-to-br from-gray-900/95 to-energy-orange/10 rounded-3xl p-8 border-2 border-energy-orange/50 hover:border-energy-orange/80 transition-all duration-500">
-                  
-                  <div className="flex items-center gap-4 mb-8">
-                    <div className="w-16 h-16 bg-gradient-to-br from-energy-orange to-neural-purple rounded-full flex items-center justify-center shadow-2xl">
-                      <i className="fas fa-building text-2xl text-white"></i>
-                    </div>
-                    <h4 className="text-3xl font-space font-bold text-energy-orange">LEGACY IT</h4>
-                  </div>
-                  
-                  <div className="space-y-6">
-                    {oldVsNew.map((item, index) => (
-                      <div key={index} className="bg-neural-black/50 rounded-xl p-4 border border-energy-orange/30">
-                        <div className="flex items-center gap-3 mb-2">
-                          <div className="w-6 h-6 bg-energy-orange rounded-full flex items-center justify-center">
-                            <i className="fas fa-times text-xs text-white"></i>
-                          </div>
-                          <span className="text-lg font-semibold text-energy-orange">{item.aspect}</span>
+              <div className="card-holo rounded-2xl p-8">
+                <h4 className="text-3xl font-space font-bold text-energy-orange mb-8">LEGACY IT</h4>
+                <div className="space-y-6">
+                  {oldVsNew.map((item, index) => (
+                    <div key={index} className="bg-energy-orange/10 rounded-xl p-4 border border-energy-orange/30">
+                      <div className="flex items-center gap-3 mb-2">
+                        <div className="w-6 h-6 bg-energy-orange rounded-full flex items-center justify-center">
+                          <i className="fas fa-times text-xs text-white"></i>
                         </div>
-                        <p className="text-silver-gray ml-9">{item.old}</p>
+                        <span className="text-lg font-semibold text-energy-orange">{item.aspect}</span>
                       </div>
-                    ))}
-                  </div>
+                      <p className="text-silver-gray ml-9">{item.old}</p>
+                    </div>
+                  ))}
                 </div>
               </div>
 
               {/* AI-Powered Block */}
-              <div className="group relative">
-                <div className="absolute -inset-4 bg-gradient-to-r from-electric-cyan/30 to-matrix-green/30 rounded-3xl blur-xl opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
-                <div className="relative bg-gradient-to-br from-gray-900/95 to-matrix-green/10 rounded-3xl p-8 border-2 border-matrix-green/50 hover:border-matrix-green/80 transition-all duration-500">
-                  
-                  <div className="flex items-center gap-4 mb-8">
-                    <div className="w-16 h-16 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center shadow-2xl shadow-electric-cyan/50 animate-pulse">
-                      <i className="fas fa-brain text-2xl text-white"></i>
-                    </div>
-                    <h4 className="text-3xl font-space font-bold text-matrix-green">AI CODING</h4>
-                  </div>
-                  
-                  <div className="space-y-6">
-                    {oldVsNew.map((item, index) => (
-                      <div key={index} className="bg-neural-black/50 rounded-xl p-4 border border-matrix-green/30">
-                        <div className="flex items-center gap-3 mb-2">
-                          <div className="w-6 h-6 bg-matrix-green rounded-full flex items-center justify-center">
-                            <i className="fas fa-check text-xs text-white"></i>
-                          </div>
-                          <span className="text-lg font-semibold text-matrix-green">{item.aspect}</span>
+              <div className="card-holo rounded-2xl p-8">
+                <h4 className="text-3xl font-space font-bold text-matrix-green mb-8">AI CODING</h4>
+                <div className="space-y-6">
+                  {oldVsNew.map((item, index) => (
+                    <div key={index} className="bg-matrix-green/10 rounded-xl p-4 border border-matrix-green/30">
+                      <div className="flex items-center gap-3 mb-2">
+                        <div className="w-6 h-6 bg-matrix-green rounded-full flex items-center justify-center">
+                          <i className="fas fa-check text-xs text-white"></i>
                         </div>
-                        <p className="text-silver-gray ml-9">{item.new}</p>
+                        <span className="text-lg font-semibold text-matrix-green">{item.aspect}</span>
                       </div>
-                    ))}
-                  </div>
+                      <p className="text-silver-gray ml-9">{item.new}</p>
+                    </div>
+                  ))}
                 </div>
               </div>
             </div>
@@ -608,28 +374,20 @@ export default function AntiAgency() {
         </div>
 
         {/* AI BARRIERS ELIMINATED */}
-        <div className="relative mb-20 overflow-hidden">
-          <div className="absolute inset-0 -z-10">
-            <div className="absolute top-1/3 left-1/3 w-64 h-64 bg-gradient-to-br from-electric-cyan/20 via-matrix-green/20 to-transparent rounded-full blur-2xl animate-pulse"></div>
-            <div className="absolute bottom-1/3 right-1/3 w-64 h-64 bg-gradient-to-tl from-neural-purple/20 via-electric-cyan/20 to-transparent rounded-full blur-2xl animate-pulse delay-700"></div>
-          </div>
-
-          <div className="relative z-10 max-w-7xl mx-auto text-center">
-            <h3 className="text-3xl md:text-4xl font-space font-bold mb-12 text-electric-cyan">
+        <div className="relative mb-20">
+          <div className="max-w-6xl mx-auto text-center">
+            <h3 className="text-4xl md:text-5xl font-space font-bold mb-16 text-electric-cyan">
               BARIERY PRZEŁAMANE
             </h3>
             
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {barriersBreached.map((barrier, index) => (
-                <div key={index} className="group relative">
-                  <div className="absolute -inset-2 bg-gradient-to-r from-electric-cyan/30 to-matrix-green/30 rounded-2xl blur-lg opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
-                  <div className="relative bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-2xl p-8 border border-electric-cyan/30 hover:border-electric-cyan/60 transition-all duration-300">
-                    <div className="w-16 h-16 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg">
-                      <i className={`${barrier.icon} text-2xl text-white`}></i>
-                    </div>
-                    <h4 className="text-xl font-space font-semibold mb-4 text-electric-cyan">{barrier.title}</h4>
-                    <p className="text-silver-gray leading-relaxed">{barrier.description}</p>
+                <div key={index} className="card-holo rounded-2xl p-8 text-center">
+                  <div className="w-16 h-16 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i className={`${barrier.icon} text-2xl text-white`}></i>
                   </div>
+                  <h4 className="text-xl font-space font-semibold mb-4 text-electric-cyan">{barrier.title}</h4>
+                  <p className="text-silver-gray leading-relaxed">{barrier.description}</p>
                 </div>
               ))}
             </div>
@@ -637,14 +395,10 @@ export default function AntiAgency() {
         </div>
 
         {/* AI-POWERED REALITY */}
-        <div className="relative mb-20 overflow-hidden">
-          <div className="absolute inset-0 -z-10">
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-gradient-to-r from-neural-purple/20 via-electric-cyan/20 to-matrix-green/20 rounded-full blur-3xl animate-pulse"></div>
-          </div>
-
-          <div className="relative z-10 max-w-6xl mx-auto">
+        <div className="relative mb-20">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-12">
-              <h3 className="text-3xl md:text-4xl font-space font-bold mb-8 text-neural-purple">
+              <h3 className="text-4xl md:text-5xl font-space font-bold mb-8 text-neural-purple">
                 NOWA RZECZYWISTOŚĆ AI
               </h3>
               <p className="text-xl text-silver-gray mb-8">
@@ -653,14 +407,14 @@ export default function AntiAgency() {
               </p>
             </div>
             
-            <div className="bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-3xl p-12 border-2 border-neural-purple/50">
+            <div className="card-holo rounded-2xl p-12">
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {newReality.map((reality, index) => (
-                  <div key={index} className="group flex items-center bg-neural-black/50 rounded-xl p-4 border border-neural-purple/30 hover:border-neural-purple/60 transition-all duration-300">
+                  <div key={index} className="flex items-center bg-neural-purple/10 rounded-xl p-4 border border-neural-purple/30 hover:border-neural-purple/60 transition-all duration-300">
                     <div className="w-8 h-8 bg-gradient-to-br from-neural-purple to-electric-cyan rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                       <i className="fas fa-check text-sm text-white"></i>
                     </div>
-                    <span className="text-ghost-white group-hover:text-electric-cyan transition-colors duration-300">{reality}</span>
+                    <span className="text-ghost-white hover:text-electric-cyan transition-colors duration-300">{reality}</span>
                   </div>
                 ))}
               </div>
@@ -669,43 +423,19 @@ export default function AntiAgency() {
         </div>
 
         {/* MARKET TRANSFORMATION */}
-        <div className="relative mb-20 overflow-hidden">
-          <div className="absolute inset-0 -z-10">
-            <div className="absolute top-1/4 left-1/4 w-72 h-72 bg-gradient-to-br from-matrix-green/20 via-electric-cyan/20 to-transparent rounded-full blur-2xl animate-pulse"></div>
-            <div className="absolute bottom-1/4 right-1/4 w-72 h-72 bg-gradient-to-tl from-neural-purple/20 via-matrix-green/20 to-transparent rounded-full blur-2xl animate-pulse delay-1000"></div>
-          </div>
-
-          <div className="relative z-10 max-w-7xl mx-auto">
+        <div className="relative mb-20">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-16">
-              <h3 className="text-3xl md:text-4xl font-space font-bold mb-8 text-matrix-green">
+              <h3 className="text-4xl md:text-5xl font-space font-bold mb-8 text-matrix-green">
                 WPŁYW NA RYNEK
               </h3>
-              <div className="flex justify-center items-center gap-4">
-                <div className="w-12 h-12 bg-gradient-to-br from-matrix-green to-electric-cyan rounded-full flex items-center justify-center">
-                  <i className="fas fa-chart-line text-xl text-white"></i>
-                </div>
-                <div className="h-1 w-20 bg-gradient-to-r from-matrix-green to-electric-cyan rounded-full"></div>
-                <div className="w-8 h-8 bg-electric-cyan rounded-full animate-pulse"></div>
-                <div className="h-1 w-20 bg-gradient-to-r from-electric-cyan to-matrix-green rounded-full"></div>
-                <div className="w-12 h-12 bg-gradient-to-br from-electric-cyan to-matrix-green rounded-full flex items-center justify-center">
-                  <i className="fas fa-rocket text-xl text-white"></i>
-                </div>
-              </div>
             </div>
             
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {marketImpact.map((impact, index) => (
-                <div key={index} className="group relative">
-                  <div className="absolute -inset-2 bg-gradient-to-r from-matrix-green/30 to-electric-cyan/30 rounded-2xl blur-lg opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
-                  <div className="relative bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-2xl p-8 border border-matrix-green/30 hover:border-matrix-green/60 transition-all duration-300 h-full">
-                    <div className="flex items-center gap-3 mb-6">
-                      <div className="w-10 h-10 bg-gradient-to-br from-matrix-green to-electric-cyan rounded-full flex items-center justify-center">
-                        <i className="fas fa-users text-lg text-white"></i>
-                      </div>
-                      <h4 className="text-xl font-space font-semibold text-matrix-green">Dla {impact.group}</h4>
-                    </div>
-                    <p className="text-silver-gray leading-relaxed">{impact.impact}</p>
-                  </div>
+                <div key={index} className="card-holo rounded-2xl p-8 h-full">
+                  <h4 className="text-xl font-space font-semibold text-matrix-green mb-6">Dla {impact.group}</h4>
+                  <p className="text-silver-gray leading-relaxed">{impact.impact}</p>
                 </div>
               ))}
             </div>
@@ -713,30 +443,15 @@ export default function AntiAgency() {
         </div>
 
         {/* ENTERPRISE SCENARIOS */}
-        <div className="relative mb-20 overflow-hidden">
-          <div className="absolute inset-0 -z-10">
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-gradient-to-r from-energy-orange/20 via-neural-purple/20 to-electric-cyan/20 rounded-full blur-3xl animate-pulse"></div>
-          </div>
-
-          <div className="relative z-10 max-w-6xl mx-auto">
+        <div className="relative mb-20">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-12">
-              <h3 className="text-3xl md:text-4xl font-space font-bold mb-8 text-energy-orange">
+              <h3 className="text-4xl md:text-5xl font-space font-bold mb-8 text-energy-orange">
                 KIEDY POTRZEBUJESZ EKSPERTÓW
               </h3>
-              <div className="flex justify-center items-center gap-4 mb-8">
-                <div className="w-12 h-12 bg-gradient-to-br from-energy-orange to-neural-purple rounded-full flex items-center justify-center">
-                  <i className="fas fa-building text-xl text-white"></i>
-                </div>
-                <div className="h-1 w-16 bg-gradient-to-r from-energy-orange to-neural-purple rounded-full"></div>
-                <div className="w-8 h-8 bg-neural-purple rounded-full animate-pulse"></div>
-                <div className="h-1 w-16 bg-gradient-to-r from-neural-purple to-energy-orange rounded-full"></div>
-                <div className="w-12 h-12 bg-gradient-to-br from-neural-purple to-energy-orange rounded-full flex items-center justify-center">
-                  <i className="fas fa-shield-alt text-xl text-white"></i>
-                </div>
-              </div>
             </div>
             
-            <div className="bg-gradient-to-br from-gray-900/95 to-neural-black/95 rounded-3xl p-12 border-2 border-energy-orange/50">
+            <div className="card-holo rounded-2xl p-12">
               <p className="text-xl text-silver-gray mb-12 text-center leading-relaxed">
                 Nie mówię, że agencje i software house'y są niepotrzebne. Są sytuacje, 
                 gdzie ich <span className="text-energy-orange font-semibold">doświadczenie jest niezbędne</span>:
@@ -744,7 +459,7 @@ export default function AntiAgency() {
               
               <div className="grid md:grid-cols-2 gap-6 mb-12">
                 {whenSoftwareHouseNeeded.map((need, index) => (
-                  <div key={index} className="flex items-start bg-neural-black/50 rounded-xl p-6 border border-energy-orange/30">
+                  <div key={index} className="flex items-start bg-energy-orange/10 rounded-xl p-6 border border-energy-orange/30">
                     <div className="w-8 h-8 bg-gradient-to-br from-energy-orange to-neural-purple rounded-full flex items-center justify-center mr-4 flex-shrink-0 mt-1">
                       <i className="fas fa-cog text-sm text-white"></i>
                     </div>
@@ -754,9 +469,9 @@ export default function AntiAgency() {
               </div>
               
               <div className="text-center">
-                <div className="bg-gradient-to-r from-energy-orange via-neural-purple to-electric-cyan p-1 rounded-2xl inline-block">
-                  <div className="bg-neural-black rounded-2xl px-8 py-4">
-                    <p className="text-2xl font-space font-bold text-holo">
+                <div className="gradient-border inline-block">
+                  <div className="bg-neural-black rounded-xl px-8 py-6">
+                    <p className="text-2xl md:text-3xl font-space font-bold text-holo">
                       ALE TO PRZYCHODZI PÓŹNIEJ. NIE NA POCZĄTKU.
                     </p>
                   </div>
