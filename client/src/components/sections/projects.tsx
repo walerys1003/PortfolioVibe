@@ -285,7 +285,7 @@ export default function Projects() {
     },
     {
       id: 27,
-      name: "Clara Vis Włożby",
+      name: "Clara Vis Wróżby",
       description: "Ezoteryczna aplikacja dla kobiet z rytuałami słowiańskimi i konsultacjami.",
       category: "niszowe",
       status: "MVP",
