@@ -204,7 +204,7 @@ export default function AntiAgency() {
                   
                   <div className="gradient-border inline-block">
                     <div className="bg-neural-black rounded-xl px-8 py-6">
-                      <p className="text-3xl md:text-4xl font-space font-bold text-holo">
+                      <p className="text-3xl md:text-4xl font-space font-bold text-ghost-white">
                         = WYCENA 5x WYŻSZA
                       </p>
                     </div>
