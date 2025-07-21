@@ -270,7 +270,7 @@ export default function AntiAgency() {
             <div className="mt-12">
               <div className="gradient-border inline-block">
                 <div className="bg-neural-black rounded-xl px-8 py-6">
-                  <p className="text-3xl md:text-4xl font-space font-bold text-holo">
+                  <p className="text-3xl md:text-4xl font-space font-bold text-ghost-white">
                     OSZCZĘDNOŚĆ: 95%
                   </p>
                 </div>
@@ -426,7 +426,7 @@ export default function AntiAgency() {
               <div className="text-center">
                 <div className="gradient-border inline-block">
                   <div className="bg-neural-black rounded-xl px-8 py-6">
-                    <p className="text-2xl md:text-3xl font-space font-bold text-holo">
+                    <p className="text-2xl md:text-3xl font-space font-bold text-ghost-white">
                       ALE TO PRZYCHODZI PÓŹNIEJ. NIE NA POCZĄTKU.
                     </p>
                   </div>
