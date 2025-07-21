@@ -16,95 +16,406 @@ export default function Projects() {
   ];
 
   const projects = [
+    // 🔵 REKRUTACJA I ZAKWATEROWANIE
     {
       id: 1,
-      name: "TIRJOB",
-      description: "Branżowy portal dla kierowców zawodowych",
-      category: "rekrutacja",
-      status: "MVP",
-      statusColor: "bg-electric-cyan",
-      technologies: ["Portal rekrutacyjny", "Kategorizacja C, CE"],
-      progress: 85
-    },
-    {
-      id: 2,
-      name: "MEDTALENTO", 
-      description: "Rekrutacja w ochronie zdrowia",
+      name: "Stay4Study",
+      description: "Międzynarodowa platforma najmu dla studentów w Polsce. Rezerwacje, płatności i zweryfikowane oferty dla Erasmusów.",
       category: "rekrutacja",
       status: "LIVE",
       statusColor: "bg-matrix-green",
-      technologies: ["Lekarze", "Pielęgniarki"],
+      technologies: ["Mobile App", "Web Platform", "Payments"],
       progress: 100
     },
     {
-      id: 3,
-      name: "ITJOBSTART",
-      description: "Nowoczesny portal IT",
-      category: "rekrutacja", 
-      status: "MVP",
-      statusColor: "bg-electric-cyan",
-      technologies: ["React", "Python"],
-      progress: 75
-    },
-    {
-      id: 4,
-      name: "FARMA_MED",
-      description: "Portal farmaceutyczny",
-      category: "zdrowie",
-      status: "KONCEPCJA",
-      statusColor: "bg-energy-orange",
-      technologies: ["Leki", "Suplementy"],
-      progress: 45
-    },
-    {
-      id: 5,
-      name: "O!LEK",
-      description: "Aplikacja mobilna porównywania leków",
-      category: "zdrowie",
-      status: "MVP",
-      statusColor: "bg-electric-cyan",
-      technologies: ["Mobile App", "AI Recommendations"],
-      progress: 80
-    },
-    {
-      id: 6,
-      name: "AUTOBLOGAGENT",
-      description: "Automatyczne blogowanie AI",
-      category: "ai",
+      id: 2,
+      name: "BudJob.pl",
+      description: "Aplikacja ogłoszeniowa dla branży budowlanej z ogłoszeniami lokalnymi i zagranicznymi.",
+      category: "rekrutacja",
       status: "LIVE",
       statusColor: "bg-matrix-green",
-      technologies: ["WordPress", "AI Content"],
+      technologies: ["Job Portal", "Reviews", "Local Listings"],
       progress: 95
     },
     {
-      id: 7,
-      name: "PORTAL NEURAL HUB",
-      description: "Katalog narzędzi AI",
-      category: "ai",
+      id: 3,
+      name: "HorecaWork.pl",
+      description: "Platforma dla branży gastronomiczno-hotelarskiej. Sezonowe i stałe oferty bez CV.",
+      category: "rekrutacja",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["Mobile", "Web", "Gastronomy Jobs"],
+      progress: 90
+    },
+    {
+      id: 4,
+      name: "ITJobStart / StartJobIT",
+      description: "Dwukanałowa platforma IT - dla specjalistów i juniorów z integracją AI.",
+      category: "rekrutacja",
       status: "MVP",
       statusColor: "bg-electric-cyan",
-      technologies: ["AI Tools", "Reviews"],
-      progress: 60
+      technologies: ["IT Jobs", "AI Integration", "Tech Filters"],
+      progress: 85
+    },
+    {
+      id: 5,
+      name: "MedTalento",
+      description: "Rekrutacja dla lekarzy, pielęgniarek i fizjoterapeutów z blogiem i mailingiem.",
+      category: "rekrutacja",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["Medical Jobs", "Blog", "Newsletter"],
+      progress: 100
+    },
+    {
+      id: 6,
+      name: "Rekrutacja Opiekunek AI",
+      description: "AI do rekrutacji opiekunek z chatbotami i wideoweryfikacją kandydatów.",
+      category: "rekrutacja",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["AI Chatbots", "Video Verification", "Care Jobs"],
+      progress: 75
+    },
+    {
+      id: 7,
+      name: "TirJob.pl",
+      description: "Portal dla kierowców C/CE z ofertami krajowymi i zagranicznymi oraz blogiem.",
+      category: "rekrutacja",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["Driver Jobs", "C/CE License", "International"],
+      progress: 90
     },
     {
       id: 8,
-      name: "POLSKIEPOGRZEBY",
-      description: "Portal branży funeralnej",
-      category: "niszowe",
+      name: "PracaWHotelu.pl",
+      description: "Ogłoszenia dla pracowników hoteli w Polsce i Europie z pakietami promocyjnymi.",
+      category: "rekrutacja",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["Hotel Jobs", "Europe", "Promo Packages"],
+      progress: 85
+    },
+
+    // 🟢 ZDROWIE, MEDYCYNA, WELLNESS
+    {
+      id: 9,
+      name: "O!Lek",
+      description: "Mobilna porównywarka cen leków OTC z funkcją zamienników AI i bezpośrednim zakupem.",
+      category: "zdrowie",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Mobile App", "AI Alternatives", "Price Comparison"],
+      progress: 80
+    },
+    {
+      id: 10,
+      name: "FarmaMed",
+      description: "Portal edukacyjny o lekach z sekcjami LIVE MED, TECH MED i porównywarkami.",
+      category: "zdrowie",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["Education Portal", "Drug Database", "Comparators"],
+      progress: 95
+    },
+    {
+      id: 11,
+      name: "FitLifeLab",
+      description: "Aplikacja do planowania diety, treningu i suplementacji z testami diagnostycznymi.",
+      category: "zdrowie",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Health App", "Diet Plans", "Diagnostics"],
+      progress: 70
+    },
+    {
+      id: 12,
+      name: "Mind&Body Compass",
+      description: "Platforma terapeutyczno-rozwojowa z warsztatami, mentoringiem i ćwiczeniami.",
+      category: "zdrowie",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Therapy Platform", "Workshops", "Mental Health"],
+      progress: 65
+    },
+    {
+      id: 13,
+      name: "LaMassage",
+      description: "Aplikacja do zamawiania masażystów z opcjami wellness i egzotycznymi masażami.",
+      category: "zdrowie",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Mobile Platform", "Wellness", "Booking System"],
+      progress: 60
+    },
+    {
+      id: 14,
+      name: "Fundacja SeniorCare24",
+      description: "Platforma wsparcia seniorów z usługami opiekuńczymi, transportem i teleopieką.",
+      category: "zdrowie",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["Senior Care", "Transport", "Telehealth"],
+      progress: 90
+    },
+    {
+      id: 15,
+      name: "Aesthetic Insights",
+      description: "Portale o medycynie estetycznej z rankingami zabiegów i katalogami klinik.",
+      category: "zdrowie",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["Aesthetic Medicine", "Clinic Catalog", "Reviews"],
+      progress: 85
+    },
+    {
+      id: 16,
+      name: "ZnaneLeki.com",
+      description: "Baza leków z opisami, opiniami i integracją z porównywarką aptek.",
+      category: "zdrowie",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["Drug Database", "Pharmacy Integration", "Reviews"],
+      progress: 95
+    },
+    {
+      id: 17,
+      name: "ZnaneKosmetyki.pl",
+      description: "Portal kosmetyczny z rankingami, recenzjami INCI i współpracą z influencerami.",
+      category: "zdrowie",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["Cosmetics Portal", "INCI Database", "Influencer"],
+      progress: 90
+    },
+
+    // 🟠 BIZNES, AI, AUTOMATYZACJA
+    {
+      id: 18,
+      name: "AutoBlogAgent V2",
+      description: "Platforma automatycznego generowania artykułów z GPT-4, CRON i REST API.",
+      category: "ai",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["GPT-4", "CRON", "REST API", "Auto Publishing"],
+      progress: 100
+    },
+    {
+      id: 19,
+      name: "Asystent Freelancera",
+      description: "Aplikacja do zarządzania zadaniami z integracją Google Calendar i Fakturownią.",
+      category: "ai",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Task Management", "Google Calendar", "Invoicing"],
+      progress: 80
+    },
+    {
+      id: 20,
+      name: "Ezohub",
+      description: "Marketplace ezoteryczny z czatem wideo, płatnościami i profilem eksperta.",
+      category: "ai",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Video Chat", "Payments", "Expert Profiles"],
+      progress: 75
+    },
+    {
+      id: 21,
+      name: "NeuralHub",
+      description: "Portal z katalogiem narzędzi AI, recenzjami i monetyzacją przez afiliacje.",
+      category: "ai",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["AI Tools Catalog", "Reviews", "Affiliate"],
+      progress: 95
+    },
+    {
+      id: 22,
+      name: "Wirtualny Asystent",
+      description: "Platforma oferująca zdalnych asystentów ludzi i AI z panelem B2B.",
+      category: "ai",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Virtual Assistants", "B2B Panel", "CRM Integration"],
+      progress: 70
+    },
+    {
+      id: 23,
+      name: "ErosForge",
+      description: "Platforma z AI influencerami 18+ z płatnymi galeriami, czatami i NFT.",
+      category: "ai",
       status: "KONCEPCJA",
       statusColor: "bg-energy-orange",
-      technologies: ["Wyszukiwarka", "Poradniki"],
+      technologies: ["AI Influencers", "NFT", "Adult Content"],
       progress: 40
     },
     {
-      id: 9,
-      name: "STRAŻNICY PAMIĘCI",
-      description: "Opieka nad grobami",
+      id: 24,
+      name: "SkayRefund",
+      description: "Platforma odzyskiwania odszkodowań lotniczych model 'no win, no fee'.",
+      category: "ai",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Flight Compensation", "API Integration", "Legal"],
+      progress: 65
+    },
+    {
+      id: 25,
+      name: "Platforma Crowdfundingowa",
+      description: "Aplikacja kampanii społecznych z Stripe, newsletterami i panelami użytkowników.",
+      category: "ai",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Crowdfunding", "Stripe", "Newsletter"],
+      progress: 60
+    },
+
+    // 🟣 USŁUGI SPECJALNE
+    {
+      id: 26,
+      name: "Fiesta Drink Bar",
+      description: "Mobilna platforma usług barmańskich na wesela z rezerwacjami i wyceną.",
       category: "niszowe",
       status: "MVP",
       statusColor: "bg-electric-cyan",
-      technologies: ["Mobile App", "Abonament"],
+      technologies: ["Event Services", "Booking", "Bartender Profiles"],
       progress: 70
+    },
+    {
+      id: 27,
+      name: "Clara Vis Włożby",
+      description: "Ezoteryczna aplikacja dla kobiet z rytuałami słowiańskimi i konsultacjami.",
+      category: "niszowe",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Esoteric Services", "Video Chat", "Ritual Products"],
+      progress: 65
+    },
+    {
+      id: 28,
+      name: "Strażnicy Pamięci",
+      description: "Aplikacja czyszczenia grobów z potwierdzeniem zdjęciowym i franczyzą.",
+      category: "niszowe",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["Photo Confirmation", "Subscription", "Franchise"],
+      progress: 85
+    },
+    {
+      id: 29,
+      name: "Bukiet Express",
+      description: "Ekspresowe zamawianie kwiatów z dostawą lokalną i współpracą z kwiaciarniami.",
+      category: "niszowe",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Flower Delivery", "Local Partnership", "Express"],
+      progress: 75
+    },
+
+    // 🟡 EDUKACJA I ROZWÓJ
+    {
+      id: 30,
+      name: "Via Nova",
+      description: "Platforma psychologiczna z konsultacjami, warsztatami i e-bookami.",
+      category: "edukacja",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["Psychology Platform", "Consultations", "E-books"],
+      progress: 90
+    },
+    {
+      id: 31,
+      name: "TrenujLepiej.pl",
+      description: "Platforma sportowa z bazą ćwiczeń, webinarami i indywidualnym prowadzeniem.",
+      category: "edukacja",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Sports Education", "Exercise Database", "Webinars"],
+      progress: 80
+    },
+    {
+      id: 32,
+      name: "MiejscaMarzeń.pl",
+      description: "Platforma podróży duchowych i retreatów z przewodnikami i blogami.",
+      category: "edukacja",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Spiritual Travel", "Retreats", "Travel Guides"],
+      progress: 70
+    },
+    {
+      id: 33,
+      name: "MagicPagesAI.com",
+      description: "Generator książek terapeutycznych przez AI z wydrukiem i PDF.",
+      category: "edukacja",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["AI Generated Books", "PDF Export", "Print"],
+      progress: 95
+    },
+    {
+      id: 34,
+      name: "Mecenasik",
+      description: "Edukacyjna aplikacja o prawie z quizami i scenariuszami 'co zrobić, gdy'.",
+      category: "edukacja",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Legal Education", "Quizzes", "Scenarios"],
+      progress: 75
+    },
+
+    // ⚪ LIFESTYLE, HOBBY, SPOŁECZNOŚĆ
+    {
+      id: 35,
+      name: "HomosOnly.pl",
+      description: "Portal społecznościowy LGBTQ+ z forum, blogiem i kontami premium.",
+      category: "lifestyle",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["LGBTQ+ Community", "Forum", "Premium Accounts"],
+      progress: 90
+    },
+    {
+      id: 36,
+      name: "Inwestoria",
+      description: "Platforma dla inwestorów z katalogiem startupów, analizami i newsletterem.",
+      category: "lifestyle",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Investment Platform", "Startup Catalog", "Analytics"],
+      progress: 70
+    },
+    {
+      id: 37,
+      name: "Artnascianie.pl",
+      description: "Galeria obrazów AI na płótnie z e-commerce i strategią Instagramową.",
+      category: "lifestyle",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["AI Art", "E-commerce", "Instagram Strategy"],
+      progress: 85
+    },
+    {
+      id: 38,
+      name: "AmorX",
+      description: "Eksperymentalna aplikacja randkowa z AI influencerami i mikropłatnościami.",
+      category: "lifestyle",
+      status: "KONCEPCJA",
+      statusColor: "bg-energy-orange",
+      technologies: ["Dating App", "AI Influencers", "Microtransactions"],
+      progress: 35
+    },
+    {
+      id: 39,
+      name: "KulinarnaPolska.pl",
+      description: "Portal z przepisami, testami sprzętu i współpracą z influencerami kulinarnymi.",
+      category: "lifestyle",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["Recipe Portal", "Equipment Reviews", "Food Influencers"],
+      progress: 80
     }
   ];
 
@@ -187,15 +498,15 @@ export default function Projects() {
         {/* Stats */}
         <div className="grid md:grid-cols-4 gap-8 mt-16">
           <div className="text-center">
-            <div className="text-3xl font-space font-bold text-electric-cyan mb-2">40+</div>
+            <div className="text-3xl font-space font-bold text-electric-cyan mb-2">39</div>
             <div className="text-sm text-silver-gray">Projektów</div>
           </div>
           <div className="text-center">
-            <div className="text-3xl font-space font-bold text-neural-purple mb-2">8</div>
+            <div className="text-3xl font-space font-bold text-neural-purple mb-2">6</div>
             <div className="text-sm text-silver-gray">Kategorii</div>
           </div>
           <div className="text-center">
-            <div className="text-3xl font-space font-bold text-matrix-green mb-2">25+</div>
+            <div className="text-3xl font-space font-bold text-matrix-green mb-2">17</div>
             <div className="text-sm text-silver-gray">Live Projects</div>
           </div>
           <div className="text-center">

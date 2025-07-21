@@ -1,0 +1,90 @@
+________________________________________
+🔵 REKRUTACJA I ZAKWATEROWANIE – Aplikacje Mobilne / Webowe
+1.	Stay4Study / Agencja Najmu Studencka
+Międzynarodowa aplikacja i platforma webowa dla studentów szukających mieszkań w Polsce. Umożliwia rezerwacje online, płatności i dostęp do zweryfikowanych ofert dla Erasmusów.
+2.	BudJob.pl
+Aplikacja ogłoszeniowa dla branży budowlanej z ogłoszeniami lokalnymi i wyjazdowymi. Umożliwia szybkie publikowanie ofert, ocenę fachowców i filtrowanie wg zawodu.
+3.	HorecaWork.pl
+Mobilna i webowa platforma dla pracowników branży gastronomiczno-hotelarskiej. Oferuje sezonowe i stałe oferty pracy z możliwością aplikowania bez CV.
+4.	ITJobStart / StartJobIT
+Aplikacje dla branży IT – jedna zorientowana na specjalistów, druga na juniorów i stażystów. Zawierają integrację z AI oraz filtrowanie po technologiach.
+5.	MedTalento
+Specjalistyczna platforma rekrutacyjna dla lekarzy, pielęgniarek i fizjoterapeutów. Integruje ogłoszenia z blogiem, mailingiem i promocją zagraniczną.
+6.	Rekrutacja Opiekunek AI
+Nowoczesna aplikacja AI do rekrutacji opiekunek osób starszych. Wykorzystuje chatboty i wideoweryfikację kandydatów.
+7.	TirJob.pl
+Branżowa aplikacja ogłoszeniowa dla kierowców zawodowych (C/CE). Oferuje oferty krajowe i zagraniczne, blog i grupy społecznościowe.
+8.	PracaWHotelu.pl
+Aplikacja ogłoszeniowa dla pracowników hoteli w Polsce i Europie. Oferuje pakiety ogłoszeniowe i promocję dla sieci hotelowych.
+________________________________________
+🟢 ZDROWIE, MEDYCYNA, WELLNESS – Aplikacje Mobilne / Webowe
+1.	O!Lek – aplikacja mobilna
+Mobilna porównywarka cen leków OTC i suplementów z funkcją zamienników AI. Umożliwia bezpośredni zakup i edukację użytkownika.
+2.	FarmaMed (z podserwisami)
+Portal edukacyjny o lekach, suplementach i nowościach farmaceutycznych. Zawiera sekcje tematyczne (LIVE MED, TECH MED) oraz porównywarki.
+3.	FitLifeLab
+Aplikacja zdrowotna do planowania diety, treningu i suplementacji. Zawiera również testy diagnostyczne i kursy.
+4.	Mind&Body Compass
+Mobilna aplikacja i platforma terapeutyczno-rozwojowa. Oferuje warsztaty, mentoring i codzienne ćwiczenia emocjonalne.
+5.	LaMassage – platforma mobilna
+Aplikacja do zamawiania masażystów z opcjami wellness. Obsługuje klasyczne, relaksacyjne i egzotyczne masaże (Lomi Lomi, Nuru).
+6.	Fundacja SeniorCare24
+Webowa platforma fundacyjna wspierająca seniorów i ich bliskich. Oferuje usługi opiekuńcze, transport, teleopiekę i edukację.
+7.	Aesthetic Insights
+Zestaw portali o medycynie estetycznej, chirurgii plastycznej i dermatologii. Zawierają rankingi zabiegów, katalogi klinik i recenzje.
+8.	ZnaneLeki.com
+Baza leków z opisami, opiniami i integracją z porównywarką aptek. Dodatkowo – blog edukacyjny i katalog producentów.
+9.	ZnaneKosmetyki.pl
+Serwis bliźniaczy do Znanych Leków, ale dotyczący kosmetyków. Zawiera rankingi, recenzje, INCI oraz współpracę z influencerami.
+________________________________________
+🟠 BIZNES, AI, AUTOMATYZACJA – Aplikacje Mobilne / Webowe
+1.	AutoBlogAgent V2
+Platforma do automatycznego generowania i publikacji artykułów. Wykorzystuje GPT-4, CRON i REST API.
+2.	Asystent Freelancera
+Webowa aplikacja dla freelancerów do zarządzania zadaniami, fakturami i terminami. Integruje się z Google Calendar i Fakturownią.
+3.	Ezohub
+Marketplace ezoteryczny (web + mobilny) z czatem wideo, płatnościami i profilem eksperta. Obsługuje wróżby, rytuały, bioenergoterapię.
+4.	NeuralHub
+Portal z katalogiem narzędzi AI, recenzjami i poradnikami. Możliwość monetyzacji przez afiliacje i reklamy.
+5.	Wirtualny Asystent
+Webowa platforma oferująca zdalnych asystentów ludzi i AI. Zawiera panel B2B, onboarding botów i integrację z CRM.
+6.	ErosForge
+Innowacyjna platforma z AI influencerami 18+ – w wersji mobilnej i webowej. Zawiera płatne galerie, czaty i NFT.
+7.	SkayRefund (Odwołane Loty)
+Platforma odzyskiwania odszkodowań lotniczych z formularzem i integracją API. Model „no win, no fee”.
+8.	Platforma Crowdfundingowa
+Aplikacja do zakładania kampanii społecznych i edukacyjnych. Obsługuje Stripe, newslettery i panele użytkowników.
+________________________________________
+🟣 USŁUGI SPECJALNE – Aplikacje Mobilne / Webowe
+1.	Fiesta Drink Bar – aplikacja mobilna
+Mobilna platforma z usługami barmańskimi na wesela i eventy. Obsługuje rezerwacje, wycenę i profile barmanów.
+2.	Clara Vis Włożby – app + web
+Ezoteryczna aplikacja dla kobiet z rytuałami słowiańskimi i usługami duchowymi. Obsługuje czaty, konsultacje i zakupy produktów rytualnych.
+3.	Strażnicy Pamięci – aplikacja mobilna + web
+Aplikacja do zamawiania czyszczenia grobów z potwierdzeniem zdjęciowym. Oferuje abonament, pakiety okolicznościowe i opcję franczyzy.
+4.	Bukiet Express – aplikacja mobilna
+Aplikacja do ekspresowego zamawiania kwiatów i wieńców z dostawą lokalną. Obsługuje płatności online i współpracę z kwiaciarniami.
+________________________________________
+🟡 EDUKACJA I ROZWÓJ – Aplikacje Mobilne / Webowe
+1.	  Via Nova
+Platforma psychologiczna z konsultacjami, warsztatami i e-bookami. Prowadzi działania pomocowe i edukacyjne online.
+2.	TrenujLepiej.pl
+Aplikacja edukacyjno-sportowa z bazą ćwiczeń i planów rozwojowych. Zawiera webinary, podcasty i indywidualne prowadzenie.
+3.	MiejscaMarzeń.pl
+Platforma podróży duchowych i inspirujących retreatów. Zawiera przewodniki, blogi i współpracę z organizatorami warsztatów.
+4.	MagicPagesAI.com – Książki personalizowane
+Webowa aplikacja do generowania książek terapeutycznych i edukacyjnych przez AI. Umożliwia wydruk lub pobranie w PDF.
+5.	Mecenasik – app + www
+Edukacyjna aplikacja o prawie z quizami i scenariuszami „co zrobić, gdy…”. Idealna dla młodzieży i dorosłych.
+________________________________________
+⚪ LIFESTYLE, HOBBY, SPOŁECZNOŚĆ – Aplikacje Mobilne / Webowe
+1.	HomosOnly.pl
+Portal społecznościowy LGBTQ+ z forum, blogiem i możliwością kont premium. Integracja z social mediami.
+2.	Inwestoria
+Webowa platforma dla inwestorów z katalogiem startupów i analizami. Prowadzi newsletter i społeczność inwestorską.
+3.	Artnascianie.pl
+Galeria obrazów na płótnie generowanych przez AI. E-commerce z personalizacją i strategią Instagramową.
+4.	AmorX
+Eksperymentalna aplikacja randkowo-erotyczna z AI influencerami. Model subskrypcyjny z mikropłatnościami.
+5.	KulinarnaPolska.pl
+Portal z przepisami, testami sprzętu i recenzjami restauracji. Możliwość promocji marek spożywczych i współpracy z influencerami.
