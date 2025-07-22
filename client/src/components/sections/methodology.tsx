@@ -325,7 +325,7 @@ export default function Methodology() {
           </div>
 
           {/* Bottom accent line */}
-          <div className="mt-16 flex justify-center">
+          <div className="mt-8 flex justify-center">
             <div className="h-1 w-64 bg-gradient-to-r from-transparent via-electric-cyan to-transparent rounded-full"></div>
           </div>
         </div>
