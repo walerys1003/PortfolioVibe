@@ -3,12 +3,12 @@ export default function AntiAgency() {
     {
       aspect: "Koszt MVP",
       old: "40 000 zł za MVP z trzema ekranami i formularzem",
-      new: "2-4 tys. zł za pełnoprawną aplikację"
+      new: "2–4 tys. zł za pełnoprawną aplikację"
     },
     {
       aspect: "Czas realizacji", 
-      old: "3-6 miesięcy \"kodowania\" z ciągłymi opóźnieniami",
-      new: "7-14 dni od pomysłu do działającego produktu"
+      old: "3–6 miesięcy \"kodowania\" z ciągłymi opóźnieniami",
+      new: "7–14 dni od pomysłu do działającego produktu"
     },
     {
       aspect: "Zespół",
@@ -244,7 +244,7 @@ export default function AntiAgency() {
                   <p className="text-lg text-silver-gray leading-relaxed">
                     Zamiast płacić <span className="text-energy-orange font-semibold">30–70 tys. zł</span> agencji 
                     za proste MVP, można stworzyć <span className="text-matrix-green font-semibold">pełnoprawną aplikację</span> 
-                    samodzielnie – za <span className="text-electric-cyan font-semibold">2 000 - 4 000 zł</span>.
+                    samodzielnie – za <span className="text-electric-cyan font-semibold">2 000–4 000 zł</span>.
                   </p>
                 </div>
               </div>
