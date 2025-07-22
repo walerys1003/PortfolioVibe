@@ -430,7 +430,7 @@ export default function Projects() {
           <h2 className="text-6xl md:text-7xl font-space font-black mb-8 text-holo">
             Projekty
           </h2>
-          <p className="text-xl text-silver-gray">40+ projektów stworzonych z wykorzystaniem AI i VIBE Coding</p>
+          <p className="text-xl text-silver-gray">40+ koncepcji projektów z wykorzystaniem AI i VIBE Coding</p>
         </div>
         
         {/* Category Filters */}
