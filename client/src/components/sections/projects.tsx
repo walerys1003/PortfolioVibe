@@ -427,7 +427,7 @@ export default function Projects() {
     <section id="projects" className="py-20">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-responsive-5xl font-space font-bold mb-6 text-gradient">
+          <h2 className="text-6xl md:text-7xl font-space font-black mb-8 text-holo">
             Projekty
           </h2>
           <p className="text-xl text-silver-gray">40+ projektów stworzonych z wykorzystaniem AI i VIBE Coding</p>
