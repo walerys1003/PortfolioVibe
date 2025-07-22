@@ -225,7 +225,7 @@ export default function Methodology() {
         </div>
 
         {/* VIBE Coding Philosophy - Spectacular Version */}
-        <div className="mb-16 relative">
+        <div className="relative">
           {/* Epic Heading */}
           <div className="text-center mb-12 relative">
             <div className="absolute inset-0 flex items-center justify-center opacity-10">
