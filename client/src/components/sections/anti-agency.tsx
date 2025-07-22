@@ -141,8 +141,7 @@ export default function AntiAgency() {
                 <div className="card-holo rounded-2xl p-12 mb-8">
                   <p className="text-xl md:text-2xl text-ghost-white leading-relaxed mb-8">
                     Od lat słyszymy, że <span className="text-energy-orange font-semibold">stworzenie aplikacji to skomplikowany proces</span>, 
-                    który wymaga <span className="text-neural-purple font-semibold">sztabu ludzi, kilkudziesięciu tysięcy złotych</span> 
-                    i cierpliwości godnej mnicha.
+                    który wymaga <span className="text-neural-purple font-semibold">sztabu ludzi, kilkudziesięciu tysięcy złotych</span> i cierpliwości godnej mnicha.
                   </p>
                   
                   <div className="bg-energy-orange/10 rounded-xl p-6 border border-energy-orange/30">
