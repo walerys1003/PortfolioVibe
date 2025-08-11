@@ -34,9 +34,7 @@ export default function Hero() {
               <p className="text-3xl lg:text-4xl mb-6 text-neural-purple font-medium">
                 AI Project Creator & VIBE Coding Specialist
               </p>
-              <p className="text-2xl lg:text-3xl mb-8 text-silver-gray max-w-4xl mx-auto">
-                "Tworzę startupy, portale i MVP – dzięki AI i VIBE Coding"
-              </p>
+              <p className="text-2xl lg:text-3xl mb-8 text-silver-gray max-w-4xl mx-auto">"Tworzę startupy, portale i MMP – dzięki AI i VIBE Coding"</p>
               <p className="text-xl lg:text-2xl mb-12 text-ghost-white max-w-3xl mx-auto">Pomysły? Mam ich wiele. Czas je wdrażać. Zróbmy to razem.</p>
             </div>
           </div>
