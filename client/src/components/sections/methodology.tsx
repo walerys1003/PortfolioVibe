@@ -110,12 +110,60 @@ export default function Methodology() {
                   </div>
                 </div>
 
-                {/* CodeWP */}
+                {/* Cursor */}
                 <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-neural-purple/20 hover:border-neural-purple/60 transition-all duration-500 hover:transform hover:scale-105">
                   <div className="absolute inset-0 bg-gradient-to-br from-neural-purple/10 via-transparent to-neural-purple/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                   <div className="relative p-6">
                     <div className="flex items-center mb-4">
                       <div className="w-12 h-12 bg-gradient-to-br from-neural-purple to-neural-purple/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fas fa-edit text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">Cursor</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      Nowoczesny edytor kodu oparty o AI (Claude, GPT-4o), zoptymalizowany pod inteligentne autouzupełnianie, generowanie i refaktoryzację całych plików. Pozwala pisać, debugować i rozwijać projekty w trybie rozmowy z AI.
+                    </p>
+                  </div>
+                </div>
+
+                {/* Amazon CodeWhisperer */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-energy-orange/20 hover:border-energy-orange/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-energy-orange/10 via-transparent to-energy-orange/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-energy-orange to-energy-orange/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fab fa-aws text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">Amazon CodeWhisperer</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      Asystent AI stworzony przez AWS, wspierający programistów w językach takich jak Python, JavaScript, Java czy C#. Silnie integruje się z AWS, automatycznie podpowiadając fragmenty kodu zgodne z najlepszymi praktykami chmurowymi.
+                    </p>
+                  </div>
+                </div>
+
+                {/* Codeium */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-matrix-green/20 hover:border-matrix-green/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-matrix-green/10 via-transparent to-matrix-green/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-matrix-green to-matrix-green/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fas fa-code text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">Codeium</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      Darmowy AI-copilot działający w ponad 70 językach programowania i kilkunastu IDE. Oferuje autouzupełnianie, generowanie kodu z promptów i szybkie wyszukiwanie w kodzie (AI-powered search).
+                    </p>
+                  </div>
+                </div>
+
+                {/* CodeWP */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-electric-cyan/20 hover:border-electric-cyan/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-electric-cyan/10 via-transparent to-electric-cyan/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-electric-cyan to-electric-cyan/70 rounded-xl flex items-center justify-center mr-3">
                         <i className="fab fa-wordpress text-lg text-white"></i>
                       </div>
                       <h5 className="text-xl font-space font-bold text-white">CodeWP</h5>
