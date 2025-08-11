@@ -58,7 +58,7 @@ export default function About() {
                 <div className="text-sm text-silver-gray">Koncepcji projektów</div>
               </div>
               <div className="card-holo rounded-xl p-6 text-center">
-                <div className="text-3xl font-bold text-neural-purple mb-2">2-4k PLN</div>
+                <div className="text-3xl font-bold text-neural-purple mb-2">3-6k PLN</div>
                 <div className="text-sm text-silver-gray">Średni koszt MVP</div>
               </div>
               <div className="card-holo rounded-xl p-6 text-center">
