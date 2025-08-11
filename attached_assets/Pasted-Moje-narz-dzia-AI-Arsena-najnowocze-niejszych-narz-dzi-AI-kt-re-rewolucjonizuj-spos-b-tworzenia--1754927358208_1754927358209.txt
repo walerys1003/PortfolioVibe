@@ -1,0 +1,69 @@
+Moje narzędzia AI
+Arsenał najnowocześniejszych narzędzi AI, które rewolucjonizują sposób tworzenia aplikacji:
+
+AI-asystenci i wsparcie kodowania
+Replit Ghostwriter
+Zaawansowany asystent AI do prowadzenia rozmowy z AI podczas pisania i refaktoryzacji kodu. Automatycznie proponuje fragmenty kodu, poprawki i uzupełnienia w czasie rzeczywistym.
+
+GitHub Copilot
+AI oparty na modelu OpenAI, który autouzupełnia kod w edytorach, takich jak VS Code. Podpowiada funkcje, całe bloki kodu, a nawet testy na podstawie kontekstu i komentarzy.
+
+CodeWP
+Skierowany do WordPress — AI generuje PHP, JavaScript i inne fragmenty kodu dedykowane do wtyczek i motywów. Ułatwia programowanie w ekosystemie WP nawet początkującym.
+
+Generowanie aplikacji, UI i backendu przez "prompt"
+Bolt.new
+Kreator aplikacji przez prompty — zaawansowana platforma budująca pełnoprawne aplikacje front-end i back-end wyłącznie za pomocą promptów słownych.
+
+Lovable.dev
+Umożliwia tworzenie całych aplikacji mobilnych i webowych poprzez naturalną konwersację z AI, która prowadzi użytkownika krok po kroku.
+
+Manus.ai
+Tworzy całe projekty bezpośrednio w repozytoriach GitHub na podstawie promptów; od generowania struktury po gotowe funkcje.
+
+MGX.dev
+Ekspresowe generowanie UI — platforma pozwalająca błyskawicznie generować aplikacje i interfejsy użytkownika przez prompty, bez pisania kodu ręcznie.
+
+Same.new
+Tworzy pełne aplikacje przez prompty, wykorzystując tzw. Agenticmax — AI, które oferuje gotowy edytor, backend i integrację z bazami danych.
+
+TeleportHQ
+Narzędzie do wizualnego tworzenia interfejsów (drag-and-drop), które generuje kod React, Vue czy HTML/CSS automatycznie.
+
+Uizard
+Transformuje zrzuty ekranu lub szkice w interaktywny prototyp webowy lub mobilny. Ułatwia przejście od designu do działającego UI w kilka chwil.
+
+Automatyzacja testów i dokumentacji
+Tabnine
+AI wspierający autouzupełnianie kodu w wielu językach i edytorach, a także proponujący testy i poprawki. Działa lokalnie i w chmurze.
+
+Kite
+Asystent AI dla programistów, oferujący autouzupełnianie i dokumentację dla popularnych języków (Python, JavaScript). Pomaga przyspieszyć development i zrozumienie API.
+
+Codiga
+AI do analizy jakości kodu, wykrywania antywzorców i generowania testów. Zapewnia sugestie stylu, refaktoryzację i integrację do CI.
+
+Sztuczna inteligencja wspomagająca prototypowanie i UX
+Figma + Pluginy AI (np. Anima, FigGPT)
+Figma wzbogacona pluginami AI, które przekształcają prototypy w kod (HTML/CSS/React) lub generują projekt UI na podstawie promptów.
+
+Sketch2Code (Microsoft)
+Zamienia ręczne szkice UI w prawdziwy kod HTML dzięki AI. Idealne jako pomost między projektem papierowym a frontendem.
+
+Innowacyjne i niszowe narzędzia
+JumpStart AI (np. przez AWS)
+Wstępnie generuje szkielet aplikacji i konfigurację DevOps na podstawie opisu projektu. Pomaga szybko zacząć prace nad MVP lub MLP.
+
+AutoGen / Agentic coding frameworks (np. LangChain agents)
+Wykorzystuje agentów AI do automatyzacji całych etapów developmentu — od przygotowania struktury, przez testy, aż po wdrożenie. Przełomowe w tworzeniu autonomicznych środowisk kodowania.
+
+Microsoft Power Apps z AI Builder
+Pozwala tworzyć aplikacje biznesowe z pomocą AI, bez potrzeby kodowania. AI Builder dodaje automatyczne wykrywanie wzorców i generowanie logiki.
+
+Podsumowanie i tabela
+Kategoria	Przykłady narzędzi
+Asystenci do pisania kodu	Replit Ghostwriter, GitHub Copilot, CodeWP, Tabnine, Kite, Codiga
+Generowanie aplikacji/UI	Bolt.new, Lovable.dev, Manus.ai, MGX.dev, Same.new, TeleportHQ, Uizard
+Prototypowanie / UX → kod	Figma + AI, Sketch2Code
+Testy / dokumentacja	Tabnine, Codiga
+Autonomia / pełna automatyzacja	AutoGen, JumpStart AI, Microsoft Power Apps z AI Builder

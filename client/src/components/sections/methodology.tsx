@@ -70,153 +70,243 @@ export default function Methodology() {
             </p>
           </div>
 
-          {/* Enhanced Tool Cards */}
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {/* Bolt.new */}
-            <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-electric-cyan/20 hover:border-electric-cyan/60 transition-all duration-500 hover:transform hover:scale-105 hover:rotate-1">
-              <div className="absolute inset-0 bg-gradient-to-br from-electric-cyan/10 via-transparent to-electric-cyan/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              <div className="relative p-8">
-                <div className="flex items-center mb-6">
-                  <div className="w-16 h-16 bg-gradient-to-br from-electric-cyan to-electric-cyan/70 rounded-xl flex items-center justify-center mr-4 group-hover:animate-bounce">
-                    <i className="fas fa-bolt text-2xl text-white"></i>
-                  </div>
-                  <div>
-                    <h4 className="text-2xl font-space font-bold text-white mb-1">Bolt.new</h4>
-                    <div className="h-0.5 w-12 bg-gradient-to-r from-electric-cyan to-transparent rounded-full"></div>
+          {/* AI Tools Categories */}
+          <div className="space-y-16">
+            {/* AI-asystenci i wsparcie kodowania */}
+            <div>
+              <h4 className="text-3xl font-space font-bold text-electric-cyan mb-8 text-center">
+                AI-asystenci i wsparcie kodowania
+              </h4>
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {/* Replit Ghostwriter */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-matrix-green/20 hover:border-matrix-green/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-matrix-green/10 via-transparent to-matrix-green/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-matrix-green to-matrix-green/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fas fa-ghost text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">Replit Ghostwriter</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      Zaawansowany asystent AI do prowadzenia rozmowy z AI podczas pisania i refaktoryzacji kodu. Automatycznie proponuje fragmenty kodu, poprawki i uzupełnienia w czasie rzeczywistym.
+                    </p>
                   </div>
                 </div>
-                <p className="text-electric-cyan font-semibold mb-3 text-lg">Kreator aplikacji przez prompty</p>
-                <p className="text-silver-gray leading-relaxed">
-                  Zaawansowana platforma budująca pełnoprawne aplikacje front-end i back-end wyłącznie za pomocą promptów słownych.
-                </p>
-                <div className="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-all duration-300">
-                  <div className="w-8 h-8 bg-electric-cyan/20 rounded-full flex items-center justify-center">
-                    <i className="fas fa-arrow-right text-electric-cyan text-sm"></i>
+
+                {/* GitHub Copilot */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-electric-cyan/20 hover:border-electric-cyan/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-electric-cyan/10 via-transparent to-electric-cyan/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-electric-cyan to-electric-cyan/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fab fa-github text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">GitHub Copilot</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      AI oparty na modelu OpenAI, który autouzupełnia kod w edytorach, takich jak VS Code. Podpowiada funkcje, całe bloki kodu, a nawet testy na podstawie kontekstu i komentarzy.
+                    </p>
+                  </div>
+                </div>
+
+                {/* CodeWP */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-neural-purple/20 hover:border-neural-purple/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-neural-purple/10 via-transparent to-neural-purple/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-neural-purple to-neural-purple/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fab fa-wordpress text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">CodeWP</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      Skierowany do WordPress — AI generuje PHP, JavaScript i inne fragmenty kodu dedykowane do wtyczek i motywów. Ułatwia programowanie w ekosystemie WP nawet początkującym.
+                    </p>
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Lovable.dev */}
-            <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-neural-purple/20 hover:border-neural-purple/60 transition-all duration-500 hover:transform hover:scale-105 hover:rotate-1">
-              <div className="absolute inset-0 bg-gradient-to-br from-neural-purple/10 via-transparent to-neural-purple/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              <div className="relative p-8">
-                <div className="flex items-center mb-6">
-                  <div className="w-16 h-16 bg-gradient-to-br from-neural-purple to-neural-purple/70 rounded-xl flex items-center justify-center mr-4 group-hover:animate-bounce">
-                    <i className="fas fa-heart text-2xl text-white"></i>
-                  </div>
-                  <div>
-                    <h4 className="text-2xl font-space font-bold text-white mb-1">Lovable.dev</h4>
-                    <div className="h-0.5 w-12 bg-gradient-to-r from-neural-purple to-transparent rounded-full"></div>
+            {/* Generowanie aplikacji, UI i backendu przez "prompt" */}
+            <div>
+              <h4 className="text-3xl font-space font-bold text-neural-purple mb-8 text-center">
+                Generowanie aplikacji, UI i backendu przez "prompt"
+              </h4>
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {/* Bolt.new */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-electric-cyan/20 hover:border-electric-cyan/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-electric-cyan/10 via-transparent to-electric-cyan/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-electric-cyan to-electric-cyan/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fas fa-bolt text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">Bolt.new</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      Kreator aplikacji przez prompty — zaawansowana platforma budująca pełnoprawne aplikacje front-end i back-end wyłącznie za pomocą promptów słownych.
+                    </p>
                   </div>
                 </div>
-                <p className="text-neural-purple font-semibold mb-3 text-lg">Aplikacje przez konwersację z AI</p>
-                <p className="text-silver-gray leading-relaxed">
-                  Platforma umożliwiająca tworzenie całych aplikacji mobilnych i webowych poprzez naturalną konwersację z AI.
-                </p>
-                <div className="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-all duration-300">
-                  <div className="w-8 h-8 bg-neural-purple/20 rounded-full flex items-center justify-center">
-                    <i className="fas fa-arrow-right text-neural-purple text-sm"></i>
+
+                {/* Lovable.dev */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-neural-purple/20 hover:border-neural-purple/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-neural-purple/10 via-transparent to-neural-purple/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-neural-purple to-neural-purple/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fas fa-heart text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">Lovable.dev</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      Umożliwia tworzenie całych aplikacji mobilnych i webowych poprzez naturalną konwersację z AI, która prowadzi użytkownika krok po kroku.
+                    </p>
+                  </div>
+                </div>
+
+                {/* Manus.ai */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-energy-orange/20 hover:border-energy-orange/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-energy-orange/10 via-transparent to-energy-orange/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-energy-orange to-energy-orange/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fab fa-github text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">Manus.ai</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      Tworzy całe projekty bezpośrednio w repozytoriach GitHub na podstawie promptów; od generowania struktury po gotowe funkcje.
+                    </p>
+                  </div>
+                </div>
+
+                {/* MGX.dev */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-matrix-green/20 hover:border-matrix-green/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-matrix-green/10 via-transparent to-matrix-green/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-matrix-green to-matrix-green/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fas fa-rocket text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">MGX.dev</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      Ekspresowe generowanie UI — platforma pozwalająca błyskawicznie generować aplikacje i interfejsy użytkownika przez prompty, bez pisania kodu ręcznie.
+                    </p>
+                  </div>
+                </div>
+
+                {/* Same.new */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-electric-cyan/20 hover:border-electric-cyan/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-electric-cyan/10 via-transparent to-electric-cyan/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-electric-cyan to-electric-cyan/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fas fa-magic text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">Same.new</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      Tworzy pełne aplikacje przez prompty, wykorzystując tzw. Agenticmax — AI, które oferuje gotowy edytor, backend i integrację z bazami danych.
+                    </p>
+                  </div>
+                </div>
+
+                {/* TeleportHQ */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-neural-purple/20 hover:border-neural-purple/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-neural-purple/10 via-transparent to-neural-purple/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-neural-purple to-neural-purple/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fas fa-draw-polygon text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">TeleportHQ</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      Narzędzie do wizualnego tworzenia interfejsów (drag-and-drop), które generuje kod React, Vue czy HTML/CSS automatycznie.
+                    </p>
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Replit Ghostwriter */}
-            <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-matrix-green/20 hover:border-matrix-green/60 transition-all duration-500 hover:transform hover:scale-105 hover:rotate-1">
-              <div className="absolute inset-0 bg-gradient-to-br from-matrix-green/10 via-transparent to-matrix-green/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              <div className="relative p-8">
-                <div className="flex items-center mb-6">
-                  <div className="w-16 h-16 bg-gradient-to-br from-matrix-green to-matrix-green/70 rounded-xl flex items-center justify-center mr-4 group-hover:animate-bounce">
-                    <i className="fas fa-ghost text-2xl text-white"></i>
-                  </div>
-                  <div>
-                    <h4 className="text-2xl font-space font-bold text-white mb-1">Replit Ghostwriter</h4>
-                    <div className="h-0.5 w-12 bg-gradient-to-r from-matrix-green to-transparent rounded-full"></div>
+            {/* Automatyzacja testów i dokumentacji */}
+            <div>
+              <h4 className="text-3xl font-space font-bold text-matrix-green mb-8 text-center">
+                Automatyzacja testów i dokumentacji
+              </h4>
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {/* Tabnine */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-energy-orange/20 hover:border-energy-orange/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-energy-orange/10 via-transparent to-energy-orange/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-energy-orange to-energy-orange/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fas fa-code text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">Tabnine</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      AI wspierający autouzupełnianie kodu w wielu językach i edytorach, a także proponujący testy i poprawki. Działa lokalnie i w chmurze.
+                    </p>
                   </div>
                 </div>
-                <p className="text-matrix-green font-semibold mb-3 text-lg">Rozmowa z AI w kodowaniu</p>
-                <p className="text-silver-gray leading-relaxed">
-                  Zaawansowany asystent AI do prowadzenia rozmowy z AI podczas pisania i refaktoryzacji kodu.
-                </p>
-                <div className="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-all duration-300">
-                  <div className="w-8 h-8 bg-matrix-green/20 rounded-full flex items-center justify-center">
-                    <i className="fas fa-arrow-right text-matrix-green text-sm"></i>
+
+                {/* Codiga */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-matrix-green/20 hover:border-matrix-green/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-matrix-green/10 via-transparent to-matrix-green/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-matrix-green to-matrix-green/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fas fa-shield-alt text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">Codiga</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      AI do analizy jakości kodu, wykrywania antywzorców i generowania testów. Zapewnia sugestie stylu, refaktoryzację i integrację do CI.
+                    </p>
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Manus.ai */}
-            <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-energy-orange/20 hover:border-energy-orange/60 transition-all duration-500 hover:transform hover:scale-105 hover:rotate-1">
-              <div className="absolute inset-0 bg-gradient-to-br from-energy-orange/10 via-transparent to-energy-orange/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              <div className="relative p-8">
-                <div className="flex items-center mb-6">
-                  <div className="w-16 h-16 bg-gradient-to-br from-energy-orange to-energy-orange/70 rounded-xl flex items-center justify-center mr-4 group-hover:animate-bounce">
-                    <i className="fab fa-github text-2xl text-white"></i>
-                  </div>
-                  <div>
-                    <h4 className="text-2xl font-space font-bold text-white mb-1">Manus.ai</h4>
-                    <div className="h-0.5 w-12 bg-gradient-to-r from-energy-orange to-transparent rounded-full"></div>
+            {/* Innowacyjne i niszowe narzędzia */}
+            <div>
+              <h4 className="text-3xl font-space font-bold text-energy-orange mb-8 text-center">
+                Innowacyjne i niszowe narzędzia
+              </h4>
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {/* Microsoft Power Apps */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-electric-cyan/20 hover:border-electric-cyan/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-electric-cyan/10 via-transparent to-electric-cyan/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-electric-cyan to-electric-cyan/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fab fa-microsoft text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">Microsoft Power Apps</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      Pozwala tworzyć aplikacje biznesowe z pomocą AI, bez potrzeby kodowania. AI Builder dodaje automatyczne wykrywanie wzorców i generowanie logiki.
+                    </p>
                   </div>
                 </div>
-                <p className="text-energy-orange font-semibold mb-3 text-lg">Projekty w GitHub przez prompty</p>
-                <p className="text-silver-gray leading-relaxed">
-                  Platforma tworząca całe projekty bezpośrednio w repozytoriach GitHub na podstawie promptów.
-                </p>
-                <div className="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-all duration-300">
-                  <div className="w-8 h-8 bg-energy-orange/20 rounded-full flex items-center justify-center">
-                    <i className="fas fa-arrow-right text-energy-orange text-sm"></i>
-                  </div>
-                </div>
-              </div>
-            </div>
 
-            {/* MGX.dev */}
-            <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-electric-cyan/20 hover:border-electric-cyan/60 transition-all duration-500 hover:transform hover:scale-105 hover:rotate-1">
-              <div className="absolute inset-0 bg-gradient-to-br from-electric-cyan/10 via-transparent to-electric-cyan/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              <div className="relative p-8">
-                <div className="flex items-center mb-6">
-                  <div className="w-16 h-16 bg-gradient-to-br from-electric-cyan to-electric-cyan/70 rounded-xl flex items-center justify-center mr-4 group-hover:animate-bounce">
-                    <i className="fas fa-rocket text-2xl text-white"></i>
-                  </div>
-                  <div>
-                    <h4 className="text-2xl font-space font-bold text-white mb-1">MGX.dev</h4>
-                    <div className="h-0.5 w-12 bg-gradient-to-r from-electric-cyan to-transparent rounded-full"></div>
-                  </div>
-                </div>
-                <p className="text-electric-cyan font-semibold mb-3 text-lg">Ekspresowe generowanie UI</p>
-                <p className="text-silver-gray leading-relaxed">
-                  Platforma do błyskawicznego generowania aplikacji i interfejsów użytkownika przez prompty.
-                </p>
-                <div className="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-all duration-300">
-                  <div className="w-8 h-8 bg-electric-cyan/20 rounded-full flex items-center justify-center">
-                    <i className="fas fa-arrow-right text-electric-cyan text-sm"></i>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Same.new */}
-            <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-energy-orange/20 hover:border-energy-orange/60 transition-all duration-500 hover:transform hover:scale-105 hover:rotate-1">
-              <div className="absolute inset-0 bg-gradient-to-br from-energy-orange/10 via-transparent to-energy-orange/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              <div className="relative p-8">
-                <div className="flex items-center mb-6">
-                  <div className="w-16 h-16 bg-gradient-to-br from-energy-orange to-energy-orange/70 rounded-xl flex items-center justify-center mr-4 group-hover:animate-bounce">
-                    <i className="fas fa-magic text-2xl text-white"></i>
-                  </div>
-                  <div>
-                    <h4 className="text-2xl font-space font-bold text-white mb-1">Same.new</h4>
-                    <div className="h-0.5 w-12 bg-gradient-to-r from-energy-orange to-transparent rounded-full"></div>
-                  </div>
-                </div>
-                <p className="text-energy-orange font-semibold mb-3 text-lg">Tworzy pełne aplikacje przez prompty</p>
-                <p className="text-silver-gray leading-relaxed">
-                  Wykorzystuje AI‑asystenta (tzw. Agenticmax), oferuje edytor, backend, integrację z bazami danych.
-                </p>
-                <div className="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-all duration-300">
-                  <div className="w-8 h-8 bg-energy-orange/20 rounded-full flex items-center justify-center">
-                    <i className="fas fa-arrow-right text-energy-orange text-sm"></i>
+                {/* AutoGen */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-neural-purple/20 hover:border-neural-purple/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-neural-purple/10 via-transparent to-neural-purple/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-neural-purple to-neural-purple/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fas fa-robot text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">AutoGen Framework</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      Wykorzystuje agentów AI do automatyzacji całych etapów developmentu — od przygotowania struktury, przez testy, aż po wdrożenie.
+                    </p>
                   </div>
                 </div>
               </div>
