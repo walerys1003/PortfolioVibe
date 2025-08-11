@@ -35,7 +35,6 @@ export default function Hero() {
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                   loading="eager"
                   decoding="async"
-                  fetchPriority="high"
                 />
               </picture>
             </div>

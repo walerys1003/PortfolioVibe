@@ -34,13 +34,8 @@ export default function Typewriter({ text, speed = 100, delay = 0, className = '
 
       return () => clearTimeout(timer);
     } else {
-      // Reset after a pause
-      const resetTimer = setTimeout(() => {
-        setCurrentIndex(0);
-        setDisplayText('');
-      }, 2000);
-
-      return () => clearTimeout(resetTimer);
+      // Stop typing when complete - no infinite loop
+      setIsTyping(false);
     }
   }, [currentIndex, text, speed, isTyping]);
 

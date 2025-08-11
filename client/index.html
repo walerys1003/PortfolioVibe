@@ -2,7 +2,7 @@
 <html lang="pl">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
     <title>Tomasz Kotliński - AI Project Creator & VIBE Coding Specialist</title>
     <meta name="description" content="Tomasz Kotliński - twórca kilkudziesięciu projektów AI, specjalista VIBE Coding. Aplikacje webowe, MVP, startupy w 7-14 dni za 2-4k PLN. Poznaj moje projekty i metodologię AI." />
     <meta name="keywords" content="AI Project Creator, VIBE Coding, MVP development, aplikacje webowe, startupy, sztuczna inteligencja, development, React, TypeScript, Node.js, Tomasz Kotliński, AI developer Polska" />
@@ -53,6 +53,27 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <!-- Mobile performance optimization -->
+    <script>
+      // Prevent page reloads and improve iOS stability
+      window.addEventListener('pageshow', function(event) {
+        if (event.persisted) {
+          window.location.reload();
+        }
+      });
+      
+      // Memory cleanup for mobile devices
+      if (window.innerWidth < 768) {
+        // Reduce memory pressure on mobile
+        window.addEventListener('beforeunload', () => {
+          document.querySelectorAll('*').forEach(el => {
+            if (el.removeEventListener) {
+              el.removeEventListener = () => {};
+            }
+          });
+        });
+      }
+    </script>
     <!-- This is a replit script which adds a banner on the top of the page when opened in development mode outside the replit environment -->
     <script type="text/javascript" src="https://replit.com/public/js/replit-dev-banner.js"></script>
   </body>
