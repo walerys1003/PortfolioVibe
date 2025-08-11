@@ -269,6 +269,22 @@ export default function Methodology() {
                     </p>
                   </div>
                 </div>
+
+                {/* Testim.io */}
+                <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900/50 to-neural-black/50 border border-electric-cyan/20 hover:border-electric-cyan/60 transition-all duration-500 hover:transform hover:scale-105">
+                  <div className="absolute inset-0 bg-gradient-to-br from-electric-cyan/10 via-transparent to-electric-cyan/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-6">
+                    <div className="flex items-center mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-br from-electric-cyan to-electric-cyan/70 rounded-xl flex items-center justify-center mr-3">
+                        <i className="fas fa-vial text-lg text-white"></i>
+                      </div>
+                      <h5 className="text-xl font-space font-bold text-white">Testim.io</h5>
+                    </div>
+                    <p className="text-silver-gray text-sm leading-relaxed">
+                      Platforma AI do automatyzacji testów end-to-end i UI w aplikacjach webowych oraz mobilnych. Umożliwia tworzenie stabilnych, samonaprawiających się testów bez konieczności pisania dużych ilości kodu testowego.
+                    </p>
+                  </div>
+                </div>
               </div>
             </div>
 
