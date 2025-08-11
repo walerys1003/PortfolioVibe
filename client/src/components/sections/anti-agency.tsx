@@ -242,7 +242,7 @@ export default function AntiAgency() {
                   <h5 className="text-2xl font-space font-semibold text-matrix-green mb-6">KOSZT SPADŁ</h5>
                   <p className="text-lg text-silver-gray leading-relaxed">
                     Zamiast płacić <span className="text-energy-orange font-semibold">30–70 tys. zł</span> agencji 
-                    za proste MVP, można stworzyć <span className="text-matrix-green font-semibold">pełnoprawną aplikację</span> 
+                    za proste MVP, można stworzyć <span className="text-matrix-green font-semibold">pełnoprawną aplikację </span> 
                     samodzielnie – za <span className="text-electric-cyan font-semibold">2 000–4 000 zł</span>.
                   </p>
                 </div>
