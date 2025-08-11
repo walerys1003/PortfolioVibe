@@ -53,7 +53,7 @@ export default function About() {
               {/* Stats Cards */}
               <div className="card-holo rounded-xl p-6 text-center">
                 <div className="text-3xl font-bold text-electric-cyan mb-2">
-                  <AnimatedCounter target={70} />
+                  <AnimatedCounter target={100} />
                 </div>
                 <div className="text-sm text-silver-gray">Koncepcji projektów</div>
               </div>
