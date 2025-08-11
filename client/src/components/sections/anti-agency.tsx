@@ -462,7 +462,7 @@ export default function AntiAgency() {
               
               <h3 className="text-6xl md:text-7xl font-space font-black mb-8">
                 <span className="block text-electric-cyan mb-4">MOJA</span>
-                <span className="block text-holo">MISJA</span>
+                <span className="block text-holo">MOJA MISJA</span>
               </h3>
               
               <div className="flex justify-center items-center gap-6 mb-12">
