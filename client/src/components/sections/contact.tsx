@@ -217,7 +217,7 @@ export default function Contact() {
             <div className="card-holo rounded-xl p-6 text-center">
               <h3 className="text-lg font-space font-semibold mb-2 text-gradient">Gotowy na start?</h3>
               <p className="text-sm text-silver-gray mb-4">Czas realizacji: 7-14 dni</p>
-              <p className="text-sm text-silver-gray">Koszt: 2-4 tys. PLN</p>
+              <p className="text-sm text-silver-gray">Koszt: 3-6 tys. PLN</p>
             </div>
           </div>
         </div>
