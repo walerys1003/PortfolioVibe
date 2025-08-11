@@ -51,7 +51,7 @@ export default function Projects() {
       id: 4,
       name: "ITJobStart / StartJobIT",
       description: "Dwukanałowa platforma IT - dla specjalistów i juniorów z integracją AI.",
-      category: "rekrutacja",
+      category: "portale",
       status: "LIVE",
       statusColor: "bg-matrix-green",
       technologies: ["IT Jobs", "AI Integration", "Tech Filters"],
@@ -61,7 +61,7 @@ export default function Projects() {
       id: 5,
       name: "MedTalento",
       description: "Rekrutacja dla lekarzy, pielęgniarek i fizjoterapeutów z blogiem i mailingiem.",
-      category: "rekrutacja",
+      category: "portale",
       status: "LIVE",
       statusColor: "bg-matrix-green",
       technologies: ["Medical Jobs", "Blog", "Newsletter"],
@@ -81,7 +81,7 @@ export default function Projects() {
       id: 7,
       name: "TirJob.pl",
       description: "Portal dla kierowców C/CE z ofertami krajowymi i zagranicznymi oraz blogiem.",
-      category: "rekrutacja",
+      category: "portale",
       status: "LIVE",
       statusColor: "bg-matrix-green",
       technologies: ["Driver Jobs", "C/CE License", "International"],
@@ -183,7 +183,7 @@ export default function Projects() {
       id: 17,
       name: "ZnaneKosmetyki.pl",
       description: "Portal kosmetyczny z rankingami, recenzjami INCI i współpracą z influencerami.",
-      category: "zdrowie",
+      category: "portale",
       status: "LIVE",
       statusColor: "bg-matrix-green",
       technologies: ["Cosmetics Portal", "INCI Database", "Influencer"],
@@ -371,7 +371,7 @@ export default function Projects() {
       id: 35,
       name: "HomosOnly.pl",
       description: "Portal społecznościowy LGBTQ+ z forum, blogiem i kontami premium.",
-      category: "lifestyle",
+      category: "portale",
       status: "LIVE",
       statusColor: "bg-matrix-green",
       technologies: ["LGBTQ+ Community", "Forum", "Premium Accounts"],
@@ -416,6 +416,16 @@ export default function Projects() {
       statusColor: "bg-electric-cyan",
       technologies: ["Recipe Portal", "Equipment Reviews", "Food Influencers"],
       progress: 80
+    },
+    {
+      id: 40,
+      name: "MamaTestuje.pl",
+      description: "Portal parentingowy z testami i recenzjami produktów dla niemowląt i dzieci.",
+      category: "portale",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
+      technologies: ["Parenting Portal", "Product Tests", "Baby Reviews"],
+      progress: 95
     }
   ];
 
@@ -430,7 +440,7 @@ export default function Projects() {
           <h2 className="text-6xl md:text-7xl font-space font-black mb-8 text-holo">
             Projekty
           </h2>
-          <p className="text-xl text-silver-gray">40+ koncepcji projektów z wykorzystaniem AI i VIBE Coding</p>
+          <p className="text-xl text-silver-gray">40 projektów z wykorzystaniem AI i VIBE Coding</p>
         </div>
         
         {/* Category Filters */}
@@ -498,7 +508,7 @@ export default function Projects() {
         {/* Stats */}
         <div className="grid md:grid-cols-4 gap-8 mt-16">
           <div className="text-center">
-            <div className="text-3xl font-space font-bold text-electric-cyan mb-2">39</div>
+            <div className="text-3xl font-space font-bold text-electric-cyan mb-2">40</div>
             <div className="text-sm text-silver-gray">Projektów</div>
           </div>
           <div className="text-center">
@@ -506,7 +516,7 @@ export default function Projects() {
             <div className="text-sm text-silver-gray">Kategorii</div>
           </div>
           <div className="text-center">
-            <div className="text-3xl font-space font-bold text-matrix-green mb-2">5</div>
+            <div className="text-3xl font-space font-bold text-matrix-green mb-2">6</div>
             <div className="text-sm text-silver-gray">Live Projects</div>
           </div>
           <div className="text-center">
