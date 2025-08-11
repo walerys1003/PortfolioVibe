@@ -185,7 +185,7 @@ export default function Contact() {
                 <div>
                   <div className="flex items-center mb-2">
                     <i className="fas fa-map-marker-alt text-electric-cyan mr-3"></i>
-                    <span>Poznań / Kujawy</span>
+                    <span>Polska - Poznań</span>
                   </div>
                   <p className="text-xs text-silver-gray ml-6">Spotkania osobiste i online (Zoom, Teams, Meet)</p>
                 </div>
