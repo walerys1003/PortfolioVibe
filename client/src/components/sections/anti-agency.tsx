@@ -461,7 +461,6 @@ export default function AntiAgency() {
               </div>
               
               <h3 className="text-6xl md:text-7xl font-space font-black mb-8">
-                <span className="block text-electric-cyan mb-4">MOJA</span>
                 <span className="block text-holo">MOJA MISJA</span>
               </h3>
               
