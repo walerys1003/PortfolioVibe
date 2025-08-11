@@ -111,7 +111,7 @@ export default function Footer() {
                 </div>
                 <div className="flex items-center">
                   <i className="fas fa-map-marker-alt text-matrix-green mr-2"></i>
-                  <span>Poznań / Kujawy</span>
+                  <span>Polska - Poznań</span>
                 </div>
               </div>
             </div>
