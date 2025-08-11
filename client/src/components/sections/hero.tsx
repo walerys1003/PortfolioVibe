@@ -62,9 +62,7 @@ export default function Hero() {
             text="Prompt → Kod → MVP → Rynek" 
             className="text-2xl lg:text-3xl text-electric-cyan font-mono mb-4"
           />
-          <div className="text-xl lg:text-2xl text-matrix-green font-bold">
-            2-4 tys. zł | 7-14 dni | Gotowy produkt
-          </div>
+          <div className="text-xl lg:text-2xl text-matrix-green font-bold">3-6 tys. zł | 7-14 dni | Gotowy produkt</div>
         </div>
         
         {/* CTA Buttons */}
