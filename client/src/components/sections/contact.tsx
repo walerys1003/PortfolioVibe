@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import { useForm, ValidationError } from '@formspree/react';
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -7,54 +8,36 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { useToast } from "@/hooks/use-toast";
 
 export default function Contact() {
+  const [state, handleSubmit] = useForm("meoznjan");
   const [formData, setFormData] = useState({
     name: '',
     email: '',
     subject: '',
     message: ''
   });
-  const [isSubmitting, setIsSubmitting] = useState(false);
   const { toast } = useToast();
 
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    setIsSubmitting(true);
-
-    try {
-      // Create FormData for Formspree submission
-      const formDataToSend = new FormData();
-      formDataToSend.append('name', formData.name);
-      formDataToSend.append('email', formData.email);
-      formDataToSend.append('subject', formData.subject);
-      formDataToSend.append('message', formData.message);
-
-      const response = await fetch('https://formspree.io/f/meoznjan', {
-        method: 'POST',
-        body: formDataToSend,
-        headers: {
-          'Accept': 'application/json'
-        }
+  // Handle successful submission
+  useEffect(() => {
+    if (state.succeeded) {
+      toast({
+        title: "Wiadomość wysłana!",
+        description: "Dziękuję za kontakt. Odpowiem tak szybko jak to możliwe.",
       });
+      setFormData({ name: '', email: '', subject: '', message: '' });
+    }
+  }, [state.succeeded, toast]);
 
-      if (response.ok) {
-        toast({
-          title: "Wiadomość wysłana!",
-          description: "Dziękuję za kontakt. Odpowiem tak szybko jak to możliwe.",
-        });
-        setFormData({ name: '', email: '', subject: '', message: '' });
-      } else {
-        throw new Error('Błąd wysyłania wiadomości');
-      }
-    } catch (error) {
+  // Handle errors
+  useEffect(() => {
+    if (state.errors && Object.keys(state.errors).length > 0) {
       toast({
         title: "Błąd",
         description: "Wystąpił problem z wysłaniem wiadomości. Spróbuj ponownie.",
         variant: "destructive",
       });
-    } finally {
-      setIsSubmitting(false);
     }
-  };
+  }, [state.errors, toast]);
 
   const handleInputChange = (field: string, value: string) => {
     setFormData(prev => ({ ...prev, [field]: value }));
@@ -146,11 +129,37 @@ export default function Contact() {
               
               <Button 
                 type="submit" 
-                disabled={isSubmitting}
+                disabled={state.submitting}
                 className="w-full btn-neural py-4 rounded-xl text-white font-space font-semibold hover:transform hover:scale-105 transition-all duration-300"
               >
-                {isSubmitting ? 'Wysyłanie...' : 'Wyślij wiadomość'}
+                {state.submitting ? 'Wysyłanie...' : 'Wyślij wiadomość'}
               </Button>
+              
+              {/* Formspree validation errors */}
+              <ValidationError 
+                prefix="Name" 
+                field="name"
+                errors={state.errors}
+                className="text-red-400 text-sm"
+              />
+              <ValidationError 
+                prefix="Email" 
+                field="email"
+                errors={state.errors}
+                className="text-red-400 text-sm"
+              />
+              <ValidationError 
+                prefix="Subject" 
+                field="subject"
+                errors={state.errors}
+                className="text-red-400 text-sm"
+              />
+              <ValidationError 
+                prefix="Message" 
+                field="message"
+                errors={state.errors}
+                className="text-red-400 text-sm"
+              />
             </form>
           </div>
           
