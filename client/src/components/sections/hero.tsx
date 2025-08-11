@@ -37,9 +37,7 @@ export default function Hero() {
               <p className="text-2xl lg:text-3xl mb-8 text-silver-gray max-w-4xl mx-auto">
                 "Tworzę startupy, portale i MVP – dzięki AI i VIBE Coding"
               </p>
-              <p className="text-xl lg:text-2xl mb-12 text-ghost-white max-w-3xl mx-auto">
-                Pomysły? Mam ich setki. Czas je wdrażać. Zróbmy to razem.
-              </p>
+              <p className="text-xl lg:text-2xl mb-12 text-ghost-white max-w-3xl mx-auto">Pomysły? Mam ich wiele. Czas je wdrażać. Zróbmy to razem.</p>
             </div>
           </div>
         </div>
@@ -77,7 +75,6 @@ export default function Hero() {
           </button>
         </div>
       </div>
-      
       {/* Background Particles */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-20 left-10 w-2 h-2 bg-electric-cyan rounded-full animate-float"></div>
