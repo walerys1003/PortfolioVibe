@@ -22,8 +22,8 @@ export default function Projects() {
       name: "Stay4Study",
       description: "Międzynarodowa platforma najmu dla studentów w Polsce. Rezerwacje, płatności i zweryfikowane oferty dla Erasmusów.",
       category: "rekrutacja",
-      status: "LIVE",
-      statusColor: "bg-matrix-green",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["Mobile App", "Web Platform", "Payments"],
       progress: 100
     },
@@ -32,8 +32,8 @@ export default function Projects() {
       name: "BudJob.pl",
       description: "Aplikacja ogłoszeniowa dla branży budowlanej z ogłoszeniami lokalnymi i zagranicznymi.",
       category: "rekrutacja",
-      status: "LIVE",
-      statusColor: "bg-matrix-green",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["Job Portal", "Reviews", "Local Listings"],
       progress: 95
     },
@@ -42,8 +42,8 @@ export default function Projects() {
       name: "HorecaWork.pl",
       description: "Platforma dla branży gastronomiczno-hotelarskiej. Sezonowe i stałe oferty bez CV.",
       category: "rekrutacja",
-      status: "LIVE",
-      statusColor: "bg-matrix-green",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["Mobile", "Web", "Gastronomy Jobs"],
       progress: 90
     },
@@ -52,8 +52,8 @@ export default function Projects() {
       name: "ITJobStart / StartJobIT",
       description: "Dwukanałowa platforma IT - dla specjalistów i juniorów z integracją AI.",
       category: "rekrutacja",
-      status: "MVP",
-      statusColor: "bg-electric-cyan",
+      status: "LIVE",
+      statusColor: "bg-matrix-green",
       technologies: ["IT Jobs", "AI Integration", "Tech Filters"],
       progress: 85
     },
@@ -92,8 +92,8 @@ export default function Projects() {
       name: "PracaWHotelu.pl",
       description: "Ogłoszenia dla pracowników hoteli w Polsce i Europie z pakietami promocyjnymi.",
       category: "rekrutacja",
-      status: "LIVE",
-      statusColor: "bg-matrix-green",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["Hotel Jobs", "Europe", "Promo Packages"],
       progress: 85
     },
@@ -114,8 +114,8 @@ export default function Projects() {
       name: "FarmaMed",
       description: "Portal edukacyjny o lekach z sekcjami LIVE MED, TECH MED i porównywarkami.",
       category: "zdrowie",
-      status: "LIVE",
-      statusColor: "bg-matrix-green",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["Education Portal", "Drug Database", "Comparators"],
       progress: 95
     },
@@ -154,8 +154,8 @@ export default function Projects() {
       name: "Fundacja SeniorCare24",
       description: "Platforma wsparcia seniorów z usługami opiekuńczymi, transportem i teleopieką.",
       category: "zdrowie",
-      status: "LIVE",
-      statusColor: "bg-matrix-green",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["Senior Care", "Transport", "Telehealth"],
       progress: 90
     },
@@ -164,8 +164,8 @@ export default function Projects() {
       name: "Aesthetic Insights",
       description: "Portale o medycynie estetycznej z rankingami zabiegów i katalogami klinik.",
       category: "zdrowie",
-      status: "LIVE",
-      statusColor: "bg-matrix-green",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["Aesthetic Medicine", "Clinic Catalog", "Reviews"],
       progress: 85
     },
@@ -174,8 +174,8 @@ export default function Projects() {
       name: "ZnaneLeki.com",
       description: "Baza leków z opisami, opiniami i integracją z porównywarką aptek.",
       category: "zdrowie",
-      status: "LIVE",
-      statusColor: "bg-matrix-green",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["Drug Database", "Pharmacy Integration", "Reviews"],
       progress: 95
     },
@@ -196,8 +196,8 @@ export default function Projects() {
       name: "AutoBlogAgent V2",
       description: "Platforma automatycznego generowania artykułów z GPT-4, CRON i REST API.",
       category: "ai",
-      status: "LIVE",
-      statusColor: "bg-matrix-green",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["GPT-4", "CRON", "REST API", "Auto Publishing"],
       progress: 100
     },
@@ -226,8 +226,8 @@ export default function Projects() {
       name: "NeuralHub",
       description: "Portal z katalogiem narzędzi AI, recenzjami i monetyzacją przez afiliacje.",
       category: "ai",
-      status: "LIVE",
-      statusColor: "bg-matrix-green",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["AI Tools Catalog", "Reviews", "Affiliate"],
       progress: 95
     },
@@ -298,8 +298,8 @@ export default function Projects() {
       name: "Strażnicy Pamięci",
       description: "Aplikacja czyszczenia grobów z potwierdzeniem zdjęciowym i franczyzą.",
       category: "niszowe",
-      status: "LIVE",
-      statusColor: "bg-matrix-green",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["Photo Confirmation", "Subscription", "Franchise"],
       progress: 85
     },
@@ -320,8 +320,8 @@ export default function Projects() {
       name: "Via Nova",
       description: "Platforma psychologiczna z konsultacjami, warsztatami i e-bookami.",
       category: "edukacja",
-      status: "LIVE",
-      statusColor: "bg-matrix-green",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["Psychology Platform", "Consultations", "E-books"],
       progress: 90
     },
@@ -350,8 +350,8 @@ export default function Projects() {
       name: "MagicPagesAI.com",
       description: "Generator książek terapeutycznych przez AI z wydrukiem i PDF.",
       category: "edukacja",
-      status: "LIVE",
-      statusColor: "bg-matrix-green",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["AI Generated Books", "PDF Export", "Print"],
       progress: 95
     },
@@ -392,8 +392,8 @@ export default function Projects() {
       name: "Artnascianie.pl",
       description: "Galeria obrazów AI na płótnie z e-commerce i strategią Instagramową.",
       category: "lifestyle",
-      status: "LIVE",
-      statusColor: "bg-matrix-green",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["AI Art", "E-commerce", "Instagram Strategy"],
       progress: 85
     },
@@ -412,8 +412,8 @@ export default function Projects() {
       name: "KulinarnaPolska.pl",
       description: "Portal z przepisami, testami sprzętu i współpracą z influencerami kulinarnymi.",
       category: "lifestyle",
-      status: "LIVE",
-      statusColor: "bg-matrix-green",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["Recipe Portal", "Equipment Reviews", "Food Influencers"],
       progress: 80
     }
@@ -502,11 +502,11 @@ export default function Projects() {
             <div className="text-sm text-silver-gray">Projektów</div>
           </div>
           <div className="text-center">
-            <div className="text-3xl font-space font-bold text-neural-purple mb-2">6</div>
+            <div className="text-3xl font-space font-bold text-neural-purple mb-2">8</div>
             <div className="text-sm text-silver-gray">Kategorii</div>
           </div>
           <div className="text-center">
-            <div className="text-3xl font-space font-bold text-matrix-green mb-2">17</div>
+            <div className="text-3xl font-space font-bold text-matrix-green mb-2">5</div>
             <div className="text-sm text-silver-gray">Live Projects</div>
           </div>
           <div className="text-center">
