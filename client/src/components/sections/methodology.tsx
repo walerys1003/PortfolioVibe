@@ -26,7 +26,7 @@ export default function Methodology() {
                   <tr className="border-b border-charcoal">
                     <td className="py-4 font-semibold">Koszt MVP</td>
                     <td className="py-4">30-70 tys. zł</td>
-                    <td className="py-4 text-electric-cyan font-bold">2-4 tys. zł</td>
+                    <td className="py-4 text-electric-cyan font-bold">3-6 tys. zł</td>
                   </tr>
                   <tr className="border-b border-charcoal">
                     <td className="py-4 font-semibold">Czas realizacji</td>
