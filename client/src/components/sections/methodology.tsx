@@ -6,7 +6,7 @@ export default function Methodology() {
           <h2 className="text-responsive-5xl font-space font-bold mb-6 text-gradient">
             AI + VIBE Coding = Doskonałe MVP
           </h2>
-          <p className="text-xl text-neural-purple mb-4">Przełamałem bariery IT, łącząc sztuczną inteligencję z kreatywnym kodowaniem. Teraz pomysły zamieniam w działające produkty szybciej niż kiedykolwiek wcześniej.</p>
+          <p className="text-xl text-neural-purple mb-4">Przełamałem bariery IT, łącząc sztuczną inteligencję z kreatywnym kodowaniem. Teraz pomysły zamieniam w działające produkty szybciej niż kiedykolwiek!.</p>
         </div>
         
         {/* Comparison Table */}
