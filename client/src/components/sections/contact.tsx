@@ -21,12 +21,19 @@ export default function Contact() {
     setIsSubmitting(true);
 
     try {
-      const response = await fetch('/api/contact', {
+      // Create FormData for Formspree submission
+      const formDataToSend = new FormData();
+      formDataToSend.append('name', formData.name);
+      formDataToSend.append('email', formData.email);
+      formDataToSend.append('subject', formData.subject);
+      formDataToSend.append('message', formData.message);
+
+      const response = await fetch('https://formspree.io/f/meoznjan', {
         method: 'POST',
+        body: formDataToSend,
         headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(formData),
+          'Accept': 'application/json'
+        }
       });
 
       if (response.ok) {
@@ -74,6 +81,7 @@ export default function Contact() {
                 </Label>
                 <Input
                   id="name"
+                  name="name"
                   type="text"
                   value={formData.name}
                   onChange={(e) => handleInputChange('name', e.target.value)}
@@ -89,6 +97,7 @@ export default function Contact() {
                 </Label>
                 <Input
                   id="email"
+                  name="email"
                   type="email"
                   value={formData.email}
                   onChange={(e) => handleInputChange('email', e.target.value)}
@@ -115,6 +124,8 @@ export default function Contact() {
                     <SelectItem value="other">Inne</SelectItem>
                   </SelectContent>
                 </Select>
+                {/* Hidden input for Formspree subject field */}
+                <input type="hidden" name="subject" value={formData.subject} />
               </div>
               
               <div>
@@ -123,6 +134,7 @@ export default function Contact() {
                 </Label>
                 <Textarea
                   id="message"
+                  name="message"
                   value={formData.message}
                   onChange={(e) => handleInputChange('message', e.target.value)}
                   rows={4}
