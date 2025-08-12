@@ -1,0 +1,62 @@
+Dodaj te projekty do listy projektów ale napisz przy każdym słowo "Koncepcja":
+
+
+JPK Shield
+Aplikacja SaaS do automatycznej walidacji plików JPK przed wysyłką – wykrywa błędy merytoryczne, sugeruje poprawki i integruje się z popularnymi systemami księgowymi.
+Tagi:
+Accounting Compliance Tax Validation
+Postęp: 0%
+
+CartRescue+
+Inteligentny system odzyskiwania porzuconych koszyków w e-commerce – SMS, push, kupony rabatowe i analiza przyczyn porzucania w jednym prostym narzędziu.
+Tagi:
+E-commerce Sales Recovery Automation
+Postęp: 5%
+
+SwiftInvoice
+Superszybka aplikacja mobilna do fakturowania – minimalny interfejs, tryb offline i ładowanie w 2 sekundy, bez zbędnych funkcji.
+Tagi:
+Mobile Business Invoicing Productivity
+Postęp: 0%
+
+BookMeNow
+Prosty terminarz online dla usługodawców – klienci widzą wolne terminy, rezerwują, płacą online i otrzymują automatyczne przypomnienia SMS.
+Tagi:
+Scheduling Online Booking Service Automation
+Postęp: 5%
+
+StockSnap
+Aplikacja do szybkiej inwentaryzacji w małych sklepach – skan kodów telefonem, raporty rentowności i porównania sprzedaży w czasie rzeczywistym.
+Tagi:
+Retail Inventory Analytics
+Postęp: 5%
+
+PolZap
+Polska alternatywa dla Zapier – proste integracje między lokalnymi systemami (księgowość, banki, e-mail) i gotowe szablony automatyzacji.
+Tagi:
+Automation Integrations Freelance Tools
+Postęp: 0%
+
+TimeWise AI
+Aplikacja do automatycznego śledzenia czasu dla prawników i konsultantów – wykrywa aktywność, raportuje i generuje faktury z dokładnym rozliczeniem.
+Tagi:
+Time Tracking AI Productivity Billing
+Postęp: 0%
+
+NutriGenie
+Generator planów żywieniowych oparty na AI – uwzględnia alergie, preferencje i cele kaloryczne, tworzy jadłospisy i listy zakupów w kilka sekund.
+Tagi:
+Nutrition Meal Planning AI Health
+Postęp: 5%
+
+CashFlow Radar
+Dashboard do monitorowania płynności finansowej małych firm – prognozuje wpływy, alertuje o problemach i sugeruje działania naprawcze.
+Tagi:
+Finance Cash Flow SMB Tools
+Postęp: 5%
+
+ReputaBot
+AI do obsługi opinii w Google i social media – generuje profesjonalne odpowiedzi na negatywne komentarze i monitoruje wszystkie platformy w jednym miejscu.
+Tagi:
+Reputation Management AI Communication Customer Care
+Postęp: 5%
