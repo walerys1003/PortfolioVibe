@@ -641,7 +641,7 @@ export default function Projects() {
             Projekty Tomasza Kotlińskiego
           </h2>
           <p className="text-xl text-ghost-white max-w-4xl mx-auto mb-12">
-            Ponad <strong className="text-electric-cyan">60 konceptów i projektów</strong> stworzonych przez <strong>Tomasza Kotlińskiego</strong> (Tomek Kotlinski) z wykorzystaniem AI i metodologii VIBE Coding. 
+            Ponad <strong className="text-electric-cyan">60 konceptów i projektów</strong> stworzonych przez <strong>Tomasza Kotlińskiego</strong> z wykorzystaniem AI i metodologii VIBE Coding. 
             Każdy projekt to dowód na skuteczność innowacyjnego podejścia do tworzenia aplikacji webowych i MVP.
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto mb-12">
