@@ -143,7 +143,7 @@ export default function Footer() {
         <div className="border-t border-gray-800 mt-12 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-sm text-silver-gray mb-4 md:mb-0">
-              © 2025 <strong>Tomasz Kotliński</strong> (Tomek Kotlinski) | AI Project Creator & VIBE Coding Specialist
+              © 2025 <strong>Tomasz Kotliński</strong> | AI Project Creator & VIBE Coding Specialist
             </p>
             <div className="flex flex-wrap gap-4 text-xs">
               <a href="/sitemap" className="text-ghost-white/60 hover:text-electric-cyan transition-colors" title="Mapa strony portfolio Tomasza Kotlińskiego">
