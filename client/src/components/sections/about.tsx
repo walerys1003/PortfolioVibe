@@ -40,7 +40,7 @@ export default function About() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="animate-on-scroll">
             <div className="card-holo rounded-2xl p-8">
-              <h3 className="text-2xl font-bold text-electric-cyan mb-6">Tomasz Kotliński - Historia i doświadczenie</h3>
+              <h3 className="text-2xl font-bold text-electric-cyan mb-6">Historia i doświadczenie</h3>
               <p className="text-lg mb-6 leading-relaxed">
                 Nazywam się <strong className="text-electric-cyan">Tomasz Kotliński</strong> i jestem AI Project Creator, który przełamał bariery tradycyjnego IT. Od lat obserwuję rynek technologiczny i widzę, jak wiele świetnych pomysłów nigdy nie dochodzi do realizacji z powodu astronomicznych kosztów wdrożenia.
               </p>
