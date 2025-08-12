@@ -496,6 +496,26 @@ export default function Projects() {
       statusColor: "bg-electric-cyan",
       technologies: ["Dermatology", "Cosmetology", "Skin Care"],
       progress: 80
+    },
+    {
+      id: 48,
+      name: "KosmetykiKonopne.pl",
+      description: "Testy i recenzje kosmetyków konopnych oraz przystępna baza wiedzy naukowej o składnikach (CBD/CBG) i ich działaniu.",
+      category: "lifestyle",
+      status: "KONCEPCJA",
+      statusColor: "bg-energy-orange",
+      technologies: ["Hemp Cosmetics", "Product Tests", "Scientific Insights"],
+      progress: 40
+    },
+    {
+      id: 49,
+      name: "SwiatErosa.pl",
+      description: "Recenzje gadżetów erotycznych i SexTech (AI w sferze seksualnej) oraz poradniki edukacyjne z naciskiem na bezpieczeństwo i świadomą seksualność.",
+      category: "lifestyle",
+      status: "KONCEPCJA",
+      statusColor: "bg-energy-orange",
+      technologies: ["Erotic Gadgets Reviews", "SexTech & AI", "Education & Safety"],
+      progress: 35
     }
   ];
 
@@ -510,7 +530,7 @@ export default function Projects() {
           <h2 className="text-6xl md:text-7xl font-space font-black mb-8 text-holo">
             Projekty
           </h2>
-          <p className="text-xl text-silver-gray">47 projektów z wykorzystaniem AI i VIBE Coding</p>
+          <p className="text-xl text-silver-gray">49 projektów z wykorzystaniem AI i VIBE Coding</p>
         </div>
         
         {/* Category Filters */}
@@ -578,7 +598,7 @@ export default function Projects() {
         {/* Stats */}
         <div className="grid md:grid-cols-4 gap-8 mt-16">
           <div className="text-center">
-            <div className="text-3xl font-space font-bold text-electric-cyan mb-2">47</div>
+            <div className="text-3xl font-space font-bold text-electric-cyan mb-2">49</div>
             <div className="text-sm text-silver-gray">Projektów</div>
           </div>
           <div className="text-center">
