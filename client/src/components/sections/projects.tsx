@@ -532,8 +532,8 @@ export default function Projects() {
       name: "CartRescue+",
       description: "Inteligentny system odzyskiwania porzuconych koszyków w e-commerce – SMS, push, kupony rabatowe i analiza przyczyn porzucania w jednym prostym narzędziu.",
       category: "ecommerce",
-      status: "KONCEPCJA",
-      statusColor: "bg-energy-orange",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["E-commerce", "Sales Recovery", "Automation"],
       progress: 5
     },
@@ -552,8 +552,8 @@ export default function Projects() {
       name: "BookMeNow",
       description: "Prosty terminarz online dla usługodawców – klienci widzą wolne terminy, rezerwują, płacą online i otrzymują automatyczne przypomnienia SMS.",
       category: "niszowe",
-      status: "KONCEPCJA",
-      statusColor: "bg-energy-orange",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["Scheduling", "Online Booking", "Service Automation"],
       progress: 5
     },
@@ -562,8 +562,8 @@ export default function Projects() {
       name: "StockSnap",
       description: "Aplikacja do szybkiej inwentaryzacji w małych sklepach – skan kodów telefonem, raporty rentowności i porównania sprzedaży w czasie rzeczywistym.",
       category: "ecommerce",
-      status: "KONCEPCJA",
-      statusColor: "bg-energy-orange",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["Retail", "Inventory", "Analytics"],
       progress: 5
     },
@@ -592,8 +592,8 @@ export default function Projects() {
       name: "NutriGenie",
       description: "Generator planów żywieniowych oparty na AI – uwzględnia alergie, preferencje i cele kaloryczne, tworzy jadłospisy i listy zakupów w kilka sekund.",
       category: "zdrowie",
-      status: "KONCEPCJA",
-      statusColor: "bg-energy-orange",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["Nutrition", "Meal Planning", "AI", "Health"],
       progress: 5
     },
@@ -602,8 +602,8 @@ export default function Projects() {
       name: "CashFlow Radar",
       description: "Dashboard do monitorowania płynności finansowej małych firm – prognozuje wpływy, alertuje o problemach i sugeruje działania naprawcze.",
       category: "niszowe",
-      status: "KONCEPCJA",
-      statusColor: "bg-energy-orange",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["Finance", "Cash Flow", "SMB Tools"],
       progress: 5
     },
@@ -612,10 +612,20 @@ export default function Projects() {
       name: "ReputaBot",
       description: "AI do obsługi opinii w Google i social media – generuje profesjonalne odpowiedzi na negatywne komentarze i monitoruje wszystkie platformy w jednym miejscu.",
       category: "ai",
-      status: "KONCEPCJA",
-      statusColor: "bg-energy-orange",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
       technologies: ["Reputation Management", "AI", "Communication", "Customer Care"],
       progress: 5
+    },
+    {
+      id: 60,
+      name: "Complaindly",
+      description: "AI analizuje zgłoszenia reklamacji i zapytań klientów, automatycznie kategoryzuje problemy oraz udziela gotowych odpowiedzi i rozwiązań. Integruje się z e-mail, Messengerem, Instagramem i czatem na stronie.",
+      category: "ai",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Customer Support", "Automation", "Complaint Management"],
+      progress: 60
     }
   ];
 
@@ -630,7 +640,7 @@ export default function Projects() {
           <h2 className="text-6xl md:text-7xl font-space font-black mb-8 text-holo">
             Projekty
           </h2>
-          <p className="text-xl text-silver-gray">59 projektów z wykorzystaniem AI i VIBE Coding</p>
+          <p className="text-xl text-silver-gray">60 projektów z wykorzystaniem AI i VIBE Coding</p>
         </div>
         
         {/* Category Filters */}
@@ -698,7 +708,7 @@ export default function Projects() {
         {/* Stats */}
         <div className="grid md:grid-cols-4 gap-8 mt-16">
           <div className="text-center">
-            <div className="text-3xl font-space font-bold text-electric-cyan mb-2">59</div>
+            <div className="text-3xl font-space font-bold text-electric-cyan mb-2">60</div>
             <div className="text-sm text-silver-gray">Projektów</div>
           </div>
           <div className="text-center">
