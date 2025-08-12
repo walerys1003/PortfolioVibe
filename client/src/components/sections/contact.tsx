@@ -51,7 +51,7 @@ export default function Contact() {
             Kontakt z Tomaszem Kotlińskim
           </h2>
           <p className="text-xl text-ghost-white max-w-3xl mx-auto mb-8">
-            Gotowy na rozpoczęcie współpracy? <strong>Tomasz Kotliński</strong> czeka na Twój projekt. 
+            Gotowy na rozpoczęcie współpracy? Czekam na Twój projekt. 
             Skontaktuj się już dziś i poznaj możliwości metodologii VIBE Coding w tworzeniu Twojego MVP lub aplikacji AI.
           </p>
         </div>
