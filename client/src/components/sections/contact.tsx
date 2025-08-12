@@ -48,9 +48,12 @@ export default function Contact() {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-responsive-5xl font-space font-bold mb-6 text-gradient">
-            Nawiążmy współpracę
+            Kontakt z Tomaszem Kotlińskim
           </h2>
-          <p className="text-xl text-silver-gray">Gotowy na stworzenie czegoś wyjątkowego?</p>
+          <p className="text-xl text-ghost-white max-w-3xl mx-auto mb-8">
+            Gotowy na rozpoczęcie współpracy? <strong>Tomasz Kotliński</strong> (Tomek Kotlinski) czeka na Twój projekt. 
+            Skontaktuj się już dziś i poznaj możliwości metodologii VIBE Coding w tworzeniu Twojego MVP lub aplikacji AI.
+          </p>
         </div>
         
         <div className="grid lg:grid-cols-2 gap-12">

@@ -638,9 +638,30 @@ export default function Projects() {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-6xl md:text-7xl font-space font-black mb-8 text-holo">
-            Projekty
+            Projekty Tomasza Kotlińskiego
           </h2>
-          <p className="text-xl text-silver-gray">60 projektów z wykorzystaniem AI i VIBE Coding</p>
+          <p className="text-xl text-ghost-white max-w-4xl mx-auto mb-12">
+            Ponad <strong className="text-electric-cyan">60 konceptów i projektów</strong> stworzonych przez <strong>Tomasza Kotlińskiego</strong> (Tomek Kotlinski) z wykorzystaniem AI i metodologii VIBE Coding. 
+            Każdy projekt to dowód na skuteczność innowacyjnego podejścia do tworzenia aplikacji webowych i MVP.
+          </p>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto mb-12">
+            <div className="text-center">
+              <div className="text-3xl font-bold text-electric-cyan">60+</div>
+              <div className="text-sm text-ghost-white/80">Projektów AI</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-neural-purple">8</div>
+              <div className="text-sm text-ghost-white/80">Kategorii</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-matrix-green">7-14</div>
+              <div className="text-sm text-ghost-white/80">Dni realizacji</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-energy-orange">2-4k</div>
+              <div className="text-sm text-ghost-white/80">PLN koszt MVP</div>
+            </div>
+          </div>
         </div>
         
         {/* Category Filters */}

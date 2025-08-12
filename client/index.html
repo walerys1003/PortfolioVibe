@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
     <title>Tomasz Kotliński - AI Project Creator & VIBE Coding Specialist</title>
     <meta name="description" content="Tomasz Kotliński - twórca kilkudziesięciu projektów AI, specjalista VIBE Coding. Aplikacje webowe, MVP, startupy w 7-14 dni za 2-4k PLN. Poznaj moje projekty i metodologię AI." />
-    <meta name="keywords" content="AI Project Creator, VIBE Coding, MVP development, aplikacje webowe, startupy, sztuczna inteligencja, development, React, TypeScript, Node.js, Tomasz Kotliński, AI developer Polska" />
+    <meta name="keywords" content="tomasz kotliński, tomek kotlinski, tomaszkotlinski, AI Project Creator, VIBE Coding, MVP development, aplikacje webowe, startupy, sztuczna inteligencja, development, React, TypeScript, Node.js, AI developer Polska, kotlin programming, full stack developer" />
     <meta name="author" content="Tomasz Kotliński" />
     <meta name="robots" content="index, follow" />
     <meta name="googlebot" content="index, follow" />
@@ -37,6 +37,10 @@
     <!-- Canonical URL -->
     <link rel="canonical" href="https://kotlinski.pl/" />
     
+    <!-- Language and region targeting -->
+    <link rel="alternate" hreflang="pl" href="https://kotlinski.pl/" />
+    <link rel="alternate" hreflang="x-default" href="https://kotlinski.pl/" />
+    
     <!-- Preconnect for performance -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,6 +56,129 @@
   </head>
   <body>
     <div id="root"></div>
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://kotlinski.pl/#person",
+          "name": "Tomasz Kotliński",
+          "alternateName": ["Tomek Kotlinski", "Tomasz Kotlinski"],
+          "url": "https://kotlinski.pl/",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://res.cloudinary.com/dreqn3t7e/image/upload/w_500,h_500,c_fill,f_webp,q_auto:good/v1750956043/ChatGPT_Image_26_cze_2025_18_39_02_hednaq.png",
+            "width": 500,
+            "height": 500
+          },
+          "description": "Tomasz Kotliński - AI Project Creator i VIBE Coding Specialist. Twórca ponad 60 innowacyjnych projektów AI, aplikacji webowych i MVP. Specjalista w dziedzinie sztucznej inteligencji, React, TypeScript i Node.js.",
+          "jobTitle": "AI Project Creator & VIBE Coding Specialist",
+          "knowsAbout": [
+            "Sztuczna inteligencja",
+            "VIBE Coding",
+            "MVP Development",
+            "React",
+            "TypeScript",
+            "Node.js",
+            "Aplikacje webowe",
+            "Startupy"
+          ],
+          "sameAs": [
+            "https://linkedin.com/in/tomasz-kotlinski",
+            "https://github.com/tomasz-kotlinski"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://kotlinski.pl/#website",
+          "url": "https://kotlinski.pl/",
+          "name": "Tomasz Kotliński - Portfolio",
+          "description": "Portfolio Tomasza Kotlińskiego - AI Project Creator i VIBE Coding Specialist. Ponad 60 projektów AI, aplikacji webowych i MVP.",
+          "inLanguage": "pl-PL",
+          "author": {
+            "@id": "https://kotlinski.pl/#person"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://kotlinski.pl/#organization",
+          "name": "Tomasz Kotliński - AI Development Services",
+          "url": "https://kotlinski.pl/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://kotlinski.pl/favicon-32x32.png"
+          },
+          "foundingDate": "2024",
+          "founder": {
+            "@id": "https://kotlinski.pl/#person"
+          },
+          "description": "Profesjonalne usługi tworzenia aplikacji AI, MVP i startupów przy użyciu metodologii VIBE Coding.",
+          "knowsAbout": [
+            "AI Development",
+            "MVP Creation",
+            "VIBE Coding",
+            "Web Applications",
+            "Startup Development"
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://kotlinski.pl/#breadcrumbs",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "WebPage",
+                "@id": "https://kotlinski.pl/",
+                "name": "Tomasz Kotliński - Strona główna"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "WebPage",
+                "@id": "https://kotlinski.pl/#about",
+                "name": "O Tomaszu Kotlińskim"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "WebPage",
+                "@id": "https://kotlinski.pl/#projects",
+                "name": "Projekty AI"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "WebPage",
+                "@id": "https://kotlinski.pl/#methodology",
+                "name": "Metodologia VIBE Coding"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "WebPage",
+                "@id": "https://kotlinski.pl/#contact",
+                "name": "Kontakt"
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    
     <script type="module" src="/src/main.tsx"></script>
     <!-- Mobile performance optimization -->
     <script>

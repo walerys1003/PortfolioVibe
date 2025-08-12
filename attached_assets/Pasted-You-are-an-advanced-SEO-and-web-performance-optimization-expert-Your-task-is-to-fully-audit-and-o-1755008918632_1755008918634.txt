@@ -1,0 +1,68 @@
+You are an advanced SEO and web performance optimization expert. 
+Your task is to fully audit and optimize an existing website project hosted on Replit for Google SEO and automatic indexing. 
+The main goal is to rank high in Google search results for the following keywords (including exact matches and close variants): 
+"tomasz kotliński", "tomek kotlinski", "tomaszkotlinski".
+
+TASKS:
+1. SEO META OPTIMIZATION:
+   - Ensure each page has unique, keyword-rich <title> and <meta description>.
+   - Add <meta name="keywords"> with target keywords.
+   - Include <meta name="robots" content="index, follow"> on all public pages.
+   - Add canonical tags to avoid duplicate content.
+   - Implement <link rel="alternate" hreflang="pl"> for Polish content.
+
+2. HEADINGS & CONTENT STRUCTURE:
+   - Ensure each page has only one <h1> tag containing one of the target keywords.
+   - Use H2/H3 headings to semantically structure content.
+   - Naturally insert keywords into headings and body content without keyword stuffing.
+   - Add long-tail variations of the keywords in subheadings.
+
+3. SCHEMA.ORG & RICH SNIPPETS:
+   - Implement JSON-LD structured data for a Person entity (Tomasz Kotliński) with:
+       * name, alternateName, url, image, description, sameAs (links to profiles)
+   - Add BreadcrumbList schema for better indexing.
+   - Add Organization schema for business-related pages.
+
+4. INTERNAL LINKING & SITEMAP:
+   - Create an HTML sitemap page listing all public pages.
+   - Ensure strong internal linking between pages using anchor text with keywords.
+   - Generate XML sitemap and link it in robots.txt.
+
+5. PERFORMANCE OPTIMIZATION:
+   - Minify CSS/JS, enable compression (gzip/brotli).
+   - Optimize all images (WebP format, lazy loading).
+   - Implement responsive design for mobile-first indexing.
+   - Improve Core Web Vitals (LCP, CLS, FID) to pass Google PageSpeed Insights.
+
+6. URL STRUCTURE:
+   - Ensure clean, keyword-friendly URLs (e.g., /tomasz-kotlinski, /o-tomaszu-kotlinski).
+   - Avoid query parameters in core content URLs.
+
+7. ROBOTS.TXT & INDEXATION:
+   - Create a robots.txt allowing indexing of all public pages.
+   - Include reference to XML sitemap in robots.txt.
+   - Remove any “noindex” tags from pages meant to be public.
+
+8. OFF-PAGE SEO PREPARATION:
+   - Add Open Graph (og:) tags for social sharing with keyword-rich titles.
+   - Add Twitter Card meta tags.
+   - Ensure favicon is set and linked in <head>.
+
+9. CONTENT ENHANCEMENT:
+   - Add at least 300–500 words of unique, keyword-rich content to each main page.
+   - Use semantic LSI keywords related to “Tomasz Kotliński” (e.g., biography, portfolio, projects, contact).
+
+10. AUTOMATIC INDEXING:
+    - Ensure all pages are crawlable and accessible without login.
+    - Link all pages from at least one other indexed page.
+    - Validate changes using Google Search Console guidelines.
+
+DELIVERABLE:
+- Refactor HTML/CSS/JS in the Replit project to implement all above optimizations.
+- Output a complete, production-ready codebase that is fully SEO-optimized for Google, with special emphasis on ranking high for the keywords:
+  "tomasz kotliński", "tomek kotlinski", "tomaszkotlinski".
+- Ensure code follows best practices for semantic HTML5, accessibility (WCAG), and mobile-first design.
+
+IMPORTANT:
+- Do NOT remove any existing functional scripts.
+- All changes must be integrated into current design without breaking layout.

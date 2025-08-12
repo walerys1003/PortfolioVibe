@@ -1,26 +1,63 @@
 {
-  "name": "Tomasz Kotliński - AI Project Creator",
-  "short_name": "Kotliński AI",
-  "description": "Portfolio Tomasza Kotlińskiego - AI Project Creator & VIBE Coding Specialist",
+  "name": "Tomasz Kotliński - AI Project Creator & VIBE Coding Specialist",
+  "short_name": "Tomasz Kotliński",
+  "description": "Portfolio Tomasza Kotlińskiego (Tomek Kotlinski) - AI Project Creator i VIBE Coding Specialist. Ponad 60 projektów AI, aplikacji webowych i MVP.",
   "start_url": "/",
   "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#00d4ff",
   "orientation": "portrait-primary",
-  "theme_color": "#0a0a0a",
-  "background_color": "#1a1a2e",
+  "lang": "pl",
+  "dir": "ltr",
+  "scope": "/",
   "icons": [
     {
-      "src": "/icon-192x192.png",
+      "src": "/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/android-chrome-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/icon-512x512.png",
-      "sizes": "512x512", 
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
     }
   ],
-  "categories": ["portfolio", "technology", "ai"],
-  "lang": "pl-PL"
+  "keywords": ["tomasz kotliński", "tomek kotlinski", "tomaszkotlinski", "AI Project Creator", "VIBE Coding", "MVP development", "React", "TypeScript", "Node.js", "aplikacje webowe", "startupy", "sztuczna inteligencja"],
+  "categories": ["productivity", "developer", "portfolio", "ai"],
+  "screenshots": [
+    {
+      "src": "/screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Portfolio Tomasza Kotlińskiego - widok desktop"
+    },
+    {
+      "src": "/screenshot-mobile.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Portfolio Tomasza Kotlińskiego - widok mobile"
+    }
+  ]
 }

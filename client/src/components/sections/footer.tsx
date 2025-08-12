@@ -12,7 +12,9 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-8">
           {/* Kolumna 1 - O mnie */}
           <div>
-            <h3 className="text-xl font-space font-bold mb-4 text-holo">Tomasz Kotliński</h3>
+            <h3 className="text-xl font-space font-bold mb-4 text-holo">
+              <a href="/" title="Portfolio Tomasza Kotlińskiego - strona główna">Tomasz Kotliński</a>
+            </h3>
             <p className="text-sm text-electric-cyan mb-3">
               AI Project Creator & VIBE Coding Specialist
             </p>
@@ -20,7 +22,8 @@ export default function Footer() {
               "Promptuję. Wdrażam. Sprzedaję."
             </p>
             <p className="text-xs text-silver-gray leading-relaxed">
-              Przełamuje bariery IT, tworząc aplikacje przy małych budżetach dzięki narzędziom AI. Pomagam realizować pomysły bez przepłacania agencjom.
+              <strong>Tomek Kotlinski</strong> przełamuje bariery IT, tworząc aplikacje przy małych budżetach dzięki narzędziom AI. 
+              Pomagam realizować pomysły bez przepłacania agencjom. Portfolio: 60+ projektów w 8 kategoriach.
             </p>
           </div>
           
@@ -136,14 +139,31 @@ export default function Footer() {
           </div>
         </div>
         
-        {/* Copyright */}
+        {/* Copyright i SEO Links */}
         <div className="border-t border-gray-800 mt-12 pt-6">
-          <div className="text-center">
-            <p className="text-sm text-silver-gray">
-              © 2025 Tomasz Kotliński | AI Project Creator
+          <div className="flex flex-col md:flex-row justify-between items-center">
+            <p className="text-sm text-silver-gray mb-4 md:mb-0">
+              © 2025 <strong>Tomasz Kotliński</strong> (Tomek Kotlinski) | AI Project Creator & VIBE Coding Specialist
             </p>
-
-
+            <div className="flex flex-wrap gap-4 text-xs">
+              <a href="/sitemap" className="text-ghost-white/60 hover:text-electric-cyan transition-colors" title="Mapa strony portfolio Tomasza Kotlińskiego">
+                Mapa strony
+              </a>
+              <a href="/sitemap.xml" className="text-ghost-white/60 hover:text-electric-cyan transition-colors" title="XML Sitemap">
+                XML Sitemap
+              </a>
+              <a href="/robots.txt" className="text-ghost-white/60 hover:text-electric-cyan transition-colors" title="Robots.txt">
+                Robots.txt
+              </a>
+              <a href="/tomasz-kotlinski" className="text-ghost-white/60 hover:text-electric-cyan transition-colors" title="Pełny profil Tomasza Kotlińskiego">
+                Profil
+              </a>
+            </div>
+          </div>
+          <div className="text-center mt-4">
+            <p className="text-xs text-ghost-white/50">
+              Portfolio <strong>Tomasza Kotlińskiego</strong> - 60+ projektów AI, metodologia VIBE Coding, React, TypeScript, Node.js
+            </p>
           </div>
         </div>
       </div>
