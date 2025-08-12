@@ -29,7 +29,7 @@ export default function Projects() {
     },
     {
       id: 2,
-      name: "BudJob.pl",
+      name: "BudJob",
       description: "Aplikacja ogłoszeniowa dla branży budowlanej z ogłoszeniami lokalnymi i zagranicznymi.",
       category: "rekrutacja",
       status: "MVP",
@@ -39,7 +39,7 @@ export default function Projects() {
     },
     {
       id: 3,
-      name: "HorecaWork.pl",
+      name: "HorecaWork",
       description: "Platforma dla branży gastronomiczno-hotelarskiej. Sezonowe i stałe oferty bez CV.",
       category: "rekrutacja",
       status: "MVP",
@@ -79,7 +79,7 @@ export default function Projects() {
     },
     {
       id: 7,
-      name: "TirJob.pl",
+      name: "TirJob",
       description: "Portal dla kierowców C/CE z ofertami krajowymi i zagranicznymi oraz blogiem.",
       category: "portale",
       status: "LIVE",
@@ -89,7 +89,7 @@ export default function Projects() {
     },
     {
       id: 8,
-      name: "PracaWHotelu.pl",
+      name: "PracaWHotelu",
       description: "Ogłoszenia dla pracowników hoteli w Polsce i Europie z pakietami promocyjnymi.",
       category: "rekrutacja",
       status: "MVP",
@@ -171,7 +171,7 @@ export default function Projects() {
     },
     {
       id: 16,
-      name: "ZnaneLeki.com",
+      name: "ZnaneLeki",
       description: "Baza leków z opisami, opiniami i integracją z porównywarką aptek.",
       category: "zdrowie",
       status: "MVP",
@@ -181,7 +181,7 @@ export default function Projects() {
     },
     {
       id: 17,
-      name: "ZnaneKosmetyki.pl",
+      name: "ZnaneKosmetyki",
       description: "Portal kosmetyczny z rankingami, recenzjami INCI i współpracą z influencerami.",
       category: "portale",
       status: "LIVE",
@@ -327,7 +327,7 @@ export default function Projects() {
     },
     {
       id: 31,
-      name: "TrenujLepiej.pl",
+      name: "TrenujLepiej",
       description: "Platforma sportowa z bazą ćwiczeń, webinarami i indywidualnym prowadzeniem.",
       category: "edukacja",
       status: "MVP",
@@ -337,7 +337,7 @@ export default function Projects() {
     },
     {
       id: 32,
-      name: "MiejscaMarzeń.pl",
+      name: "MiejscaMarzen",
       description: "Platforma podróży duchowych i retreatów z przewodnikami i blogami.",
       category: "edukacja",
       status: "MVP",
@@ -347,7 +347,7 @@ export default function Projects() {
     },
     {
       id: 33,
-      name: "MagicPagesAI.com",
+      name: "MagicPagesAI",
       description: "Generator książek terapeutycznych przez AI z wydrukiem i PDF.",
       category: "edukacja",
       status: "MVP",
@@ -369,7 +369,7 @@ export default function Projects() {
     // ⚪ LIFESTYLE, HOBBY, SPOŁECZNOŚĆ
     {
       id: 35,
-      name: "HomosOnly.pl",
+      name: "HomosOnly",
       description: "Portal społecznościowy LGBTQ+ z forum, blogiem i kontami premium.",
       category: "portale",
       status: "LIVE",
@@ -389,7 +389,7 @@ export default function Projects() {
     },
     {
       id: 37,
-      name: "Artnascianie.pl",
+      name: "ArtnaScianie",
       description: "Galeria obrazów AI na płótnie z e-commerce i strategią Instagramową.",
       category: "lifestyle",
       status: "MVP",
@@ -409,7 +409,7 @@ export default function Projects() {
     },
     {
       id: 39,
-      name: "KulinarnaPolska.pl",
+      name: "KulinarnaPolska",
       description: "Portal z przepisami, testami sprzętu i współpracą z influencerami kulinarnymi.",
       category: "lifestyle",
       status: "MVP",
@@ -419,7 +419,7 @@ export default function Projects() {
     },
     {
       id: 40,
-      name: "MamaTestuje.com",
+      name: "MamaTestuje",
       description: "Portal parentingowy i baby-tech z recenzjami produktów dla mam, dzieci i niemowląt.",
       category: "portale",
       status: "LIVE",
@@ -429,7 +429,7 @@ export default function Projects() {
     },
     {
       id: 41,
-      name: "ZnaneKosmetyki.pl",
+      name: "ZnaneKosmetyki",
       description: "Portal o kosmetykach i pielęgnacji z recenzjami, testami i poradami dla świadomych konsumentów.",
       category: "lifestyle",
       status: "MVP",
@@ -439,7 +439,7 @@ export default function Projects() {
     },
     {
       id: 42,
-      name: "OceniamyLeki.com",
+      name: "OceniamyLeki",
       description: "Serwis z opiniami o lekach OTC i wyrobach medycznych, wraz z poradami zdrowotnymi.",
       category: "zdrowie",
       status: "MVP",
@@ -449,7 +449,7 @@ export default function Projects() {
     },
     {
       id: 43,
-      name: "ZnaneSuple.pl",
+      name: "ZnaneSuple",
       description: "Platforma o suplementacji – recenzje, porównania i wiedza ekspercka.",
       category: "zdrowie",
       status: "MVP",
@@ -459,7 +459,7 @@ export default function Projects() {
     },
     {
       id: 44,
-      name: "NowaUroda.com",
+      name: "NowaUroda",
       description: "Portal o medycynie estetycznej z artykułami, poradami i przeglądem zabiegów.",
       category: "lifestyle",
       status: "MVP",
@@ -469,7 +469,7 @@ export default function Projects() {
     },
     {
       id: 45,
-      name: "ChirurgiaPiekna.pl",
+      name: "ChirurgiaPiekna",
       description: "Serwis o chirurgii plastycznej – poradniki, opisy zabiegów i inspiracje.",
       category: "lifestyle",
       status: "MVP",
@@ -479,7 +479,7 @@ export default function Projects() {
     },
     {
       id: 46,
-      name: "Dentivo.pl",
+      name: "Dentivo",
       description: "Portal o stomatologii estetycznej i nowoczesnych metodach leczenia zębów.",
       category: "zdrowie",
       status: "MVP",
@@ -489,7 +489,7 @@ export default function Projects() {
     },
     {
       id: 47,
-      name: "DermaGlow.pl",
+      name: "DermaGlow",
       description: "Serwis o dermatologii i kosmetologii z poradami, artykułami i recenzjami zabiegów.",
       category: "lifestyle",
       status: "MVP",
@@ -499,7 +499,7 @@ export default function Projects() {
     },
     {
       id: 48,
-      name: "KosmetykiKonopne.pl",
+      name: "KosmetykiKonopne",
       description: "Testy i recenzje kosmetyków konopnych oraz przystępna baza wiedzy naukowej o składnikach (CBD/CBG) i ich działaniu.",
       category: "lifestyle",
       status: "KONCEPCJA",
@@ -509,7 +509,7 @@ export default function Projects() {
     },
     {
       id: 49,
-      name: "SwiatErosa.pl",
+      name: "SwiatErosa",
       description: "Recenzje gadżetów erotycznych i SexTech (AI w sferze seksualnej) oraz poradniki edukacyjne z naciskiem na bezpieczeństwo i świadomą seksualność.",
       category: "lifestyle",
       status: "KONCEPCJA",
