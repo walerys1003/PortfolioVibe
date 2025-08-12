@@ -516,6 +516,106 @@ export default function Projects() {
       statusColor: "bg-energy-orange",
       technologies: ["Erotic Gadgets Reviews", "SexTech & AI", "Education & Safety"],
       progress: 35
+    },
+    {
+      id: 50,
+      name: "JPK Shield",
+      description: "Koncepcja: Aplikacja SaaS do automatycznej walidacji plików JPK przed wysyłką – wykrywa błędy merytoryczne, sugeruje poprawki i integruje się z popularnymi systemami księgowymi.",
+      category: "niszowe",
+      status: "KONCEPCJA",
+      statusColor: "bg-energy-orange",
+      technologies: ["Accounting", "Compliance", "Tax Validation"],
+      progress: 0
+    },
+    {
+      id: 51,
+      name: "CartRescue+",
+      description: "Koncepcja: Inteligentny system odzyskiwania porzuconych koszyków w e-commerce – SMS, push, kupony rabatowe i analiza przyczyn porzucania w jednym prostym narzędziu.",
+      category: "ecommerce",
+      status: "KONCEPCJA",
+      statusColor: "bg-energy-orange",
+      technologies: ["E-commerce", "Sales Recovery", "Automation"],
+      progress: 5
+    },
+    {
+      id: 52,
+      name: "SwiftInvoice",
+      description: "Koncepcja: Superszybka aplikacja mobilna do fakturowania – minimalny interfejs, tryb offline i ładowanie w 2 sekundy, bez zbędnych funkcji.",
+      category: "niszowe",
+      status: "KONCEPCJA",
+      statusColor: "bg-energy-orange",
+      technologies: ["Mobile", "Business", "Invoicing", "Productivity"],
+      progress: 0
+    },
+    {
+      id: 53,
+      name: "BookMeNow",
+      description: "Koncepcja: Prosty terminarz online dla usługodawców – klienci widzą wolne terminy, rezerwują, płacą online i otrzymują automatyczne przypomnienia SMS.",
+      category: "niszowe",
+      status: "KONCEPCJA",
+      statusColor: "bg-energy-orange",
+      technologies: ["Scheduling", "Online Booking", "Service Automation"],
+      progress: 5
+    },
+    {
+      id: 54,
+      name: "StockSnap",
+      description: "Koncepcja: Aplikacja do szybkiej inwentaryzacji w małych sklepach – skan kodów telefonem, raporty rentowności i porównania sprzedaży w czasie rzeczywistym.",
+      category: "ecommerce",
+      status: "KONCEPCJA",
+      statusColor: "bg-energy-orange",
+      technologies: ["Retail", "Inventory", "Analytics"],
+      progress: 5
+    },
+    {
+      id: 55,
+      name: "PolZap",
+      description: "Koncepcja: Polska alternatywa dla Zapier – proste integracje między lokalnymi systemami (księgowość, banki, e-mail) i gotowe szablony automatyzacji.",
+      category: "ai",
+      status: "KONCEPCJA",
+      statusColor: "bg-energy-orange",
+      technologies: ["Automation", "Integrations", "Freelance Tools"],
+      progress: 0
+    },
+    {
+      id: 56,
+      name: "TimeWise AI",
+      description: "Koncepcja: Aplikacja do automatycznego śledzenia czasu dla prawników i konsultantów – wykrywa aktywność, raportuje i generuje faktury z dokładnym rozliczeniem.",
+      category: "ai",
+      status: "KONCEPCJA",
+      statusColor: "bg-energy-orange",
+      technologies: ["Time Tracking", "AI", "Productivity", "Billing"],
+      progress: 0
+    },
+    {
+      id: 57,
+      name: "NutriGenie",
+      description: "Koncepcja: Generator planów żywieniowych oparty na AI – uwzględnia alergie, preferencje i cele kaloryczne, tworzy jadłospisy i listy zakupów w kilka sekund.",
+      category: "zdrowie",
+      status: "KONCEPCJA",
+      statusColor: "bg-energy-orange",
+      technologies: ["Nutrition", "Meal Planning", "AI", "Health"],
+      progress: 5
+    },
+    {
+      id: 58,
+      name: "CashFlow Radar",
+      description: "Koncepcja: Dashboard do monitorowania płynności finansowej małych firm – prognozuje wpływy, alertuje o problemach i sugeruje działania naprawcze.",
+      category: "niszowe",
+      status: "KONCEPCJA",
+      statusColor: "bg-energy-orange",
+      technologies: ["Finance", "Cash Flow", "SMB Tools"],
+      progress: 5
+    },
+    {
+      id: 59,
+      name: "ReputaBot",
+      description: "Koncepcja: AI do obsługi opinii w Google i social media – generuje profesjonalne odpowiedzi na negatywne komentarze i monitoruje wszystkie platformy w jednym miejscu.",
+      category: "ai",
+      status: "KONCEPCJA",
+      statusColor: "bg-energy-orange",
+      technologies: ["Reputation Management", "AI", "Communication", "Customer Care"],
+      progress: 5
     }
   ];
 
@@ -530,7 +630,7 @@ export default function Projects() {
           <h2 className="text-6xl md:text-7xl font-space font-black mb-8 text-holo">
             Projekty
           </h2>
-          <p className="text-xl text-silver-gray">49 projektów z wykorzystaniem AI i VIBE Coding</p>
+          <p className="text-xl text-silver-gray">59 projektów z wykorzystaniem AI i VIBE Coding</p>
         </div>
         
         {/* Category Filters */}
@@ -598,7 +698,7 @@ export default function Projects() {
         {/* Stats */}
         <div className="grid md:grid-cols-4 gap-8 mt-16">
           <div className="text-center">
-            <div className="text-3xl font-space font-bold text-electric-cyan mb-2">49</div>
+            <div className="text-3xl font-space font-bold text-electric-cyan mb-2">59</div>
             <div className="text-sm text-silver-gray">Projektów</div>
           </div>
           <div className="text-center">
