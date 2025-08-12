@@ -420,12 +420,82 @@ export default function Projects() {
     {
       id: 40,
       name: "MamaTestuje.com",
-      description: "Portal parentingowy z testami i recenzjami produktów dla niemowląt i dzieci.",
+      description: "Portal parentingowy i baby-tech z recenzjami produktów dla mam, dzieci i niemowląt.",
       category: "portale",
       status: "LIVE",
       statusColor: "bg-matrix-green",
-      technologies: ["Parenting Portal", "Product Tests", "Baby Reviews"],
-      progress: 95
+      technologies: ["Parenting", "Baby-Tech", "Product Reviews"],
+      progress: 80
+    },
+    {
+      id: 41,
+      name: "ZnaneKosmetyki.pl",
+      description: "Portal o kosmetykach i pielęgnacji z recenzjami, testami i poradami dla świadomych konsumentów.",
+      category: "lifestyle",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Cosmetics Reviews", "Beauty Tips", "Product Tests"],
+      progress: 85
+    },
+    {
+      id: 42,
+      name: "OceniamyLeki.com",
+      description: "Serwis z opiniami o lekach OTC i wyrobach medycznych, wraz z poradami zdrowotnymi.",
+      category: "zdrowie",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["OTC Drugs", "Medical Devices", "Health Advice"],
+      progress: 85
+    },
+    {
+      id: 43,
+      name: "ZnaneSuple.pl",
+      description: "Platforma o suplementacji – recenzje, porównania i wiedza ekspercka.",
+      category: "zdrowie",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Supplements", "Health & Wellness", "Product Comparisons"],
+      progress: 80
+    },
+    {
+      id: 44,
+      name: "NowaUroda.com",
+      description: "Portal o medycynie estetycznej z artykułami, poradami i przeglądem zabiegów.",
+      category: "lifestyle",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Aesthetic Medicine", "Beauty Treatments", "Expert Advice"],
+      progress: 75
+    },
+    {
+      id: 45,
+      name: "ChirurgiaPiekna.pl",
+      description: "Serwis o chirurgii plastycznej – poradniki, opisy zabiegów i inspiracje.",
+      category: "lifestyle",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Plastic Surgery", "Procedures", "Guides"],
+      progress: 70
+    },
+    {
+      id: 46,
+      name: "Dentivo.pl",
+      description: "Portal o stomatologii estetycznej i nowoczesnych metodach leczenia zębów.",
+      category: "zdrowie",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Aesthetic Dentistry", "Dental Care", "Smile Design"],
+      progress: 75
+    },
+    {
+      id: 47,
+      name: "DermaGlow.pl",
+      description: "Serwis o dermatologii i kosmetologii z poradami, artykułami i recenzjami zabiegów.",
+      category: "lifestyle",
+      status: "MVP",
+      statusColor: "bg-electric-cyan",
+      technologies: ["Dermatology", "Cosmetology", "Skin Care"],
+      progress: 80
     }
   ];
 
@@ -440,7 +510,7 @@ export default function Projects() {
           <h2 className="text-6xl md:text-7xl font-space font-black mb-8 text-holo">
             Projekty
           </h2>
-          <p className="text-xl text-silver-gray">40 projektów z wykorzystaniem AI i VIBE Coding</p>
+          <p className="text-xl text-silver-gray">47 projektów z wykorzystaniem AI i VIBE Coding</p>
         </div>
         
         {/* Category Filters */}
@@ -508,7 +578,7 @@ export default function Projects() {
         {/* Stats */}
         <div className="grid md:grid-cols-4 gap-8 mt-16">
           <div className="text-center">
-            <div className="text-3xl font-space font-bold text-electric-cyan mb-2">40</div>
+            <div className="text-3xl font-space font-bold text-electric-cyan mb-2">47</div>
             <div className="text-sm text-silver-gray">Projektów</div>
           </div>
           <div className="text-center">
