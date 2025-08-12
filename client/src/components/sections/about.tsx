@@ -47,7 +47,7 @@ export default function About() {
               <p className="text-lg mb-6 leading-relaxed">
                 Jako <strong className="text-neural-purple">VIBE Coding Specialist</strong>, postanowiłem to zmienić. Wykorzystując potęgę sztucznej inteligencji i rewolucyjnych narzędzi VIBE Coding, tworzę koncepcje innowacyjnych projektów online i wdrażam je w sposób, który jeszcze kilka lat temu wydawał się niemożliwy.
               </p>
-              <h3 className="text-xl font-semibold text-matrix-green mb-4">Dlaczego?</h3>
+              <h3 className="text-xl font-semibold text-matrix-green mb-4">Dlaczego VIBE Coding?</h3>
               <p className="text-lg mb-6 leading-relaxed">
                 Portfolio obejmuje ponad 60 projektów w 8 różnych kategoriach - od aplikacji rekrutacyjnych, przez portale zdrowotne, aż po zaawansowane systemy AI. Każdy projekt to dowód na skuteczność metodologii VIBE Coding.
               </p>
