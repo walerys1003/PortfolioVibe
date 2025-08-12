@@ -32,7 +32,7 @@ export default function About() {
             Kim jestem i co robię
           </h2>
           <p className="text-xl text-ghost-white max-w-4xl mx-auto leading-relaxed">
-            <strong>Tomasz Kotliński</strong> (znany również jako <strong>Tomek Kotlinski</strong>) - AI Project Creator i VIBE Coding Specialist. 
+            <strong>Tomasz Kotliński</strong> - AI Project Creator i VIBE Coding Specialist. 
             Tworzę innowacyjne aplikacje webowe, MVP i startupy przy użyciu sztucznej inteligencji w rekordowym czasie.
           </p>
         </div>
