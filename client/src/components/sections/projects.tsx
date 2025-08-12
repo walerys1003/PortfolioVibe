@@ -419,7 +419,7 @@ export default function Projects() {
     },
     {
       id: 40,
-      name: "MamaTestuje.pl",
+      name: "MamaTestuje.com",
       description: "Portal parentingowy z testami i recenzjami produktów dla niemowląt i dzieci.",
       category: "portale",
       status: "LIVE",
