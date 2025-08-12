@@ -520,7 +520,7 @@ export default function Projects() {
     {
       id: 50,
       name: "JPK Shield",
-      description: "Koncepcja: Aplikacja SaaS do automatycznej walidacji plików JPK przed wysyłką – wykrywa błędy merytoryczne, sugeruje poprawki i integruje się z popularnymi systemami księgowymi.",
+      description: "Aplikacja SaaS do automatycznej walidacji plików JPK przed wysyłką – wykrywa błędy merytoryczne, sugeruje poprawki i integruje się z popularnymi systemami księgowymi.",
       category: "niszowe",
       status: "KONCEPCJA",
       statusColor: "bg-energy-orange",
@@ -530,7 +530,7 @@ export default function Projects() {
     {
       id: 51,
       name: "CartRescue+",
-      description: "Koncepcja: Inteligentny system odzyskiwania porzuconych koszyków w e-commerce – SMS, push, kupony rabatowe i analiza przyczyn porzucania w jednym prostym narzędziu.",
+      description: "Inteligentny system odzyskiwania porzuconych koszyków w e-commerce – SMS, push, kupony rabatowe i analiza przyczyn porzucania w jednym prostym narzędziu.",
       category: "ecommerce",
       status: "KONCEPCJA",
       statusColor: "bg-energy-orange",
@@ -540,7 +540,7 @@ export default function Projects() {
     {
       id: 52,
       name: "SwiftInvoice",
-      description: "Koncepcja: Superszybka aplikacja mobilna do fakturowania – minimalny interfejs, tryb offline i ładowanie w 2 sekundy, bez zbędnych funkcji.",
+      description: "Superszybka aplikacja mobilna do fakturowania – minimalny interfejs, tryb offline i ładowanie w 2 sekundy, bez zbędnych funkcji.",
       category: "niszowe",
       status: "KONCEPCJA",
       statusColor: "bg-energy-orange",
@@ -550,7 +550,7 @@ export default function Projects() {
     {
       id: 53,
       name: "BookMeNow",
-      description: "Koncepcja: Prosty terminarz online dla usługodawców – klienci widzą wolne terminy, rezerwują, płacą online i otrzymują automatyczne przypomnienia SMS.",
+      description: "Prosty terminarz online dla usługodawców – klienci widzą wolne terminy, rezerwują, płacą online i otrzymują automatyczne przypomnienia SMS.",
       category: "niszowe",
       status: "KONCEPCJA",
       statusColor: "bg-energy-orange",
@@ -560,7 +560,7 @@ export default function Projects() {
     {
       id: 54,
       name: "StockSnap",
-      description: "Koncepcja: Aplikacja do szybkiej inwentaryzacji w małych sklepach – skan kodów telefonem, raporty rentowności i porównania sprzedaży w czasie rzeczywistym.",
+      description: "Aplikacja do szybkiej inwentaryzacji w małych sklepach – skan kodów telefonem, raporty rentowności i porównania sprzedaży w czasie rzeczywistym.",
       category: "ecommerce",
       status: "KONCEPCJA",
       statusColor: "bg-energy-orange",
@@ -570,7 +570,7 @@ export default function Projects() {
     {
       id: 55,
       name: "PolZap",
-      description: "Koncepcja: Polska alternatywa dla Zapier – proste integracje między lokalnymi systemami (księgowość, banki, e-mail) i gotowe szablony automatyzacji.",
+      description: "Polska alternatywa dla Zapier – proste integracje między lokalnymi systemami (księgowość, banki, e-mail) i gotowe szablony automatyzacji.",
       category: "ai",
       status: "KONCEPCJA",
       statusColor: "bg-energy-orange",
@@ -580,7 +580,7 @@ export default function Projects() {
     {
       id: 56,
       name: "TimeWise AI",
-      description: "Koncepcja: Aplikacja do automatycznego śledzenia czasu dla prawników i konsultantów – wykrywa aktywność, raportuje i generuje faktury z dokładnym rozliczeniem.",
+      description: "Aplikacja do automatycznego śledzenia czasu dla prawników i konsultantów – wykrywa aktywność, raportuje i generuje faktury z dokładnym rozliczeniem.",
       category: "ai",
       status: "KONCEPCJA",
       statusColor: "bg-energy-orange",
@@ -590,7 +590,7 @@ export default function Projects() {
     {
       id: 57,
       name: "NutriGenie",
-      description: "Koncepcja: Generator planów żywieniowych oparty na AI – uwzględnia alergie, preferencje i cele kaloryczne, tworzy jadłospisy i listy zakupów w kilka sekund.",
+      description: "Generator planów żywieniowych oparty na AI – uwzględnia alergie, preferencje i cele kaloryczne, tworzy jadłospisy i listy zakupów w kilka sekund.",
       category: "zdrowie",
       status: "KONCEPCJA",
       statusColor: "bg-energy-orange",
@@ -600,7 +600,7 @@ export default function Projects() {
     {
       id: 58,
       name: "CashFlow Radar",
-      description: "Koncepcja: Dashboard do monitorowania płynności finansowej małych firm – prognozuje wpływy, alertuje o problemach i sugeruje działania naprawcze.",
+      description: "Dashboard do monitorowania płynności finansowej małych firm – prognozuje wpływy, alertuje o problemach i sugeruje działania naprawcze.",
       category: "niszowe",
       status: "KONCEPCJA",
       statusColor: "bg-energy-orange",
@@ -610,7 +610,7 @@ export default function Projects() {
     {
       id: 59,
       name: "ReputaBot",
-      description: "Koncepcja: AI do obsługi opinii w Google i social media – generuje profesjonalne odpowiedzi na negatywne komentarze i monitoruje wszystkie platformy w jednym miejscu.",
+      description: "AI do obsługi opinii w Google i social media – generuje profesjonalne odpowiedzi na negatywne komentarze i monitoruje wszystkie platformy w jednym miejscu.",
       category: "ai",
       status: "KONCEPCJA",
       statusColor: "bg-energy-orange",
