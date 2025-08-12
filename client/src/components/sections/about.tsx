@@ -49,7 +49,7 @@ export default function About() {
               </p>
               <h3 className="text-xl font-semibold text-matrix-green mb-4">Dlaczego Tomek Kotlinski?</h3>
               <p className="text-lg mb-6 leading-relaxed">
-                Portfolio <strong>Tomasza Kotlińskiego</strong> obejmuje ponad 60 projektów w 8 różnych kategoriach - od aplikacji rekrutacyjnych, przez portale zdrowotne, aż po zaawansowane systemy AI. Każdy projekt to dowód na skuteczność metodologii VIBE Coding.
+                Portfolio <strong>T</strong> obejmuje ponad 60 projektów w 8 różnych kategoriach - od aplikacji rekrutacyjnych, przez portale zdrowotne, aż po zaawansowane systemy AI. Każdy projekt to dowód na skuteczność metodologii VIBE Coding.
               </p>
               <blockquote className="text-xl font-medium text-gradient border-l-4 border-electric-cyan pl-6 my-8">
                 "Nie jestem programistą. Ale jestem twórcą projektów, które działają. AI to mój zespół, a wyobraźnia – jedyne ograniczenie."
