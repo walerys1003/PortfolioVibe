@@ -7,7 +7,7 @@ export const servicesStructuredData = {
     "@type": "Person",
     "name": "Tomasz Kotliński",
     "alternateName": "Tomek Kotlinski",
-    "url": "https://kotlinski.pl/",
+    "url": "https://tomaszkotlinski.eu/",
     "jobTitle": "AI Project Creator & VIBE Coding Specialist",
     "knowsAbout": [
       "AI Development",
