@@ -4,7 +4,7 @@ export const websiteStructuredData = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   "name": "Tomasz Kotliński Portfolio",
-  "url": "https://kotlinski.pl",
+  "url": "https://tomaszkotlinski.eu",
   "description": "Portfolio Tomasza Kotlińskiego - AI Project Creator & VIBE Coding Specialist. Tworzenie aplikacji webowych, MVP i startupów za pomocą sztucznej inteligencji.",
   "inLanguage": "pl",
   "author": {
@@ -17,8 +17,8 @@ export const organizationStructuredData = {
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "Tomasz Kotliński - AI Development",
-  "url": "https://kotlinski.pl",
-  "logo": "https://kotlinski.pl/logo.png",
+  "url": "https://tomaszkotlinski.eu",
+  "logo": "https://tomaszkotlinski.eu/logo.png",
   "description": "Specjalista w tworzeniu aplikacji webowych, MVP i startupów przy użyciu sztucznej inteligencji i metodologii VIBE Coding.",
   "founder": {
     "@type": "Person",
@@ -40,8 +40,8 @@ export const personStructuredData = {
   "name": "Tomasz Kotliński",
   "jobTitle": "AI Project Creator & VIBE Coding Specialist",
   "description": "Twórca kilkudziesięciu projektów AI, specjalista w szybkim prototypowaniu i rozwoju aplikacji webowych za pomocą najnowszych technologii AI.",
-  "url": "https://kotlinski.pl",
-  "image": "https://kotlinski.pl/tomasz-kotlinski.jpg",
+  "url": "https://tomaszkotlinski.eu",
+  "image": "https://tomaszkotlinski.eu/tomasz-kotlinski.jpg",
   "alumniOf": "IT Professional",
   "knowsAbout": [
     "Artificial Intelligence",
@@ -100,25 +100,25 @@ export const breadcrumbStructuredData = {
       "@type": "ListItem",
       "position": 1,
       "name": "Strona główna",
-      "item": "https://kotlinski.pl"
+      "item": "https://tomaszkotlinski.eu"
     },
     {
       "@type": "ListItem", 
       "position": 2,
       "name": "O mnie",
-      "item": "https://kotlinski.pl#about"
+      "item": "https://tomaszkotlinski.eu#about"
     },
     {
       "@type": "ListItem",
       "position": 3, 
       "name": "Projekty",
-      "item": "https://kotlinski.pl#projects"
+      "item": "https://tomaszkotlinski.eu#projects"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Kontakt",
-      "item": "https://kotlinski.pl#contact"
+      "item": "https://tomaszkotlinski.eu#contact"
     }
   ]
 };

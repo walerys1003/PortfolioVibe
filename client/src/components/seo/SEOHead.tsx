@@ -15,7 +15,7 @@ export function SEOHead({
   description = "Tomasz Kotliński - twórca kilkudziesięciu projektów AI, specjalista VIBE Coding. Aplikacje webowe, MVP, startupy w 7-14 dni za 2-4k PLN. Poznaj moje projekty i metodologię AI.",
   keywords = "AI Project Creator, VIBE Coding, MVP development, aplikacje webowe, startupy, sztuczna inteligencja, development, React, TypeScript, Node.js, Tomasz Kotliński",
   ogImage = "/og-image.jpg",
-  ogUrl = "https://kotlinski.pl",
+  ogUrl = "https://tomaszkotlinski.eu",
   canonicalUrl,
   structuredData
 }: SEOHeadProps) {

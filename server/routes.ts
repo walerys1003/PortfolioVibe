@@ -96,7 +96,7 @@ Sitemap: https://tomaszkotlinski.eu/sitemap.xml`);
     <title>Mapa strony - Tomasz Kotliński</title>
     <meta name="description" content="Mapa strony portfolio Tomasza Kotlińskiego - AI Project Creator i VIBE Coding Specialist. Znajdź wszystkie sekcje i projekty.">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://kotlinski.pl/sitemap">
+    <link rel="canonical" href="https://tomaszkotlinski.eu/sitemap">
     <style>
         body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; line-height: 1.6; margin: 0; padding: 20px; background: #0a0a0a; color: #e0e0e0; }
         .container { max-width: 800px; margin: 0 auto; }
@@ -178,7 +178,7 @@ Sitemap: https://tomaszkotlinski.eu/sitemap.xml`);
     <meta name="description" content="Tomasz Kotliński (Tomek Kotlinski) - poznaj pełny profil AI Project Creator. Ponad 60 projektów AI, metodologia VIBE Coding, aplikacje webowe i MVP w rekordowym czasie.">
     <meta name="keywords" content="tomasz kotliński, tomek kotlinski, tomaszkotlinski, AI Project Creator, profil, biografia, portfolio, VIBE Coding specialist">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://kotlinski.pl/tomasz-kotlinski">
+    <link rel="canonical" href="https://tomaszkotlinski.eu/tomasz-kotlinski">
     <style>
         body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; line-height: 1.6; margin: 0; padding: 20px; background: #0a0a0a; color: #e0e0e0; }
         .container { max-width: 900px; margin: 0 auto; }
