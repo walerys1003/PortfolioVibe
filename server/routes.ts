@@ -18,7 +18,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
 Allow: /
 Disallow: /api/
 
-Sitemap: https://kotlinski.pl/sitemap.xml`);
+Sitemap: https://tomaszkotlinski.eu/sitemap.xml`);
   });
 
   // SEO: Enhanced XML Sitemap with images
@@ -28,7 +28,7 @@ Sitemap: https://kotlinski.pl/sitemap.xml`);
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://kotlinski.pl/</loc>
+    <loc>https://tomaszkotlinski.eu/</loc>
     <lastmod>${lastMod}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -39,43 +39,43 @@ Sitemap: https://kotlinski.pl/sitemap.xml`);
     </image:image>
   </url>
   <url>
-    <loc>https://kotlinski.pl/tomasz-kotlinski</loc>
+    <loc>https://tomaszkotlinski.eu/tomasz-kotlinski</loc>
     <lastmod>${lastMod}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://kotlinski.pl/sitemap</loc>
+    <loc>https://tomaszkotlinski.eu/sitemap</loc>
     <lastmod>${lastMod}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://kotlinski.pl/#about</loc>
+    <loc>https://tomaszkotlinski.eu/#about</loc>
     <lastmod>${lastMod}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kotlinski.pl/#projects</loc>
+    <loc>https://tomaszkotlinski.eu/#projects</loc>
     <lastmod>${lastMod}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://kotlinski.pl/#methodology</loc>
+    <loc>https://tomaszkotlinski.eu/#methodology</loc>
     <lastmod>${lastMod}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kotlinski.pl/#cooperation</loc>
+    <loc>https://tomaszkotlinski.eu/#cooperation</loc>
     <lastmod>${lastMod}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://kotlinski.pl/#contact</loc>
+    <loc>https://tomaszkotlinski.eu/#contact</loc>
     <lastmod>${lastMod}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
