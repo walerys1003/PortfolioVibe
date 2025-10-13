@@ -39,8 +39,8 @@ export default function Home() {
         title="Tomasz Kotliński - AI Project Creator & VIBE Coding Specialist"
         description="Tomasz Kotliński - twórca kilkudziesięciu projektów AI, specjalista VIBE Coding. Aplikacje webowe, MVP, startupy w 7-14 dni za 2-4k PLN. Poznaj moje projekty i metodologię AI."
         keywords="AI Project Creator, VIBE Coding, MVP development, aplikacje webowe, startupy, sztuczna inteligencja, development, React, TypeScript, Node.js, Tomasz Kotliński, AI developer Polska"
-        ogUrl="https://kotlinski.pl"
-        canonicalUrl="https://kotlinski.pl"
+        ogUrl="https://tomaszkotlinski.eu"
+        canonicalUrl="https://tomaszkotlinski.eu"
         structuredData={homepageStructuredData}
       />
       <div className="min-h-screen bg-deep-neural text-ghost-white">
