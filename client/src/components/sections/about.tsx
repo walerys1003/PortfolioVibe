@@ -25,7 +25,7 @@ export default function About() {
   }, []);
 
   return (
-    <section id="about" className="py-20" ref={sectionRef}>
+    <section id="about" className="py-20 scroll-mt-24" ref={sectionRef}>
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-6xl md:text-7xl font-space font-black mb-8 text-holo">
