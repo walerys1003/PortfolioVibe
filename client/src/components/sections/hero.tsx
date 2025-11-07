@@ -4,7 +4,14 @@ export default function Hero() {
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+      const navHeight = 80;
+      const elementPosition = element.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.pageYOffset - navHeight;
+
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: 'smooth'
+      });
     }
   };
 
@@ -12,31 +19,19 @@ export default function Hero() {
     <section id="home" className="min-h-screen flex items-center justify-center relative pt-20">
       <div className="container mx-auto px-6 relative z-10">
         <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
-          {/* Profile Image - Optimized */}
+          {/* Profile Image - Ultra Optimized */}
           <div className="flex-shrink-0 animate-fade-in order-2 lg:order-1">
-            <div className="w-96 h-96 lg:w-[500px] lg:h-[500px] overflow-hidden rounded-full border-2 border-gray-600/50 shadow-lg">
-              <picture>
-                {/* Mobile version - 384px */}
-                <source
-                  media="(max-width: 1023px)"
-                  srcSet="https://res.cloudinary.com/dreqn3t7e/image/upload/w_384,h_384,c_fill,f_webp,q_auto:good/v1750956043/ChatGPT_Image_26_cze_2025_18_39_02_hednaq.png"
-                  type="image/webp"
-                />
-                {/* Desktop version - 500px */}
-                <source
-                  media="(min-width: 1024px)"
-                  srcSet="https://res.cloudinary.com/dreqn3t7e/image/upload/w_500,h_500,c_fill,f_webp,q_auto:good/v1750956043/ChatGPT_Image_26_cze_2025_18_39_02_hednaq.png"
-                  type="image/webp"
-                />
-                {/* Fallback for browsers that don't support WebP */}
-                <img 
-                  src="https://res.cloudinary.com/dreqn3t7e/image/upload/w_500,h_500,c_fill,f_auto,q_auto:good/v1750956043/ChatGPT_Image_26_cze_2025_18_39_02_hednaq.png"
-                  alt="Tomasz Kotliński - AI Project Creator i VIBE Coding Specialist, twórca kilkudziesięciu projektów AI"
-                  className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-                  loading="eager"
-                  decoding="async"
-                />
-              </picture>
+            <div className="w-96 h-96 lg:w-[500px] lg:h-[500px] overflow-hidden rounded-full border-2 border-gray-600/50 shadow-lg relative">
+              <img 
+                src="/images/profile.webp"
+                alt="Tomasz Kotliński - AI Project Creator i VIBE Coding Specialist, twórca kilkudziesięciu projektów AI"
+                className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="eager"
+                decoding="async"
+                width="500"
+                height="500"
+                data-testid="img-profile"
+              />
             </div>
           </div>
 

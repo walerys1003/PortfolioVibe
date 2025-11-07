@@ -33,7 +33,7 @@ Sitemap: https://tomaszkotlinski.eu/sitemap.xml`);
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://res.cloudinary.com/dreqn3t7e/image/upload/w_500,h_500,c_fill,f_webp,q_auto:good/v1750956043/ChatGPT_Image_26_cze_2025_18_39_02_hednaq.png</image:loc>
+      <image:loc>https://tomaszkotlinski.eu/images/profile.webp</image:loc>
       <image:title>Tomasz Kotliński - AI Project Creator</image:title>
       <image:caption>Tomasz Kotliński, specjalista VIBE Coding i twórca projektów AI</image:caption>
     </image:image>
