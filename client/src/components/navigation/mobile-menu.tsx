@@ -37,7 +37,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
           O mnie
         </button>
         <button 
-          onClick={() => scrollToSection('methodology')}
+          onClick={() => scrollToSection('ai-tools')}
           className="hover:text-electric-cyan transition-colors duration-300"
         >
           Metodologia

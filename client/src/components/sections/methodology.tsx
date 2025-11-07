@@ -55,7 +55,7 @@ export default function Methodology() {
         </div>
 
         {/* AI Tools */}
-        <div className="mb-20 relative">
+        <div id="ai-tools" className="mb-20 relative scroll-mt-20">
           {/* Spectacular Heading */}
           <div className="text-center mb-16 relative">
             <div className="absolute inset-0 flex items-center justify-center opacity-20">

@@ -58,8 +58,9 @@ export default function Navbar({ isMobileMenuOpen, setIsMobileMenuOpen }: Navbar
               O mnie
             </button>
             <button 
-              onClick={() => scrollToSection('methodology')}
+              onClick={() => scrollToSection('ai-tools')}
               className="hover:text-electric-cyan transition-colors duration-300"
+              data-testid="button-nav-metodologia"
             >
               Metodologia
             </button>
@@ -84,6 +85,7 @@ export default function Navbar({ isMobileMenuOpen, setIsMobileMenuOpen }: Navbar
             <button 
               onClick={() => scrollToSection('contact')}
               className="hover:text-electric-cyan transition-colors duration-300"
+              data-testid="button-nav-kontakt"
             >
               Kontakt
             </button>
