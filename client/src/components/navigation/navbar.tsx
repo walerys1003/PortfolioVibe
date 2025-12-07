@@ -37,11 +37,12 @@ export default function Navbar({ isMobileMenuOpen, setIsMobileMenuOpen }: Navbar
         <div className="flex items-center justify-between">
           <div className="cursor-pointer"
                onClick={() => scrollToSection('home')}>
-            <img 
-              src="https://res.cloudinary.com/dreqn3t7e/image/upload/e_background_removal/f_png/v1752906803/logo_neural_nexus_v2_gkny4n.png"
-              alt="Neural Nexus Logo"
-              className="h-8 w-auto hover:scale-105 transition-transform duration-300"
-            />
+            <div className="flex items-center gap-2 hover:scale-105 transition-transform duration-300">
+              <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-electric-cyan via-neural-purple to-matrix-green flex items-center justify-center">
+                <span className="text-xl font-bold text-white font-space">TK</span>
+              </div>
+              <span className="hidden sm:block text-lg font-space font-bold text-gradient">Tomasz Kotliński</span>
+            </div>
           </div>
           
           <div className="hidden md:flex space-x-6">
