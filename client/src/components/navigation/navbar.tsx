@@ -37,12 +37,11 @@ export default function Navbar({ isMobileMenuOpen, setIsMobileMenuOpen }: Navbar
         <div className="flex items-center justify-between">
           <div className="cursor-pointer"
                onClick={() => scrollToSection('home')}>
-            <div className="flex items-center gap-2 hover:scale-105 transition-transform duration-300">
-              <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-electric-cyan via-neural-purple to-matrix-green flex items-center justify-center">
-                <span className="text-xl font-bold text-white font-space">TK</span>
-              </div>
-              <span className="hidden sm:block text-lg font-space font-bold text-gradient">Tomasz Kotliński</span>
-            </div>
+            <img 
+              src="/images/logo-tk.png"
+              alt="Tomasz Kotliński - AI Project Creator Logo"
+              className="h-10 w-auto hover:scale-105 transition-transform duration-300"
+            />
           </div>
           
           <div className="hidden md:flex space-x-6">
